@@ -26,7 +26,7 @@ Suggested branch names include study/revisions-to-hygroshell and study/new-clay-
 
 ### Owner review and repository setup
 
-After signing into the intended GitHub account with gh auth login -h github.com, create the private repository from this vault with gh repo create EstellaAnnL/timber-earth-fibre-research --private --source . --remote origin --push. Review the staged content before publishing. Add teammates from repository Settings after you know their GitHub usernames.
+The remote is [EstellaAnnL/Thesis](https://github.com/EstellaAnnL/Thesis). For the initial publication, authenticate as the owner, verify that the repository is private, and fetch origin to check for an existing default branch. If the remote is empty, push main. If it already has commits, preserve that history and integrate it before pushing. Add teammates from repository Settings using their GitHub usernames.
 
 If the plan supports protection for private repositories, protect main with required pull requests, required code-owner approval, and up-to-date branches. This repository names @EstellaAnnL as code owner. A repository rule must enable the approval requirement. CODEOWNERS alone requests review. On a private GitHub Free repository, branch-and-PR collaboration relies on team agreement, since private branch protection is unavailable on that plan.
 
