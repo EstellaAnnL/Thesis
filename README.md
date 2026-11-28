@@ -2,7 +2,7 @@
 
 This Obsidian vault reviews timber–earth construction, moisture-driven shaping and related fabrication precedents for a timber–clay–continuous fibre thesis. Open this folder as an Obsidian vault and use this note as the index.
 
-The inventory comes from a local 22-card Miro manifest. TOVA and TECLA have independent notes, as do CobBauge and SEAM, giving 24 records. The [live Miro board](https://miro.com/app/board/uXjVENmjLbo=/?share_link_id=271412122603) still needs to be checked for additions. The plaster paper is a probable match pending confirmation.
+The vault has 29 records matched to the 74-page board export. The 22 gallery cards account for 24 records. Five additional records appear elsewhere in the export. See the [board reconciliation](Miro-board-audit.md) for page numbers and conflicting card headings. [Live board](https://miro.com/app/board/uXjVENmjLbo=/?share_link_id=741969390834).
 
 ## Literature
 
@@ -28,12 +28,19 @@ The inventory comes from a local 22-card Miro manifest. TOVA and TECLA have inde
 | [[18-Bond-behaviour-of-wood-reinforcement-in-a-clay-matrix\|Bond behaviour of wood reinforcement in a clay matrix]] | Conference experiment |
 | [[19-Controlled-shaping-through-clay-shrinkage\|Controlled shaping through clay shrinkage]] | Conference research |
 | [[20-Natural-cavity-filling-in-timber\|Natural cavity filling in timber]] | Journal study and repair cases |
-| [[21-Development-of-clay-composite-plasters\|Development of clay-composite plasters]] | Journal study, probable card match |
+| [[21-Development-of-clay-composite-plasters\|Development of clay-composite plasters]] | Journal study |
 | [[22-Shaping-by-Internal-Material-Frustration\|Shaping by Internal Material Frustration]] | Journal study |
 | [[23-Shape-Changing-Clay-Dough\|Shape-Changing Clay-Dough]] | ACM study and demonstrators |
 | [[24-Programming-material-compliance-and-actuation\|Programming material compliance and actuation]] | Journal experiment |
+| [HiLo Floor](Studies/25-HiLo-Floor.md) | Built floor and structural research |
+| [Timber–Earth Structural Behaviour](Studies/26-Timber-Earth-Structural-Behaviour.md) | Experimental connector and component study |
+| [Gradientenlehm](Studies/27-Gradientenlehm.md) | Funded fabrication research |
+| [InterReas](Studies/28-InterReas.md) | Semantic construction research project |
+| [Semantic Timber Construction and Robotic Fabrication Knowledge Graph Dataset](Studies/29-Semantic-Timber-Construction-Dataset.md) | Research dataset |
 
 ## Cross-study notes
+
+- [Material literature review](material%20literature%20review/README.md) contains experimental formulations, dimensions, preparation, conditioning, and pilot comparisons.
 
 - [[Evidence synthesis]] connects the precedents to experiments on moisture regulation, shape locking and fabrication timing.
 - [[Environmental conditions]] lists verified values with stage and measurement type.

@@ -17,6 +17,10 @@ flowchart LR
 
 Create load-bearing curved timber components through flat fabrication and on-site self-shaping.
 
+![Wood et al., Fig. 1. Interior view of the assembled timber shell](../Figures/hygroshell-interior.jpg)
+
+*Wood et al., Fig. 1. Interior view of the assembled timber shell.* [Original source and credit](https://doi.org/10.1515/9783111162683-004)
+
 ## Experimental and material methods
 
 ```mermaid
@@ -29,6 +33,12 @@ flowchart LR
 | Materials and formulation | 20 mm high-moisture spruce active boards, 4 mm restrictive plywood, polyurethane adhesive. Additional plywood and connections stabilize the shaped shell. |
 | Environmental and material conditions | Unconditioned site air drying over five days of monitored actuation. The official page does not give controlled RH or temperature setpoints. |
 
+[View source illustration — Figure 3. Component anatomy and layer arrangement](https://app.iass2024.org/files/IASS_2024_Paper_440.pdf#page=3)
+
+![Wood et al., Fig. 3. From board measurements to material-informed layout](../Figures/hygroshell-material-data.jpg)
+
+*Wood et al., Fig. 3. From board measurements to material-informed layout.* [Original source and credit](https://doi.org/10.1515/9783111162683-004)
+
 ## Design implications
 
 ```mermaid
@@ -37,6 +47,12 @@ flowchart LR
 ```
 
 Use measured board moisture and grain orientation to estimate curvature potential and assign boards to target geometry.
+
+[View source illustration — Figures 7–9. Package geometry, support conditions and structural analysis](https://app.iass2024.org/files/IASS_2024_Paper_440.pdf#page=6)
+
+![Wood et al., Fig. 2. Component geometry and interlocking sequence](../Figures/hygroshell-design.jpg)
+
+*Wood et al., Fig. 2. Component geometry and interlocking sequence.* [Original source and credit](https://doi.org/10.1515/9783111162683-004)
 
 ## Fabrication workflow
 
@@ -47,6 +63,12 @@ flowchart LR
 
 Flat laminate, transport moisture-protected packages, deploy vertically, monitor with scanning and IMUs, then install the locking system. Lock with screws at the longitudinal joint and an elastically bent 4 mm inner plywood layer.
 
+[View source illustration — Figure 4. Self-shaping sequence](https://app.iass2024.org/files/IASS_2024_Paper_440.pdf#page=3)
+
+![Wood et al., Fig. 4. Component anatomy and prefabrication](../Figures/hygroshell-fabrication.jpg)
+
+*Wood et al., Fig. 4. Component anatomy and prefabrication.* [Original source and credit](https://doi.org/10.1515/9783111162683-004)
+
 ## Conclusions and outlook
 
 ```mermaid
@@ -55,6 +77,18 @@ flowchart LR
 ```
 
 Full-scale deployment validates passive forming and a monitored locking sequence. Test whether a clay moisture buffer and a tensioned fibre lock preserve the same tolerance.
+
+[View source illustration — Figure 12. Assembled shells in Waiblingen and Chicago](https://app.iass2024.org/files/IASS_2024_Paper_440.pdf#page=10)
+
+![Wood et al., Fig. 5. Observed change from flat deployment to locked form](../Figures/hygroshell-shaping.jpg)
+
+*Wood et al., Fig. 5. Observed change from flat deployment to locked form.* [Original source and credit](https://doi.org/10.1515/9783111162683-004)
+
+## Research publications
+
+- [HygroShell: In Situ Self-shaping of Curved Timber Shells](https://doi.org/10.1515/9783111162683-004) — Direct project paper. Structural methods are available in the separate IASS paper.
+- [IASS structural design and construction paper](https://app.iass2024.org/files/IASS_2024_Paper_440.pdf)
+- [Material literature review](../material%20literature%20review/README.md)
 
 ## Sources
 

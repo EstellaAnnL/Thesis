@@ -1,4 +1,3 @@
-# Environmental conditions
 
 | Study | Stage | Temperature | Air RH | Material moisture and duration |
 | --- | --- | --- | --- | --- |

@@ -17,9 +17,9 @@ flowchart LR
 
 Keep locally repairable framed walls workable with local infill.
 
-![Source visual from Vernacular timber–earth systems](https://wheki-dev.globalquakemodel.org/_media/reports/report_146/rp146_general_info.jpg?tok=fac34a&w=200)
+![Dhajji Dewari building documented in the World Housing Encyclopedia survey](https://wheki-dev.globalquakemodel.org/_media/reports/report_146/rp146_general_info.jpg?tok=fac34a&w=200)
 
-[Figure context and credits](https://wheki-dev.globalquakemodel.org/orig_reports/report_146)
+*Dhajji Dewari building documented in the World Housing Encyclopedia survey.* [Figure source and credits](https://wheki-dev.globalquakemodel.org/orig_reports/report_146)
 
 ## Experimental and material methods
 
@@ -59,6 +59,11 @@ flowchart LR
 ```
 
 Historical evidence supports the composite construction principle. For transfer, isolate the effects of joint flexibility and infill retention in a specific wall assembly.
+
+## Research publications
+
+- [In-plane behaviour of Dhajji-Dewari braced timber frames](https://doi.org/10.1193/1.4000051) — Experimental study of the named regional system. It does not cover every vernacular variant.
+- [Material literature review](../material%20literature%20review/README.md)
 
 ## Sources
 

@@ -17,9 +17,9 @@ flowchart LR
 
 Test whether remote, high-speed deposition can aggregate soil-based units into architectural structures.
 
-![Source visual from Impact Printing](https://masdfab.arch.ethz.ch/projects/2022-23/impact-printing/_jcr_content/par/image/image.imageformat.1286.2067191126.jpg)
+![Impact-printed earthen walls at ETH Zürich’s robotics laboratory](https://masdfab.arch.ethz.ch/projects/2022-23/impact-printing/_jcr_content/par/image/image.imageformat.1286.2067191126.jpg)
 
-[Figure context and credits](https://masdfab.arch.ethz.ch/projects/2022-23/impact-printing.html)
+*Impact-printed earthen walls at ETH Zürich’s robotics laboratory.* [Figure source and credits](https://masdfab.arch.ethz.ch/projects/2022-23/impact-printing.html)
 
 ## Experimental and material methods
 
@@ -32,6 +32,10 @@ flowchart LR
 | --- | --- |
 | Materials and formulation | Soil-based discrete units. Track feedstock composition, consistency and geometry separately from impact settings. |
 | Environmental and material conditions | The project page does not provide a transferable air RH or temperature here. Record moisture at impact and after drying if available. |
+
+![Miron et al., Fig. 2. Soft-particle impact-printing apparatus](../Figures/impact-printing-apparatus.jpg)
+
+*Miron et al., Fig. 2. Soft-particle impact-printing apparatus.* [Original source and credit](https://doi.org/10.1089/3dp.2021.0068)
 
 ## Design implications
 
@@ -59,6 +63,15 @@ flowchart LR
 ```
 
 Wall prototypes support process feasibility. Compare bond strength, moisture window and geometric accuracy before transferring the method.
+
+![Miron et al., Table 1. Particle shapes under different deposition conditions](../Figures/impact-printing-results.jpg)
+
+*Miron et al., Table 1. Particle shapes under different deposition conditions.* [Original source and credit](https://doi.org/10.1089/3dp.2021.0068)
+
+## Research publications
+
+- [Impact Printing](https://doi.org/10.1089/3dp.2021.0068) — Project-team experimental paper on the precursor process. Its small specimens are distinct from the later architectural demonstrator.
+- [Material literature review](../material%20literature%20review/README.md)
 
 ## Sources
 

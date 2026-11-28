@@ -17,9 +17,9 @@ flowchart LR
 
 Demonstrate on-site additive manufacturing using locally available earth in a building-scale prototype.
 
-![Source visual from TOVA](https://iaac.net/wp-content/uploads/2024/12/tovabannerimage-32x21.jpg)
+![TOVA prototype shown in the board export. Project by IAAC and WASP](../Figures/tova-iaac.jpg)
 
-[Figure context and credits](https://iaac.net/projects/tova/)
+*TOVA prototype shown in the board export. Project by IAAC and WASP.* [Original source and credit](https://iaac.net/projects/tova/)
 
 ## Experimental and material methods
 
@@ -51,10 +51,6 @@ flowchart LR
 
 Use a Crane WASP system for layerwise site printing and integrate the remaining building components.
 
-![Source visual from TOVA](https://iaac.net/wp-content/uploads/2024/12/tovaextraimage1-32x21.jpg)
-
-[Figure context and credits](https://iaac.net/projects/tova/)
-
 ## Conclusions and outlook
 
 ```mermaid
@@ -63,6 +59,11 @@ flowchart LR
 ```
 
 Built prototype supports construction feasibility. Extract drying cracks, tolerances and weather exposure before transferring the method to a timber interface.
+
+## Research publications
+
+- [Life cycle assessment of earth-based residential unit TOVA](https://doi.org/10.1016/j.cscm.2025.e04925) — Direct case study. Use it for system boundaries and reported material inventory.
+- [Material literature review](../material%20literature%20review/README.md)
 
 ## Sources
 

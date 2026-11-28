@@ -1,0 +1,63 @@
+name: Material review
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+    paths:
+      - 'Studies/**'
+      - 'scripts/update-material-review.mjs'
+      - '.github/workflows/material-review.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Study evidence feed is current
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: node scripts/update-material-review.mjs --check
+
+  refresh:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    concurrency:
+      group: material-review-refresh
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Open or update the material review pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          branch=automation/material-review
+          file='material literature review/Study-Evidence-Feed.md'
+          node scripts/update-material-review.mjs
+          git add -- "$file"
+          if git diff --cached --quiet; then
+            open_pr=$(gh pr list --state open --base main --head "$branch" --json number --jq '.[0].number // empty')
+            if [ -n "$open_pr" ]; then
+              gh pr close "$open_pr" --comment 'Main already contains the current evidence feed.'
+            fi
+            exit 0
+          fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh study evidence feed'
+          expected=$(git ls-remote --heads origin "refs/heads/$branch" | cut -f1)
+          git push --force-with-lease="refs/heads/$branch:$expected" origin "HEAD:refs/heads/$branch"
+          open_pr=$(gh pr list --state open --base main --head "$branch" --json number --jq '.[0].number // empty')
+          if [ -z "$open_pr" ]; then
+            gh pr create --base main --head "$branch" --title 'Refresh study evidence feed' --body 'Generated from the approved Studies notes. Review before merging.'
+          fi

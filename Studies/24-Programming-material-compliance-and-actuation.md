@@ -29,6 +29,10 @@ flowchart LR
 | Materials and formulation | Hygroscopic wood actuators integrated with a fused-granular-fabricated structure with graded stiffness. Exact granular material and layup require the full methods. |
 | Environmental and material conditions | The actuation trigger is changing RH. Exact RH steps, temperature and wood MC were not extracted from the abstract. |
 
+![Cheng et al. Functional patterns with different thickness, resolution and geometry](https://www.researchgate.net/publication/352916556/figure/fig12/AS%3A1041980121427970%401625438828682/a-Mesoscale-functional-patterns-are-customizable-through-modulating-the-depth.png)
+
+*Cheng et al. Functional patterns with different thickness, resolution and geometry.* [Original paper](https://doi.org/10.1088/1748-3190/ac10af)
+
 ## Design implications
 
 ```mermaid
@@ -37,6 +41,10 @@ flowchart LR
 ```
 
 Place actuators and tune regional compliance so the assembly follows a targeted deformation mode.
+
+![Cheng et al. Computational workflow linking design and fabrication parameters](https://www.researchgate.net/publication/352916556/figure/fig13/AS%3A1041982075985920%401625439294307/a-A-process-chart-of-the-computational-design-workflow-for-hybrid-additive-fabrication.png)
+
+*Cheng et al. Computational workflow linking design and fabrication parameters.* [Original paper](https://doi.org/10.1088/1748-3190/ac10af)
 
 ## Fabrication workflow
 
@@ -47,6 +55,10 @@ flowchart LR
 
 Use robotic fused granular fabrication and integrate wood actuators into the printed structure, then expose the assembly to humidity change.
 
+![Cheng et al. Robotic fabrication sequence for the flat biocomposite assembly](https://www.researchgate.net/publication/352916556/figure/fig10/AS%3A1041980134006784%401625438831589/Biocomposite-structures-are-fabricated-in-the-flat-state-via-a-hybrid-additive.png)
+
+*Cheng et al. Robotic fabrication sequence for the flat biocomposite assembly.* [Original paper](https://doi.org/10.1088/1748-3190/ac10af)
+
 ## Conclusions and outlook
 
 ```mermaid
@@ -55,6 +67,11 @@ flowchart LR
 ```
 
 Demonstrates flat-to-curved actuation in hybrid biocomposites. Use the separation of actuation and stiffness as a precedent for evaluating the timber actuator and fibre lock independently.
+
+## Research publications
+
+- [Programming material compliance and actuation](https://doi.org/10.1088/1748-3190/ac10af) — Original paper on wood actuators integrated with granular-extruded composites.
+- [Material literature review](../material%20literature%20review/README.md)
 
 ## Sources
 

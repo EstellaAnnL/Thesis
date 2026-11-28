@@ -17,6 +17,10 @@ flowchart LR
 
 Use timber and earth to deliver an office building with low embodied impacts and useful thermal mass.
 
+![HORTUS office building and solar façade](https://www.blumer-lehmann.com/.imaging/mte/default-theme/resize-width-8-ratio-0675/dam/Holzbau/Bilder/Referenzen/hortus-allschwil/hortus-buerogebaeude-solarfassade-basel-blumer-lehmann.jpg/jcr%3Acontent/hortus-buerogebaeude-solarfassade-basel-blumer-lehmann.jpg)
+
+*HORTUS office building and solar façade.* [Project timber contractor](https://www.blumer-lehmann.com/en/implement-construction-projects/construction/timber-element-construction-and-support-structures/sustainable-office-building-hortus.html)
+
 ## Experimental and material methods
 
 ```mermaid
@@ -38,6 +42,10 @@ flowchart LR
 
 Coordinate earthen vault geometry with repetitive timber floor bays. Attribute fire or structural performance to the tested assembly.
 
+![Clay–wood composite ceiling mock-up showing the geometry of the vault](https://www.blumer-lehmann.com/.imaging/mte/default-theme/resize-width-8-ratio-0675/dam/Holzbau/Bilder/Referenzen/hortus-allschwil/detailansicht-lehmdecke-hortus-mock-up-holzbau-blumer-lehmann.jpg/jcr%3Acontent/detailansicht-lehmdecke-hortus-mock-up-holzbau-blumer-lehmann.jpg)
+
+*Clay–wood composite ceiling mock-up showing the geometry of the vault.* [Project timber contractor](https://www.blumer-lehmann.com/en/implement-construction-projects/construction/timber-element-construction-and-support-structures/sustainable-office-building-hortus.html)
+
 ## Fabrication workflow
 
 ```mermaid
@@ -55,6 +63,15 @@ flowchart LR
 ```
 
 The completed building demonstrates delivery at commercial scale. Retrieve test reports before transferring fire and acoustic performance claims.
+
+![Completed interior showing the exposed ceiling system](https://www.blumer-lehmann.com/.imaging/mte/default-theme/resize-width-8-ratio-0675/dam/Holzbau/Bilder/Referenzen/hortus-allschwil/hortus-loungebereich-innenraum-basel-blumer-lehmann.jpg/jcr%3Acontent/hortus-loungebereich-innenraum-basel-blumer-lehmann.jpg)
+
+*Completed interior showing the exposed ceiling system.* [Project timber contractor](https://www.blumer-lehmann.com/en/implement-construction-projects/construction/timber-element-construction-and-support-structures/sustainable-office-building-hortus.html)
+
+## Research publications
+
+- [HORTUS case in the Bio- & Mineral-Based Construction primer](https://modelofarchitecture.org/sites/default/files/multiple-file/2026-04/2604_BBMC_Primer_Final.pdf) — Project-specific technical case documentation. A project-specific research paper was not verified.
+- [Material literature review](../material%20literature%20review/README.md)
 
 ## Sources
 

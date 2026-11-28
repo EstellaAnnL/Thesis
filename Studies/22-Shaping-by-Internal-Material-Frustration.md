@@ -17,6 +17,8 @@ flowchart LR
 
 Scale programmable self-morphing through directional incompatibility to architectural geometries.
 
+[View source illustration — Figure 1. Original comparison of frustrated ceramics and composites](https://www.researchgate.net/figure/A-schematic-catalog-of-possible-geometries-in-frustrated-ceramics-and-frustrated_fig1_355774830)
+
 ## Experimental and material methods
 
 ```mermaid
@@ -26,8 +28,12 @@ flowchart LR
 
 | Parameter | Evidence |
 | --- | --- |
-| Materials and formulation | The reported architectural-scale route uses fibre-reinforced polymer with programmed anisotropy. Do not classify this paper as ceramic based on the local card. |
+| Materials and formulation | The paper tests two separate material families: fired porcelain–stoneware laminates, and fibre-reinforced polymer with programmed anisotropy. The latter supports the larger free-form examples. |
 | Environmental and material conditions | Check the full methods for the physical trigger, fabrication conditioning and temperature schedule. No humidity protocol was confirmed. |
+
+![Blonder and Sharon, Figure 2. Curvature response across tested material and geometric parameters](https://www.researchgate.net/publication/355774830/figure/fig2/AS%3A11431281172722273%401688640182437/Quantitative-relations-between-curvature-and-material-parameters-a-FC-square-samples.png)
+
+*Blonder and Sharon, Figure 2. Curvature response across tested material and geometric parameters.* [Original paper](https://doi.org/10.1002/advs.202102171)
 
 ## Design implications
 
@@ -55,6 +61,11 @@ flowchart LR
 ```
 
 The paper provides transferable geometric reasoning for programmed curvature. Applying it to a moisture-driven timber–clay–fibre system requires independent constitutive and locking tests.
+
+## Research publications
+
+- [Shaping by Internal Material Frustration: Shifting to Architectural Scale](https://doi.org/10.1002/advs.202102171) — Original paper covers both fired ceramics and fibre-reinforced polymer configurations.
+- [Material literature review](../material%20literature%20review/README.md)
 
 ## Sources
 

@@ -17,9 +17,9 @@ flowchart LR
 
 Build earthen components through robotically controlled spraying while controlling material transport and deformation.
 
-![Source visual from SEAM](https://www.tu-braunschweig.de/fileadmin/Redaktionsgruppen/Institute_Fakultaet_3/ITE/Bilder_Forschung/A10/Diagramm1_landscape_4_3.png)
+![SEAM process diagram from TU Braunschweig](https://www.tu-braunschweig.de/fileadmin/Redaktionsgruppen/Institute_Fakultaet_3/ITE/Bilder_Forschung/A10/Diagramm1_landscape_4_3.png)
 
-[Figure context and credits](https://www.tu-braunschweig.de/ite/research/2024-sprayed-earth-additive-manufacturing-trr277-amc-a10-fp2/)
+*SEAM process diagram from TU Braunschweig.* [Figure source and credits](https://www.tu-braunschweig.de/ite/research/2024-sprayed-earth-additive-manufacturing-trr277-amc-a10-fp2/)
 
 ## Experimental and material methods
 
@@ -51,9 +51,9 @@ flowchart LR
 
 Pump the mixture and spray through a robotically positioned tool, then evaluate layer build-up and dimensional stability.
 
-![Source visual from SEAM](https://www.tu-braunschweig.de/fileadmin/_processed_/7/1/csm_HannesEichler01_84d20f2de7.jpg)
+![SEAM research photograph from TU Braunschweig](https://www.tu-braunschweig.de/fileadmin/_processed_/7/1/csm_HannesEichler01_84d20f2de7.jpg)
 
-[Figure context and credits](https://www.tu-braunschweig.de/ite/research/2024-sprayed-earth-additive-manufacturing-trr277-amc-a10-fp2/)
+*SEAM research photograph from TU Braunschweig.* [Figure source and credits](https://www.tu-braunschweig.de/ite/research/2024-sprayed-earth-additive-manufacturing-trr277-amc-a10-fp2/)
 
 ## Conclusions and outlook
 
@@ -63,6 +63,11 @@ flowchart LR
 ```
 
 Research addresses material-process qualification. Quantify the layer-support and moisture window before considering spray deposition onto bending wood.
+
+## Research publications
+
+- [Sprayed Earth Additive Manufacturing: process and material experiments](https://doi.org/10.17756/nwj.2023-s2-041) — Research-team paper on sprayed-earth formulation and process windows.
+- [Material literature review](../material%20literature%20review/README.md)
 
 ## Sources
 

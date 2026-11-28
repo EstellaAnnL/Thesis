@@ -29,6 +29,12 @@ flowchart LR
 | Materials and formulation | Earth bricks, geopolymer joints and timber frame. For mix composition and material conditioning, retrieve the full Building and Environment paper. |
 | Environmental and material conditions | The study includes material-scale characterisation and full-size climatic-chamber testing. Exact chamber profile was not extracted from the target article. |
 
+[View source illustration — Fouchal et al.’s figures for the earth-brick, geopolymer and wood specimens in the earlier conference paper](https://www.ctmnc.fr/wp-content/uploads/2023/10/Evaluation_of_mechanical_hydric_performances_of_earth_bricks_geopolymer_binder_wood_9th_IMC_2014.pdf)
+
+![Wall and specimen imagery reproduced on the Fouchal et al. study card, board export p. 47](../Figures/hydric-wall-study.jpg)
+
+*Wall and specimen imagery reproduced on the Fouchal et al. study card, board export p. 47.* [Original source and credit](https://doi.org/10.1016/j.buildenv.2015.01.036)
+
 ## Design implications
 
 ```mermaid
@@ -47,6 +53,8 @@ flowchart LR
 
 Prepare material samples, assemble the wall and impose climate boundary conditions for comparison with material-scale results.
 
+[View source illustration — Original journal article, including the wall and climatic-chamber experiment](https://www.sciencedirect.com/science/article/abs/pii/S0360132315000517)
+
 ## Conclusions and outlook
 
 ```mermaid
@@ -55,6 +63,11 @@ flowchart LR
 ```
 
 The evidence supports studying exchange at both scales. A bending laminate requires additional measurements of contact moisture flux and curvature over time.
+
+## Research publications
+
+- [Experimental evaluation of hydric performances of masonry walls made of earth bricks, geopolymer and wooden frame](https://doi.org/10.1016/j.buildenv.2015.01.036) — Original journal paper. The open 2014 conference paper is a distinct record.
+- [Material literature review](../material%20literature%20review/README.md)
 
 ## Sources
 

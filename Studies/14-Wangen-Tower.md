@@ -17,9 +17,9 @@ flowchart LR
 
 Translate computationally targeted self-shaped timber into industrial CLT components for an occupied tower.
 
-![Wangen Tower by ICD, ITKE and IntCDC](../Figures/Wangen-Tower.jpg)
+![Wangen Tower, photo credited in the board export to ICD, ITKE and IntCDC](../Figures/wangen-tower.jpg)
 
-[Institute project page and photo credit](https://www.icd.uni-stuttgart.de/projects/wangen-tower/)
+*Wangen Tower, photo credited in the board export to ICD, ITKE and IntCDC.* [Original source and credit](https://www.icd.uni-stuttgart.de/projects/wangen-tower/)
 
 ## Experimental and material methods
 
@@ -33,6 +33,10 @@ flowchart LR
 | Materials and formulation | Local spruce. Each bilayer uses 30 mm active and 10 mm restrictive layers. Stack three shaped bilayers with a 10 mm locking layer to produce 130 mm CLT. |
 | Environmental and material conditions | Active stock begins wetter than the restrictive layer, then undergoes controlled kiln drying. Exact kiln schedule and MC endpoints were not extracted. |
 
+![Detail of the curved timber components](https://www.blumer-lehmann.com/.imaging/mte/default-theme/resize-width-6/dam/Holzbau/Bilder/Referenzen/wangen-tower/detailansicht-hochformat-wangen-turm-holzbau-blumer-lehmann.jpg/jcr%3Acontent/detailansicht-hochformat-wangen-turm-holzbau-blumer-lehmann.jpg)
+
+*Detail of the curved timber components.* [Project timber contractor](https://www.blumer-lehmann.com/en/references/referencetimber-wangen-tower.html)
+
 ## Design implications
 
 ```mermaid
@@ -41,6 +45,10 @@ flowchart LR
 ```
 
 Compute target curvature and use curved CLT as the primary geometric and structural system of the tower.
+
+![Interior showing the curved shell and its spatial enclosure](https://www.blumer-lehmann.com/.imaging/mte/default-theme/resize-width-8-ratio-0675/dam/Holzbau/Bilder/Referenzen/wangen-tower/detailansicht-von-innen-wangen-turm-holzbau-blumer-lehmann.jpg/jcr%3Acontent/detailansicht-von-innen-wangen-turm-holzbau-blumer-lehmann.jpg)
+
+*Interior showing the curved shell and its spatial enclosure.* [Project timber contractor](https://www.blumer-lehmann.com/en/references/referencetimber-wangen-tower.html)
 
 ## Fabrication workflow
 
@@ -59,6 +67,15 @@ flowchart LR
 ```
 
 Built tower supports the industrial route. For transfer, compare the strength and humidity-cycle stability of a fibre lock with a continuous locking lamina.
+
+![Steel staircase inside the completed timber shell](https://www.blumer-lehmann.com/.imaging/mte/default-theme/resize-width-8-ratio-0675/dam/Holzbau/Bilder/Referenzen/wangen-tower/stahltreppe-wangen-turm-holzbau-blumer-lehmann.jpg/jcr%3Acontent/stahltreppe-wangen-turm-holzbau-blumer-lehmann.jpg)
+
+*Steel staircase inside the completed timber shell.* [Project timber contractor](https://www.blumer-lehmann.com/en/references/referencetimber-wangen-tower.html)
+
+## Research publications
+
+- [Analysis of hygroscopic self-shaping wood at large scale for curved mass timber structures](https://doi.org/10.1126/sciadv.aax1311) — Related method precedent demonstrated at Urbach. Wangen component details come from its project record.
+- [Material literature review](../material%20literature%20review/README.md)
 
 ## Sources
 
