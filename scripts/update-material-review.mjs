@@ -1,3 +1,5 @@
+import { execFile } from 'node:child_process';
+import { promisify } from 'node:util';
 import { readdir, readFile, writeFile, watch } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 
@@ -58,6 +60,8 @@ async function render() {
 }
 
 async function update(check) {
+  const graphScript = fileURLToPath(new URL('./update-material-graph.mjs', import.meta.url));
+  await promisify(execFile)(process.execPath, [graphScript, ...(check ? ['--check'] : [])]);
   const next = await render();
   let previous;
   try {

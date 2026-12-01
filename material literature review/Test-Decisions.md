@@ -1,5 +1,11 @@
 # Test decisions for clay deposition and fibre winding
 
+## Immediate decision: does the donor paste supply water to wood?
+
+Follow the revised [conclusion and selection tables](Material-Review-Conclusion.md). The immediate test holds ambient climate constant and begins with equilibrated wood. Require independent evidence of wood-moisture increase plus repeatable signed curvature consistent with water-only wetting. Add a water-only positive control to the comparison table below; apply and record a dose matched to the paste's initial water inventory, recognizing different release kinetics. Paste shrinkage, adhesion, gravity and changed local drying can also change curvature.
+
+Keep the original drying calibration as a separate reference experiment. The immediate three-species order is beech → spruce → pine, with birch retained as reserve. Do not run simultaneous timber-thickness, paste-thickness, pattern and fibre variables before establishing transfer.
+
 ## A. Does the paste change timber curvature?
 
 Use one calibrated wood layup, one clay batch and one climate per comparison. Run the bare timber response before choosing a deposit thickness. A reproducible clay-only starting point, if the named powder is available, is **100 g dry type 209 powder + 30 g water** from Gosch et al. Verify that it holds a thin bead on your coupon before comparing patterns. Collect a separate clay-only shrinkage and cracking baseline in the chamber used for the timber coupons. [Clay protocol](Recipes-and-Conditioning.md#Closest%20physical%20precedents)

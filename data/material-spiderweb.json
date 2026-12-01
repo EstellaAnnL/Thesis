@@ -1,0 +1,809 @@
+{
+  "classes": {
+    "U": 0,
+    "C": 1,
+    "O": 2,
+    "N": 3
+  },
+  "class_meaning": {
+    "U": "No comparable result extracted; not zero performance",
+    "C": "Related context or preparation information",
+    "O": "Qualitative observation",
+    "N": "Numeric result reported, possibly in a different setup"
+  },
+  "profiles": {
+    "Timber": {
+      "ids": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T09"
+      ],
+      "labels": [
+        "Water uptake",
+        "Response speed",
+        "Actuation magnitude",
+        "Repeatability",
+        "Wood / bond integrity",
+        "Cycle reversibility",
+        "Preparation control",
+        "Procurement"
+      ],
+      "materials": [
+        {
+          "label": "Beech",
+          "graph_ids": [
+            "beech"
+          ],
+          "selected": true,
+          "codes": "UCNCOUCU",
+          "sources": [
+            "S1",
+            "S2"
+          ],
+          "scope": ""
+        },
+        {
+          "label": "Spruce",
+          "graph_ids": [
+            "spruce"
+          ],
+          "selected": true,
+          "codes": "UCOCOUCU",
+          "sources": [
+            "S2",
+            "S11"
+          ],
+          "scope": ""
+        },
+        {
+          "label": "Pine",
+          "graph_ids": [
+            "pine"
+          ],
+          "selected": true,
+          "codes": "UUUUUUCU",
+          "sources": [
+            "S4"
+          ],
+          "scope": "Pine–clay beams are an integration precedent, not a paste-wetting actuator test."
+        },
+        {
+          "label": "Willow",
+          "graph_ids": [
+            "willow"
+          ],
+          "selected": false,
+          "codes": "UUUUUUCU",
+          "sources": [
+            "V05"
+          ],
+          "scope": "Willow rods / scaffold; not matched veneers."
+        },
+        {
+          "label": "Birch",
+          "graph_ids": [
+            "birch"
+          ],
+          "selected": false,
+          "codes": "UUUUUUUU",
+          "sources": [],
+          "scope": "Reserve species; no comparable candidate-specific measurements extracted."
+        },
+        {
+          "label": "Maple",
+          "graph_ids": [
+            "maple"
+          ],
+          "selected": false,
+          "codes": "UUUUUUUU",
+          "sources": [],
+          "scope": "Reserve species; no comparable candidate-specific measurements extracted."
+        },
+        {
+          "label": "Poplar",
+          "graph_ids": [
+            "poplar"
+          ],
+          "selected": false,
+          "codes": "UUUUUUUU",
+          "sources": [],
+          "scope": "Reserve species; no comparable candidate-specific measurements extracted."
+        }
+      ]
+    },
+    "Clay": {
+      "ids": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P07",
+        "P08",
+        "P09",
+        "P10",
+        "P11",
+        "P12"
+      ],
+      "labels": [
+        "Water delivery",
+        "Delivery rate",
+        "Water inventory",
+        "Workability",
+        "Wet stability",
+        "Dry strength",
+        "Drying shrinkage",
+        "Paste–wood adhesion",
+        "Actuation compatibility",
+        "Wet–dry durability",
+        "Recipe control",
+        "Preparation effort"
+      ],
+      "materials": [
+        {
+          "label": "Type 209 — C1 control",
+          "graph_ids": [
+            "209",
+            "trial-c1"
+          ],
+          "selected": true,
+          "codes": "UUNOUUNUCUCC",
+          "sources": [
+            "S5",
+            "S6"
+          ],
+          "scope": "Published neat control; sanded companion remains proposed."
+        },
+        {
+          "label": "FT-A 161 — C2 feedstock",
+          "graph_ids": [
+            "trial-c2"
+          ],
+          "selected": true,
+          "codes": "UUUCUUNUUUCC",
+          "sources": [
+            "S7"
+          ],
+          "scope": "Numeric shrinkage belongs to the neat body, not the proposed sanded mixture."
+        },
+        {
+          "label": "B128 fine — C3 feedstock",
+          "graph_ids": [
+            "trial-c3"
+          ],
+          "selected": true,
+          "codes": "UUUCUUNUUUCC",
+          "sources": [
+            "S8"
+          ],
+          "scope": "Retail unchamotted body; not the grog-modified research material."
+        },
+        {
+          "label": "B128 + fine grog (Impact Printing)",
+          "graph_ids": [
+            "b128"
+          ],
+          "selected": false,
+          "codes": "UUUOUUUUUUCC",
+          "sources": [
+            "S13"
+          ],
+          "scope": "Impact Printing used B128 with a reported additional 25% fine grog (0–0.2 mm). This is not equivalent to current B128 fine unchamotted or the proposed sanded screening recipe. The study investigated impact deposition, not moisture-triggered veneer actuation."
+        },
+        {
+          "label": "SEAM clay–sand mixture",
+          "graph_ids": [
+            "seam"
+          ],
+          "selected": false,
+          "codes": "UUCOUUUUUUCC",
+          "sources": [
+            "V11"
+          ],
+          "scope": "Reported trial: clay:sand 52:48 and 20% water. Water denominator requires verification. Clay fraction: 45% kaolinite, 45% illite, 10% smectite."
+        },
+        {
+          "label": "Clay-composite plaster series",
+          "graph_ids": [
+            "plasters"
+          ],
+          "selected": false,
+          "codes": "UUNOUCCCUUCC",
+          "sources": [
+            "V21"
+          ],
+          "scope": "Separate formulations of clay loam, fly ash, limestone sludge, lime, dextrin and NaCl. Liquid/dry ratio 33%; use formulation tables for solids. Not a single combined mixture."
+        },
+        {
+          "label": "Porcelain / stoneware sheets (fired)",
+          "graph_ids": [
+            "ceramics"
+          ],
+          "selected": false,
+          "codes": "UUUOUUUUCUCC",
+          "sources": [
+            "V22"
+          ],
+          "scope": "Dissimilar ceramic sheets; stoneware with 0–2 mm chamotte. Fired ceramic branch is separate from FRP and ambient unfired paste."
+        },
+        {
+          "label": "Stoneware + corn-flour dough (fired)",
+          "graph_ids": [
+            "dough"
+          ],
+          "selected": false,
+          "codes": "UUUOUUUUCUCC",
+          "sources": [
+            "V23"
+          ],
+          "scope": "Composition gradients followed by firing. Numeric mixing and firing schedules remain unverified."
+        }
+      ]
+    },
+    "Earth": {
+      "ids": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P07",
+        "P08",
+        "P09",
+        "P10",
+        "P11",
+        "P12"
+      ],
+      "labels": [
+        "Water delivery",
+        "Delivery rate",
+        "Water inventory",
+        "Workability",
+        "Wet stability",
+        "Dry strength",
+        "Drying shrinkage",
+        "Paste–wood adhesion",
+        "Actuation compatibility",
+        "Wet–dry durability",
+        "Recipe control",
+        "Preparation effort"
+      ],
+      "materials": [
+        {
+          "label": "ClayTec 13.555 — E1",
+          "graph_ids": [
+            "trial-e1"
+          ],
+          "selected": true,
+          "codes": "UUNCUNUCUUCC",
+          "sources": [
+            "S9"
+          ],
+          "scope": "Dry supplier tests are not paste–raw-wood bond values."
+        },
+        {
+          "label": "ClayTec Fein 06 — E2",
+          "graph_ids": [
+            "trial-e2"
+          ],
+          "selected": true,
+          "codes": "UUNCUNNCUUCC",
+          "sources": [
+            "S10"
+          ],
+          "scope": "Dry supplier tests are not paste–raw-wood bond values."
+        },
+        {
+          "label": "Local clay-rich earth — E3",
+          "graph_ids": [
+            "trial-e3"
+          ],
+          "selected": true,
+          "codes": "UUUUUUUUUUUU",
+          "sources": [],
+          "scope": "Selected local-resource trial; no characterized batch or test result yet."
+        },
+        {
+          "label": "Sludge–sand–gravel slab infill",
+          "graph_ids": [
+            "slab"
+          ],
+          "selected": false,
+          "codes": "NCUOUCUCCUCC",
+          "sources": [
+            "S3"
+          ],
+          "scope": "Dry inventory per m³: sludge 500.6 kg; sand 935.2 kg; gravel 626.6 kg; flax 3.9 kg; Oxara 7.5 kg. Water dose remains open. Cast into timber lattice. Timber species is unverified in the current record."
+        },
+        {
+          "label": "TerraTimber earth",
+          "graph_ids": [
+            "terra"
+          ],
+          "selected": false,
+          "codes": "UUUOUUUUUUCC",
+          "sources": [
+            "V03"
+          ],
+          "scope": "Earthen material with reclaimed timber. Mix proportions and water dose are unverified. Timber species is unverified in the current record."
+        },
+        {
+          "label": "HORTUS compacted local earth",
+          "graph_ids": [
+            "hortus"
+          ],
+          "selected": false,
+          "codes": "UUUOUUUUUUCC",
+          "sources": [
+            "V04"
+          ],
+          "scope": "Locally excavated earth in timber-framed compression vaults. Factory recipe and climate remain open. Timber species is unverified in the current record."
+        },
+        {
+          "label": "ReGrow willow–earth infill",
+          "graph_ids": [
+            "regrow"
+          ],
+          "selected": false,
+          "codes": "UUUOUUUUUUCC",
+          "sources": [
+            "V05"
+          ],
+          "scope": "Willow framework with earth infill; straw-content variants investigated. Numeric formulation remains open."
+        },
+        {
+          "label": "ReSidence willow–earth ceiling",
+          "graph_ids": [
+            "residence"
+          ],
+          "selected": false,
+          "codes": "UUUOUUUUUUCC",
+          "sources": [
+            "V06"
+          ],
+          "scope": "Willow–earth ceilings in a timber building. Flax façade is a separate component and is not included in this recipe. Timber species is unverified in the current record."
+        },
+        {
+          "label": "TOVA site earth + sisal",
+          "graph_ids": [
+            "tova"
+          ],
+          "selected": false,
+          "codes": "UUCOUUUUUUCC",
+          "sources": [
+            "V07"
+          ],
+          "scope": "Inventory per m² wall: site earth 388.23 kg; clay 35.15 kg; water 35.86 kg; sisal 0.37 kg; enzyme 0.08 kg. Inventory includes naturally moist soil; not a dry-solids mixing ratio."
+        },
+        {
+          "label": "TECLA local earth",
+          "graph_ids": [
+            "tecla"
+          ],
+          "selected": false,
+          "codes": "UUUOUUUUUUCC",
+          "sources": [
+            "V08"
+          ],
+          "scope": "Printed unfired local earth. Verified fractions, grading and fresh water content remain open."
+        },
+        {
+          "label": "CobBauge soil slip + hemp shiv",
+          "graph_ids": [
+            "cobbauge"
+          ],
+          "selected": false,
+          "codes": "UUUOUUUUUUCC",
+          "sources": [
+            "V10"
+          ],
+          "scope": "UK3–hemp-shiv insulation trial labelled 50% hemp shiv in the source. Components weighed dry; rest 24 h; dry at 40 °C. Consult original mix table."
+        },
+        {
+          "label": "Embraced Wood 1:1 plaster/mortar",
+          "graph_ids": [
+            "embraced"
+          ],
+          "selected": false,
+          "codes": "UUUOCCUOUUCC",
+          "sources": [
+            "S4"
+          ],
+          "scope": "Blend of Claytec adhesive mortar and SanReMo clay plaster with straw. Blend denominator and added water not stated. Flax/sisal/jute were alternatives; jute rope used for demonstrator."
+        },
+        {
+          "label": "ReSidual earthen infill",
+          "graph_ids": [
+            "residual"
+          ],
+          "selected": false,
+          "codes": "UUUOUUUUUUCC",
+          "sources": [
+            "V15"
+          ],
+          "scope": "Timber offcuts with earthen composite infill. Project-specific formulation and conditioning remain open. Timber species is unverified in the current record."
+        },
+        {
+          "label": "Compressed-earth capsule blocks",
+          "graph_ids": [
+            "capsule"
+          ],
+          "selected": false,
+          "codes": "UUUOUUUUUUCC",
+          "sources": [
+            "V16"
+          ],
+          "scope": "Unstabilised compressed-earth blocks with dowel-laminated timber beams. Press water and conditioning remain open. Timber species is unverified in the current record."
+        },
+        {
+          "label": "Earth bricks + geopolymer joints",
+          "graph_ids": [
+            "hydric"
+          ],
+          "selected": false,
+          "codes": "UUUOUCUUCUCC",
+          "sources": [
+            "V17"
+          ],
+          "scope": "Earth bricks, timber and geopolymer joints in a wall system. Binder recipe and full chamber sequence remain unverified. Timber species is unverified in the current record."
+        },
+        {
+          "label": "Pourable earth — ibac / BC",
+          "graph_ids": [
+            "bond"
+          ],
+          "selected": false,
+          "codes": "UUUOUCUCUUCC",
+          "sources": [
+            "V18"
+          ],
+          "scope": "Two different pourable earth mixtures: ibac max aggregate 2 mm, BC max 8 mm with sodium-salt dispersant. Compared with 18 mm timber rods. Not one interchangeable recipe. Timber species is unverified in the current record."
+        },
+        {
+          "label": "Picas mortar — E / EL / ELC",
+          "graph_ids": [
+            "cavity"
+          ],
+          "selected": false,
+          "codes": "UUCOUCUUCUCC",
+          "sources": [
+            "V20"
+          ],
+          "scope": "Volume parts Picas:water:lime putty:curd cheese. E 8:1:0:0; EL 8:workable water:1:0; ELC 8:workable water:0.5:0.5. Picas includes earth, sand and chopped wheat straw. Timber species is unverified in the current record."
+        },
+        {
+          "label": "Conluto coarse rammed earth",
+          "graph_ids": [
+            "conluto"
+          ],
+          "selected": false,
+          "codes": "UUUOUCUCUUCC",
+          "sources": [
+            "V26"
+          ],
+          "scope": "Commercial coarse rammed earth, 0–22 mm grading. Full components: 60 mm CLT and 100 mm earth. Component fractions and compaction water not disclosed. Timber species is unverified in the current record."
+        },
+        {
+          "label": "Graded earth — Gradientenlehm",
+          "graph_ids": [
+            "gradient"
+          ],
+          "selected": false,
+          "codes": "UUUCUUUUUUCC",
+          "sources": [
+            "V27"
+          ],
+          "scope": "Programme varies earth, fibres and aggregates. No verified numeric recipe or named fibre resource in current record."
+        }
+      ]
+    },
+    "Fiber": {
+      "ids": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "F07",
+        "F09"
+      ],
+      "labels": [
+        "Wrapped-beam bending*",
+        "Corner tolerance",
+        "Anchor slip",
+        "Tension retention",
+        "Wet–dry robustness",
+        "Shape-lock evidence",
+        "Handling / reuse",
+        "Procurement"
+      ],
+      "materials": [
+        {
+          "label": "Twisted jute — winding",
+          "graph_ids": [
+            "jute"
+          ],
+          "selected": true,
+          "codes": "NOOUUUOO",
+          "sources": [
+            "S4"
+          ],
+          "scope": ""
+        },
+        {
+          "label": "Flax — yarn / roving",
+          "graph_ids": [
+            "flax"
+          ],
+          "selected": true,
+          "codes": "NOUUUCOC",
+          "sources": [
+            "S4",
+            "S12"
+          ],
+          "scope": "Beam and corner observations concern straight fibres; proposed winding strand may differ."
+        },
+        {
+          "label": "Sisal — twisted twine",
+          "graph_ids": [
+            "sisal"
+          ],
+          "selected": true,
+          "codes": "NOUUUUOU",
+          "sources": [
+            "S4"
+          ],
+          "scope": "Beam and corner observations concern straight sisal, not the proposed twisted twine."
+        },
+        {
+          "label": "Straw — dispersed stem fibre",
+          "graph_ids": [
+            "straw"
+          ],
+          "selected": false,
+          "codes": "UUUUUUCU",
+          "sources": [
+            "V05"
+          ],
+          "scope": "Documented resource; not interchangeable with continuous tensile winding. No matched anchor / lock tests."
+        },
+        {
+          "label": "Hemp shiv — aggregate",
+          "graph_ids": [
+            "hemp"
+          ],
+          "selected": false,
+          "codes": "UUUUUUCU",
+          "sources": [
+            "V10"
+          ],
+          "scope": "Documented resource; not interchangeable with continuous tensile winding. No matched anchor / lock tests."
+        },
+        {
+          "label": "Wheat straw — chopped",
+          "graph_ids": [
+            "wheat"
+          ],
+          "selected": false,
+          "codes": "UUUUUUCU",
+          "sources": [
+            "V20"
+          ],
+          "scope": "Documented resource; not interchangeable with continuous tensile winding. No matched anchor / lock tests."
+        },
+        {
+          "label": "Cellulose — composite constituent",
+          "graph_ids": [
+            "cellulose"
+          ],
+          "selected": false,
+          "codes": "UUUUUUCU",
+          "sources": [],
+          "scope": "Documented resource; not interchangeable with continuous tensile winding. No matched anchor / lock tests."
+        }
+      ]
+    }
+  },
+  "scope_notes": {
+    "Timber": "Evidence from drying / integration studies does not establish a paste-wetting speed ranking.",
+    "Clay": "Feedstocks, modified mixtures and fired comparators are distinct; plotted evidence is not their performance.",
+    "Earth": "Supplier adhesion values are on supplier test substrates; paste–wood adhesion is still to be measured.",
+    "Fiber": "*Beam bending is an assembly measurement. Chopped fibres / shiv are not continuous-winding substitutes."
+  },
+  "source_register": {
+    "S1": {
+      "title": "Grönquist et al. 2018 — thin beech bilayers",
+      "url": "https://doi.org/10.1371/journal.pone.0205607",
+      "locator": "Methods; Table 1; Fig. 3; results",
+      "kind": "Research"
+    },
+    "S2": {
+      "title": "Grönquist et al. 2019 — large-scale beech/spruce bilayers",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6744262/",
+      "locator": "Fig. 2; Results; experimental methods",
+      "kind": "Research"
+    },
+    "S3": {
+      "title": "Trummer et al. 2022 — Timber Earth Slab",
+      "url": "https://www.researchgate.net/publication/363553084_Digital_Design_and_Fabrication_Strategy_of_a_Hybrid_Timber-Earth_Floor_Slab",
+      "locator": "Section 3.3.2; 28-day moisture observations",
+      "kind": "Research"
+    },
+    "S4": {
+      "title": "Asa et al. 2024 — Embraced Wood",
+      "url": "https://www.researchgate.net/publication/377934398_Embraced_Wood_Circular_construction_method_for_composite_long-span_beams_from_unprocessed_reclaimed_timber_fibers_and_clay",
+      "locator": "Sections 3.1–3.1.3; Tables 1–2; preliminary unreplicated screening",
+      "kind": "Research"
+    },
+    "S5": {
+      "title": "Gosch et al. 2022 — controlled clay-shrinkage shaping",
+      "url": "https://www.researchgate.net/publication/363925739_A_controlled_shaping_method_through_the_shrinkage_of_clay",
+      "locator": "Sections 2.1.1–2.3",
+      "kind": "Research"
+    },
+    "S6": {
+      "title": "Goerg & Schneider — Type 209 sheet",
+      "url": "https://www.goerg-schneider.de/fileadmin/goergschneider/downloads/giessmasse/209%20D.pdf",
+      "locator": "Drying shrinkage; not fired absorption",
+      "kind": "Manufacturer"
+    },
+    "S7": {
+      "title": "Wolbring — FT-A 161 product specification",
+      "url": "https://shop.keramikbedarf-online.de/Tonmehl-weiss-fett-FT-A-161/1-FTA",
+      "locator": "Drying shrinkage; supplier preparation description",
+      "kind": "Supplier"
+    },
+    "S8": {
+      "title": "Bodmer — B128 fine",
+      "url": "https://www.bodmer-ton.ch/en/product/b128-fine",
+      "locator": "Wet-prepared unchamotted body; drying shrinkage",
+      "kind": "Manufacturer"
+    },
+    "S9": {
+      "title": "ClayTec — adhesive mortar 13.555",
+      "url": "https://claytec-lehm-in-bestform.px.media/plk/dB/Lehmklebe-undArmiermrtelProduktblatt.pdf",
+      "locator": "September 2026 sheet, page 2",
+      "kind": "Manufacturer"
+    },
+    "S10": {
+      "title": "ClayTec — Fein 06",
+      "url": "https://claytec-lehm-in-bestform.px.media/plk/W1/Lehm-Oberputzfein06Poduktblatt.pdf",
+      "locator": "September 2026 sheet, page 2",
+      "kind": "Manufacturer"
+    },
+    "S11": {
+      "title": "Takahashi et al. 2024 — HygroShell structural design and construction",
+      "url": "https://app.iass2024.org/files/IASS_2024_Paper_440.pdf",
+      "locator": "20 mm spruce actuation; five-day monitored deployment; existing vault extraction",
+      "kind": "Research"
+    },
+    "S12": {
+      "title": "Co-design of a natural fibre–timber hybrid structural system",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41776253/",
+      "locator": "Flax composite benchmark in existing evidence matrix; not a new dry-lock result",
+      "kind": "Research"
+    },
+    "S13": {
+      "title": "Ming et al. — Impact Printing",
+      "url": "https://doi.org/10.1089/3dp.2021.0068",
+      "locator": "Materials and Methods — Material characterization: B128 plus reported 25% fine grog (0–0.2 mm)",
+      "kind": "Research"
+    },
+    "V05": {
+      "title": "ReGrow Willow",
+      "url": "https://www.ddf-kit.de/regrow-willow",
+      "locator": "Existing vault study summary; not newly quantified here",
+      "kind": "Research / project record"
+    },
+    "V11": {
+      "title": "SEAM",
+      "url": "https://www.tu-braunschweig.de/ite/research/2024-sprayed-earth-additive-manufacturing-trr277-amc-a10-fp2/",
+      "locator": "Existing vault study summary; not newly quantified here",
+      "kind": "Research / project record"
+    },
+    "V21": {
+      "title": "Development of clay-composite plasters",
+      "url": "https://www.mdpi.com/1996-1944/16/14/4903",
+      "locator": "Existing vault study summary; not newly quantified here",
+      "kind": "Research / project record"
+    },
+    "V22": {
+      "title": "Shaping by Internal Material Frustration",
+      "url": "https://doi.org/10.1002/advs.202102171",
+      "locator": "Existing vault study summary; not newly quantified here",
+      "kind": "Research / project record"
+    },
+    "V23": {
+      "title": "Shape-Changing Clay-Dough",
+      "url": "https://handandmachine.org/index.php/2023/10/21/clay-dough-shape-changing-ceramics/",
+      "locator": "Existing vault study summary; not newly quantified here",
+      "kind": "Research / project record"
+    },
+    "V03": {
+      "title": "TerraTimber",
+      "url": "https://www.ddf-kit.de/construction-demonstrator",
+      "locator": "Existing vault study summary; not newly quantified here",
+      "kind": "Research / project record"
+    },
+    "V04": {
+      "title": "HORTUS",
+      "url": "https://www.herzogdemeuron.com/projects/543-hortus/",
+      "locator": "Existing vault study summary; not newly quantified here",
+      "kind": "Research / project record"
+    },
+    "V06": {
+      "title": "ReSidence",
+      "url": "https://www.ddf-kit.de/residence",
+      "locator": "Existing vault study summary; not newly quantified here",
+      "kind": "Research / project record"
+    },
+    "V07": {
+      "title": "TOVA",
+      "url": "https://iaac.net/projects/tova/",
+      "locator": "Existing vault study summary; not newly quantified here",
+      "kind": "Research / project record"
+    },
+    "V08": {
+      "title": "TECLA",
+      "url": "https://www.3dwasp.com/en/3d-printed-house-tecla/",
+      "locator": "Existing vault study summary; not newly quantified here",
+      "kind": "Research / project record"
+    },
+    "V10": {
+      "title": "CobBauge",
+      "url": "https://www.cobbauge.eu/wp-content/uploads/2022/09/CobBauge-Guide-for-Designers_EN.pdf",
+      "locator": "Existing vault study summary; not newly quantified here",
+      "kind": "Research / project record"
+    },
+    "V15": {
+      "title": "ReSidual",
+      "url": "https://www.ddf-kit.de/funded-research-projects/residual",
+      "locator": "Existing vault study summary; not newly quantified here",
+      "kind": "Research / project record"
+    },
+    "V16": {
+      "title": "Timber × Earth Capsule Floor",
+      "url": "https://www.bauhauserde.org/subpages/products-capsule-floor-plate",
+      "locator": "Existing vault study summary; not newly quantified here",
+      "kind": "Research / project record"
+    },
+    "V17": {
+      "title": "Hydric performance of timber–earth walls",
+      "url": "https://doi.org/10.1016/j.buildenv.2015.01.036",
+      "locator": "Existing vault study summary; not newly quantified here",
+      "kind": "Research / project record"
+    },
+    "V18": {
+      "title": "Bond behaviour of wood reinforcement in a clay matrix",
+      "url": "https://publications.rwth-aachen.de/record/1010758/files/1010758.pdf",
+      "locator": "Existing vault study summary; not newly quantified here",
+      "kind": "Research / project record"
+    },
+    "V20": {
+      "title": "Natural cavity filling in timber",
+      "url": "https://www.mdpi.com/2075-5309/13/2/550",
+      "locator": "Existing vault study summary; not newly quantified here",
+      "kind": "Research / project record"
+    },
+    "V26": {
+      "title": "Timber–Earth Structural Behaviour",
+      "url": "https://doi.org/10.1002/cepa.3290",
+      "locator": "Existing vault study summary; not newly quantified here",
+      "kind": "Research / project record"
+    },
+    "V27": {
+      "title": "Gradientenlehm",
+      "url": "https://www.ddf-kit.de/gradienten-lehm",
+      "locator": "Existing vault study summary; not newly quantified here",
+      "kind": "Research / project record"
+    }
+  }
+}

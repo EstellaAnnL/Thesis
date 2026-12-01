@@ -2,9 +2,17 @@
 
 Use [Test decisions](Test-Decisions.md) for revised deposition contrasts, fibre selection criteria, and winding comparisons. The [recipe and conditioning sheets](Recipes-and-Conditioning.md) supply source-specific starting values.
 
-## 1. Establish the timber response
+## Immediate priority: paste-to-timber wetting, not a drying-only benchmark
 
-Use one species, board batch and bilayer layup initially. If starting with beech, the Grönquist validation provides a published 120 × 20 mm plan size and a 20 °C chamber protocol stepping from 85% to 35% RH. Choose one actual layup from Table 1 rather than combining the paper’s experimental and parametric model thicknesses. If switching to spruce, calibrate the bare-strip response first. Track the longitudinal, radial and tangential directions separately for both layers. Measure curvature in the same fixture, orientation and coordinate system at each time point. [Published methods and Table 1](https://doi.org/10.1371/journal.pone.0205607)
+The revised [conclusion](Material-Review-Conclusion.md#Immediate%20experiment%20and%20pass%20criteria) is the governing first-round protocol. Start with initially equilibrated beech at constant proposed 20 ± 2 °C and 50 ± 5% RH, and apply wet Type 209 paste (100 g powder + 30 g water). First verify wood water uptake, then associated curvature, then deposit integrity. Do not combine this test with a global RH drop or pre-soaking of every coupon.
+
+Use bare, water-only, film-only, isolated wet paste, and direct-contact wet paste controls. Record local RH as the wet donor can also humidify nearby air. Measure wood moisture independently of total assembly mass; any sacrificial measurement must control residue and surface-water error. Include separate moisture replicates, not just repeated images of curvature specimens. These controls do not by themselves partition liquid and vapour transport.
+
+Screen beech, spruce and pine with the water-only positive control first. Use one selected stock for the paste comparison. Fibre locking and pattern/thickness optimisation follow a repeatable moisture-transfer result. Proposed recipes are marked separately from published values in the conclusion.
+
+## 1. Optional reference calibration: published drying experiment
+
+For a separate drying-reference block, use one species, board batch and bilayer layup initially. If starting with beech, the Grönquist validation provides a published 120 × 20 mm plan size and a 20 °C chamber protocol stepping from 85% to 35% RH. Choose one actual layup from Table 1 rather than combining the paper’s experimental and parametric model thicknesses. If switching to spruce, calibrate the bare-strip response first. Track the longitudinal, radial and tangential directions separately for both layers. Measure curvature in the same fixture, orientation and coordinate system at each time point. [Published methods and Table 1](https://doi.org/10.1371/journal.pone.0205607)
 
 ## 2. Isolate the effect of clay deposition
 

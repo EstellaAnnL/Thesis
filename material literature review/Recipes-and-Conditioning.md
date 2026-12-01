@@ -33,3 +33,16 @@ Use these values with the cited material, specimen scale, and process. **RH** is
 | [Clay-composite plasters](https://doi.org/10.3390/ma16144903) | 23 ± 2 °C | 65 ± 1% | Demould after 24 h, then condition about 40 d to constant mass. Use the cited substrate preparation for adhesion comparisons. |
 
 These are distinct published protocols. A combined timber–clay pilot needs one declared shared climate per comparison block. Hold ambient conditions fixed when comparing deposition patterns, then vary them in a separate block.
+
+
+## Current preparation references added for the moisture-transfer pilot (1 December 2026)
+
+The [revised conclusion](Material-Review-Conclusion.md) distinguishes published preparations from proposed timber-contact recipes.
+
+| Material | Manufacturer preparation and evidence | Limitation |
+| --- | --- | --- |
+| [ClayTec Lehmklebe- und Armiermörtel 13.555, September 2026 sheet](https://claytec-lehm-in-bestform.px.media/plk/dB/Lehmklebe-undArmiermrtelProduktblatt.pdf) | 25 kg dry product into 8–9 L water; rest 30 min and remix. Equivalent 32–36 g water/100 g dry product. Reports dry compressive strength 3.9 MPa and adhesion 0.85 MPa. | Contains multiple mineral constituents, plant fibres and cellulose. Does not establish wet-layer strength or bond to moving raw veneer. |
+| [ClayTec Fein 06, September 2026 sheet](https://claytec-lehm-in-bestform.px.media/plk/W1/Lehm-Oberputzfein06Poduktblatt.pdf) | Approximately 20–23% added water; also rounded to 5–6 L/25 kg. Proposed pilot point 22 g/100 g dry product. Reports dry compression 2.0 MPa, flexure 0.9 MPa, adhesion 0.10 MPa; 2–3 mm layers. | Contains cellulose. Supplier product tests are not our timber–paste assembly measurements. |
+| [Bodmer B128 fine](https://www.bodmer-ton.ch/en/product/b128-fine) | Unchamotted wet-prepared stoneware body; approximately 7% manufacturer drying shrinkage. | No verified factory water fraction or unfired timber-contact strength. Use dry-equivalent water accounting, not an assumed fresh mass ratio. |
+
+Clay body supplier drying-shrinkage numbers were obtained under different procedures; they indicate screening risks, not a standardized ranking. Firing water-absorption figures must not be used to predict water release by unfired paste.

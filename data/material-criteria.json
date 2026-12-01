@@ -1,0 +1,1341 @@
+{
+  "date": "2026-12-01",
+  "sources": {
+    "S1": {
+      "title": "Grönquist et al. 2018 — thin beech bilayers",
+      "url": "https://doi.org/10.1371/journal.pone.0205607",
+      "locator": "Methods; Table 1; Fig. 3; results",
+      "kind": "Research"
+    },
+    "S2": {
+      "title": "Grönquist et al. 2019 — large-scale beech/spruce bilayers",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6744262/",
+      "locator": "Fig. 2; Results; experimental methods",
+      "kind": "Research"
+    },
+    "S3": {
+      "title": "Trummer et al. 2022 — Timber Earth Slab",
+      "url": "https://www.researchgate.net/publication/363553084_Digital_Design_and_Fabrication_Strategy_of_a_Hybrid_Timber-Earth_Floor_Slab",
+      "locator": "Section 3.3.2; 28-day moisture observations",
+      "kind": "Research"
+    },
+    "S4": {
+      "title": "Asa et al. 2024 — Embraced Wood",
+      "url": "https://www.researchgate.net/publication/377934398_Embraced_Wood_Circular_construction_method_for_composite_long-span_beams_from_unprocessed_reclaimed_timber_fibers_and_clay",
+      "locator": "Sections 3.1–3.1.3; Tables 1–2; preliminary unreplicated screening",
+      "kind": "Research"
+    },
+    "S5": {
+      "title": "Gosch et al. 2022 — controlled clay-shrinkage shaping",
+      "url": "https://www.researchgate.net/publication/363925739_A_controlled_shaping_method_through_the_shrinkage_of_clay",
+      "locator": "Sections 2.1.1–2.3",
+      "kind": "Research"
+    },
+    "S6": {
+      "title": "Goerg & Schneider — Type 209 sheet",
+      "url": "https://www.goerg-schneider.de/fileadmin/goergschneider/downloads/giessmasse/209%20D.pdf",
+      "locator": "Drying shrinkage; not fired absorption",
+      "kind": "Manufacturer"
+    },
+    "S7": {
+      "title": "Wolbring — FT-A 161 product specification",
+      "url": "https://shop.keramikbedarf-online.de/Tonmehl-weiss-fett-FT-A-161/1-FTA",
+      "locator": "Drying shrinkage; supplier preparation description",
+      "kind": "Supplier"
+    },
+    "S8": {
+      "title": "Bodmer — B128 fine",
+      "url": "https://www.bodmer-ton.ch/en/product/b128-fine",
+      "locator": "Wet-prepared unchamotted body; drying shrinkage",
+      "kind": "Manufacturer"
+    },
+    "S9": {
+      "title": "ClayTec — adhesive mortar 13.555",
+      "url": "https://claytec-lehm-in-bestform.px.media/plk/dB/Lehmklebe-undArmiermrtelProduktblatt.pdf",
+      "locator": "September 2026 sheet, page 2",
+      "kind": "Manufacturer"
+    },
+    "S10": {
+      "title": "ClayTec — Fein 06",
+      "url": "https://claytec-lehm-in-bestform.px.media/plk/W1/Lehm-Oberputzfein06Poduktblatt.pdf",
+      "locator": "September 2026 sheet, page 2",
+      "kind": "Manufacturer"
+    },
+    "S11": {
+      "title": "Takahashi et al. 2024 — HygroShell structural design and construction",
+      "url": "https://app.iass2024.org/files/IASS_2024_Paper_440.pdf",
+      "locator": "20 mm spruce actuation; five-day monitored deployment; existing vault extraction",
+      "kind": "Research"
+    },
+    "S12": {
+      "title": "Co-design of a natural fibre–timber hybrid structural system",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41776253/",
+      "locator": "Flax composite benchmark in existing evidence matrix; not a new dry-lock result",
+      "kind": "Research"
+    },
+    "S13": {
+      "title": "Ming et al. — Impact Printing",
+      "url": "https://doi.org/10.1089/3dp.2021.0068",
+      "locator": "Materials and Methods — Material characterization: B128 plus reported 25% fine grog (0–0.2 mm)",
+      "kind": "Research"
+    }
+  },
+  "plots": [
+    {
+      "id": "T01",
+      "family": "Timber",
+      "title": "Moisture uptake from the donor",
+      "metric": "Wood MC gain; measured independently of paste",
+      "priority": "Immediate gate",
+      "kind": "dumbbell",
+      "rows": [
+        {
+          "label": "Slab timber",
+          "status": "Numeric",
+          "note": "Species not resolved here",
+          "value": 8.1,
+          "end": 27.7,
+          "source": "S3"
+        }
+      ],
+      "conclusion": "Wet earth can supply water to wood; species ordering remains untested.",
+      "limits": "Endpoints over 28 days; covered/humidified slab. Not veneer kinetics. No interpolated time series.",
+      "sources": [
+        "S3"
+      ],
+      "unit": "% wood MC",
+      "maximum": 35
+    },
+    {
+      "id": "T02",
+      "family": "Timber",
+      "title": "Response speed",
+      "metric": "Time to a declared curvature threshold under paste wetting",
+      "priority": "Immediate gate",
+      "kind": "evidence",
+      "rows": [
+        {
+          "label": "Beech",
+          "status": "Indirect",
+          "note": "Drying observations at 1–48 h",
+          "value": "",
+          "end": null,
+          "source": "S1"
+        },
+        {
+          "label": "Spruce",
+          "status": "Indirect",
+          "note": "HygroShell: five-day deployment",
+          "value": null,
+          "end": null,
+          "source": "S11"
+        },
+        {
+          "label": "Pine",
+          "status": "Missing",
+          "note": "No comparable paste-wetting time",
+          "value": null,
+          "end": null,
+          "source": null
+        }
+      ],
+      "conclusion": "The fastest species cannot yet be identified.",
+      "limits": "Observation windows are not response-time measurements; thickness and exposure differ.",
+      "sources": [
+        "S1",
+        "S11"
+      ],
+      "unit": "",
+      "maximum": null
+    },
+    {
+      "id": "T03",
+      "family": "Timber",
+      "title": "Actuation magnitude and sensitivity",
+      "metric": "Curvature at reported 48 h endpoint",
+      "priority": "Immediate gate",
+      "kind": "numeric",
+      "rows": [
+        {
+          "label": "Beech: r = 0.17",
+          "status": "Numeric",
+          "note": "Reported approximate endpoint",
+          "value": 4.5,
+          "end": null,
+          "source": "S1"
+        },
+        {
+          "label": "Beech: r = 0.49",
+          "status": "Numeric",
+          "note": "Different thickness ratio",
+          "value": 1.5,
+          "end": null,
+          "source": "S1"
+        }
+      ],
+      "conclusion": "Bilayer geometry changes curvature markedly within one species.",
+      "limits": "Drying at 35% RH, 20 °C; r = passive / total thickness. Not the proposed veneer layup.",
+      "sources": [
+        "S1"
+      ],
+      "unit": "m⁻¹ curvature",
+      "maximum": 5
+    },
+    {
+      "id": "T04",
+      "family": "Timber",
+      "title": "Repeatability and stock variability",
+      "metric": "Replicated curvature / uptake variance at matched conditions",
+      "priority": "Screening",
+      "kind": "evidence",
+      "rows": [
+        {
+          "label": "Beech",
+          "status": "Indirect",
+          "note": "Replicated drying validation; no matched wetting CV",
+          "value": null,
+          "end": null,
+          "source": "S1"
+        },
+        {
+          "label": "Spruce",
+          "status": "Indirect",
+          "note": "Replicated large-bilayer drying study",
+          "value": null,
+          "end": null,
+          "source": "S2"
+        },
+        {
+          "label": "Pine",
+          "status": "Missing",
+          "note": "No comparable hygromorph variance extracted",
+          "value": null,
+          "end": null,
+          "source": null
+        }
+      ],
+      "conclusion": "Rank stocks after replicated wetting tests, not by species name alone.",
+      "limits": "Replication exists in related tests; no common species-level coefficient of variation is available.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "unit": "",
+      "maximum": null
+    },
+    {
+      "id": "T05",
+      "family": "Timber",
+      "title": "Wood and glue-line integrity",
+      "metric": "Cracking or delamination during actuation",
+      "priority": "Screening",
+      "kind": "evidence",
+      "rows": [
+        {
+          "label": "Beech",
+          "status": "Observation",
+          "note": "Neither reported in tested drying bilayers",
+          "value": null,
+          "end": null,
+          "source": "S2"
+        },
+        {
+          "label": "Spruce",
+          "status": "Observation",
+          "note": "Neither reported in tested drying bilayers",
+          "value": null,
+          "end": null,
+          "source": "S2"
+        },
+        {
+          "label": "Pine",
+          "status": "Missing",
+          "note": "No comparable actuator integrity test",
+          "value": null,
+          "end": null,
+          "source": null
+        }
+      ],
+      "conclusion": "Both tested species passed that drying regime; verify the wet-contact layup.",
+      "limits": "15–45 mm total bilayers. Does not validate 0.6 + 0.6 mm plies under paste wetting.",
+      "sources": [
+        "S2"
+      ],
+      "unit": "",
+      "maximum": null
+    },
+    {
+      "id": "T06",
+      "family": "Timber",
+      "title": "Reversibility and moisture-cycle drift",
+      "metric": "Residual curvature and bond damage across wet–dry cycles",
+      "priority": "Later gate",
+      "kind": "evidence",
+      "rows": [
+        {
+          "label": "Beech",
+          "status": "Missing",
+          "note": "No matched paste-cycle result extracted",
+          "value": null,
+          "end": null,
+          "source": null
+        },
+        {
+          "label": "Spruce",
+          "status": "Missing",
+          "note": "No matched paste-cycle result extracted",
+          "value": null,
+          "end": null,
+          "source": null
+        },
+        {
+          "label": "Pine",
+          "status": "Missing",
+          "note": "No matched paste-cycle result extracted",
+          "value": null,
+          "end": null,
+          "source": null
+        }
+      ],
+      "conclusion": "No durability ordering is supported for this assembly.",
+      "limits": "Missing in the reviewed extraction does not mean absent from all wood literature.",
+      "sources": [
+        "S1",
+        "S2",
+        "S4"
+      ],
+      "unit": "",
+      "maximum": null
+    },
+    {
+      "id": "T07",
+      "family": "Timber",
+      "title": "Specimen preparation and comparability",
+      "metric": "Documented grain, layer ratio, thickness and adhesive",
+      "priority": "Feasibility",
+      "kind": "evidence",
+      "rows": [
+        {
+          "label": "Beech",
+          "status": "Preparation",
+          "note": "Thin cross-ply method documented",
+          "value": null,
+          "end": null,
+          "source": "S1"
+        },
+        {
+          "label": "Spruce",
+          "status": "Preparation",
+          "note": "Thick cross-ply method documented",
+          "value": null,
+          "end": null,
+          "source": "S2"
+        },
+        {
+          "label": "Pine",
+          "status": "Indirect",
+          "note": "Clay-beam specimen; different purpose",
+          "value": null,
+          "end": null,
+          "source": "S4"
+        }
+      ],
+      "conclusion": "Beech has the most directly reusable thin-bilayer protocol.",
+      "limits": "Preparation evidence, not a strength or speed score. Match geometry and growth-ring orientation.",
+      "sources": [
+        "S1",
+        "S2",
+        "S4"
+      ],
+      "unit": "",
+      "maximum": null
+    },
+    {
+      "id": "T09",
+      "family": "Timber",
+      "title": "Procurement and preparation burden",
+      "metric": "Matched raw veneer: thickness, stock, price and lead time",
+      "priority": "Feasibility",
+      "kind": "evidence",
+      "rows": [
+        {
+          "label": "Beech",
+          "status": "Missing",
+          "note": "No matched delivered-cost dataset",
+          "value": null,
+          "end": null,
+          "source": null
+        },
+        {
+          "label": "Spruce",
+          "status": "Missing",
+          "note": "No matched delivered-cost dataset",
+          "value": null,
+          "end": null,
+          "source": null
+        },
+        {
+          "label": "Pine",
+          "status": "Missing",
+          "note": "Identified species / sapwood lot needed",
+          "value": null,
+          "end": null,
+          "source": null
+        }
+      ],
+      "conclusion": "Availability can reorder the pilot only after stock is confirmed.",
+      "limits": "Existing buying links are not verified comparative prices, stock or laboratory preparation times.",
+      "sources": [
+        "S1",
+        "S2",
+        "S4"
+      ],
+      "unit": "",
+      "maximum": null
+    },
+    {
+      "id": "P01",
+      "family": "Clay and Earth",
+      "title": "Actual water delivery into timber",
+      "metric": "Wood and earth moisture endpoints in one slab study",
+      "priority": "Immediate gate",
+      "kind": "dumbbell",
+      "rows": [
+        {
+          "label": "Timber",
+          "status": "Numeric",
+          "note": "Water recipient",
+          "value": 8.1,
+          "end": 27.7,
+          "source": "S3"
+        },
+        {
+          "label": "Earth infill",
+          "status": "Numeric",
+          "note": "Water donor / drying",
+          "value": 8,
+          "end": 4,
+          "source": "S3"
+        }
+      ],
+      "conclusion": "Transfer is plausible; none of C1–C3 / E1–E3 is yet validated on veneer.",
+      "limits": "Different material moisture bases; arrows show within-material change only. Do not equate the percentages.",
+      "sources": [
+        "S3"
+      ],
+      "unit": "reported moisture %",
+      "maximum": 35
+    },
+    {
+      "id": "P02",
+      "family": "Clay and Earth",
+      "title": "Delivery rate and usable wet-contact duration",
+      "metric": "Uptake flux / time-resolved donor-to-wood transport",
+      "priority": "Immediate gate",
+      "kind": "evidence",
+      "rows": [
+        {
+          "label": "Type 209",
+          "status": "Missing",
+          "note": "No timber-contact flux extracted",
+          "value": null,
+          "end": null,
+          "source": null
+        },
+        {
+          "label": "FT-A 161",
+          "status": "Missing",
+          "note": "No timber-contact flux extracted",
+          "value": null,
+          "end": null,
+          "source": null
+        },
+        {
+          "label": "B128",
+          "status": "Missing",
+          "note": "No timber-contact flux extracted",
+          "value": null,
+          "end": null,
+          "source": null
+        },
+        {
+          "label": "Mortar / Fein 06",
+          "status": "Missing",
+          "note": "No timber-contact flux extracted",
+          "value": null,
+          "end": null,
+          "source": null
+        },
+        {
+          "label": "Local earth",
+          "status": "Missing",
+          "note": "Source-dependent; untested",
+          "value": null,
+          "end": null,
+          "source": null
+        }
+      ],
+      "conclusion": "Water release speed must be measured; high water storage is insufficient.",
+      "limits": "The slab endpoints do not establish early-time release rates for these recipes.",
+      "sources": [
+        "S3",
+        "S5",
+        "S7",
+        "S8",
+        "S9",
+        "S10"
+      ],
+      "unit": "",
+      "maximum": null
+    },
+    {
+      "id": "P03",
+      "family": "Clay and Earth",
+      "title": "Water inventory and reporting basis",
+      "metric": "Published preparation water / dry solids",
+      "priority": "Screening",
+      "kind": "range",
+      "rows": [
+        {
+          "label": "Type 209, neat",
+          "status": "Numeric",
+          "note": "Published research formulation",
+          "value": 30,
+          "end": 30,
+          "source": "S5"
+        },
+        {
+          "label": "ClayTec 13.555",
+          "status": "Numeric",
+          "note": "Manufacturer working range",
+          "value": 32,
+          "end": 36,
+          "source": "S9"
+        },
+        {
+          "label": "ClayTec Fein 06",
+          "status": "Numeric",
+          "note": "Manufacturer approximate range",
+          "value": 20,
+          "end": 23,
+          "source": "S10"
+        },
+        {
+          "label": "FT-A / B128 / local",
+          "status": "Missing",
+          "note": "No published dose for our proposed recipes",
+          "value": null,
+          "end": null,
+          "source": null
+        }
+      ],
+      "conclusion": "Higher preparation water is not evidence of faster delivery or better strength.",
+      "limits": "Ranges refer to different bodies and applications; proposed 25/30/35 g ladders are not published results.",
+      "sources": [
+        "S5",
+        "S9",
+        "S10"
+      ],
+      "unit": "g water / 100 g dry solids",
+      "maximum": 40
+    },
+    {
+      "id": "P04",
+      "family": "Clay and Earth",
+      "title": "Workability and deposition compatibility",
+      "metric": "Extrusion or thin-layer preparation demonstrated",
+      "priority": "Screening",
+      "kind": "evidence",
+      "rows": [
+        {
+          "label": "Type 209",
+          "status": "Observation",
+          "note": "Extrusion demonstrated at 100:30",
+          "value": null,
+          "end": null,
+          "source": "S5"
+        },
+        {
+          "label": "FT-A 161",
+          "status": "Preparation",
+          "note": "Powder mixed with water; no matched extrusion test",
+          "value": null,
+          "end": null,
+          "source": "S7"
+        },
+        {
+          "label": "Modified B128",
+          "status": "Indirect",
+          "note": "Impact printing with 25% fine grog",
+          "value": null,
+          "end": null,
+          "source": "S13"
+        },
+        {
+          "label": "Mortar / Fein 06",
+          "status": "Preparation",
+          "note": "Thin-layer application documented",
+          "value": null,
+          "end": null,
+          "source": "S9"
+        },
+        {
+          "label": "Local earth",
+          "status": "Missing",
+          "note": "No qualified mixture yet",
+          "value": null,
+          "end": null,
+          "source": null
+        }
+      ],
+      "conclusion": "Qualify deposition on the intended apparatus; process precedents differ.",
+      "limits": "Impact Printing used modified B128, not the current unchamotted B128 body. Deposition remains to be calibrated on veneer.",
+      "sources": [
+        "S5",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S13"
+      ],
+      "unit": "",
+      "maximum": null
+    },
+    {
+      "id": "P05",
+      "family": "Clay and Earth",
+      "title": "Wet shape retention and indentation resistance",
+      "metric": "Slump and line-load indentation before drying",
+      "priority": "Screening",
+      "kind": "evidence",
+      "rows": [
+        {
+          "label": "Type 209",
+          "status": "Missing",
+          "note": "No common wet-load test extracted",
+          "value": null,
+          "end": null,
+          "source": null
+        },
+        {
+          "label": "FT-A 161 / B128",
+          "status": "Missing",
+          "note": "No common wet-load test extracted",
+          "value": null,
+          "end": null,
+          "source": null
+        },
+        {
+          "label": "ClayTec 13.555",
+          "status": "Missing",
+          "note": "Dry strength does not measure wet resistance",
+          "value": null,
+          "end": null,
+          "source": null
+        },
+        {
+          "label": "Fein 06 / local",
+          "status": "Missing",
+          "note": "No common wet-load test extracted",
+          "value": null,
+          "end": null,
+          "source": null
+        }
+      ],
+      "conclusion": "Keep a wet-load gate alongside the moisture-transfer gate.",
+      "limits": "Do not substitute dry compressive strength for wet shape retention or winding readiness.",
+      "sources": [
+        "S5",
+        "S7",
+        "S8",
+        "S9",
+        "S10"
+      ],
+      "unit": "",
+      "maximum": null
+    },
+    {
+      "id": "P06",
+      "family": "Clay and Earth",
+      "title": "Dry mechanical performance",
+      "metric": "Manufacturer dry compressive strength",
+      "priority": "Screening",
+      "kind": "numeric",
+      "rows": [
+        {
+          "label": "ClayTec 13.555",
+          "status": "Numeric",
+          "note": "Commercial product test",
+          "value": 3.9,
+          "end": null,
+          "source": "S9"
+        },
+        {
+          "label": "ClayTec Fein 06",
+          "status": "Numeric",
+          "note": "Commercial product test",
+          "value": 2.0,
+          "end": null,
+          "source": "S10"
+        },
+        {
+          "label": "C1–C3 / local recipe",
+          "status": "Missing",
+          "note": "No matched dry strength verified",
+          "value": null,
+          "end": null,
+          "source": null
+        }
+      ],
+      "conclusion": "13.555 is the stronger reported compression comparator; assembly performance is open.",
+      "limits": "Supplier tests / intended substrates; not wet values or flexural performance of the combined actuator.",
+      "sources": [
+        "S9",
+        "S10"
+      ],
+      "unit": "MPa compression",
+      "maximum": 4.5
+    },
+    {
+      "id": "P07",
+      "family": "Clay and Earth",
+      "title": "Drying shrinkage and cracking risk",
+      "metric": "Supplier drying shrinkage of unmodified products",
+      "priority": "Screening",
+      "kind": "numeric",
+      "rows": [
+        {
+          "label": "Type 209 body",
+          "status": "Numeric",
+          "note": "Manufacturer value",
+          "value": 3.0,
+          "end": null,
+          "source": "S6"
+        },
+        {
+          "label": "FT-A 161 body",
+          "status": "Numeric",
+          "note": "Supplier value",
+          "value": 4.3,
+          "end": null,
+          "source": "S7"
+        },
+        {
+          "label": "B128 fine body",
+          "status": "Numeric",
+          "note": "Manufacturer approximate value",
+          "value": 7.0,
+          "end": null,
+          "source": "S8"
+        },
+        {
+          "label": "ClayTec Fein 06",
+          "status": "Numeric",
+          "note": "Manufacturer value",
+          "value": 4.0,
+          "end": null,
+          "source": "S10"
+        },
+        {
+          "label": "Sanded / local recipes",
+          "status": "Missing",
+          "note": "No measured shrinkage yet",
+          "value": null,
+          "end": null,
+          "source": null
+        }
+      ],
+      "conclusion": "B128 merits a shrinkage check; these numbers do not rank the sanded recipes.",
+      "limits": "Different supplier procedures. Shrinkage is not crack density, and fired absorption is excluded.",
+      "sources": [
+        "S6",
+        "S7",
+        "S8",
+        "S10"
+      ],
+      "unit": "% linear drying shrinkage",
+      "maximum": 8
+    },
+    {
+      "id": "P08",
+      "family": "Clay and Earth",
+      "title": "Adhesion and interface reliability",
+      "metric": "Manufacturer adhesion strength",
+      "priority": "Screening",
+      "kind": "numeric",
+      "rows": [
+        {
+          "label": "ClayTec 13.555",
+          "status": "Numeric",
+          "note": "Specified product test",
+          "value": 0.85,
+          "end": null,
+          "source": "S9"
+        },
+        {
+          "label": "ClayTec Fein 06",
+          "status": "Numeric",
+          "note": "Specified product test",
+          "value": 0.1,
+          "end": null,
+          "source": "S10"
+        },
+        {
+          "label": "C1–C3 / local recipe",
+          "status": "Missing",
+          "note": "Raw-veneer adhesion unverified",
+          "value": null,
+          "end": null,
+          "source": null
+        }
+      ],
+      "conclusion": "Use 13.555 as an adhesion comparator; test on the actual bending wood.",
+      "limits": "No transfer of supplier substrate values to wet, moving veneer. Strong adhesion can also restrain motion.",
+      "sources": [
+        "S9",
+        "S10"
+      ],
+      "unit": "MPa adhesion",
+      "maximum": 1
+    },
+    {
+      "id": "P09",
+      "family": "Clay and Earth",
+      "title": "Compatibility with timber actuation",
+      "metric": "Curvature caused by wood uptake versus paste restraint",
+      "priority": "Immediate gate",
+      "kind": "evidence",
+      "rows": [
+        {
+          "label": "Type 209",
+          "status": "Indirect",
+          "note": "Clay shrinkage itself shapes a carrier",
+          "value": null,
+          "end": null,
+          "source": "S5"
+        },
+        {
+          "label": "Other C/E recipes",
+          "status": "Missing",
+          "note": "No separated actuator mechanisms yet",
+          "value": null,
+          "end": null,
+          "source": null
+        },
+        {
+          "label": "Timber Earth Slab",
+          "status": "Indirect",
+          "note": "Moisture uptake, not a hygromorph test",
+          "value": null,
+          "end": null,
+          "source": "S3"
+        }
+      ],
+      "conclusion": "Curvature alone cannot prove moisture-triggered wood actuation.",
+      "limits": "Use wood-MC measurement and water-only / isolated-paste controls; quantify load, adhesion and shrinkage.",
+      "sources": [
+        "S3",
+        "S5"
+      ],
+      "unit": "",
+      "maximum": null
+    },
+    {
+      "id": "P10",
+      "family": "Clay and Earth",
+      "title": "Wet–dry durability and rewetting stability",
+      "metric": "Retained bond / strength / geometry after RH cycling",
+      "priority": "Later gate",
+      "kind": "evidence",
+      "rows": [
+        {
+          "label": "C1–C3 recipes",
+          "status": "Missing",
+          "note": "No combined-assembly cycle data",
+          "value": null,
+          "end": null,
+          "source": null
+        },
+        {
+          "label": "ClayTec 13.555",
+          "status": "Missing",
+          "note": "No moving-veneer cycle data",
+          "value": null,
+          "end": null,
+          "source": null
+        },
+        {
+          "label": "Fein 06 / local",
+          "status": "Missing",
+          "note": "No moving-veneer cycle data",
+          "value": null,
+          "end": null,
+          "source": null
+        }
+      ],
+      "conclusion": "No candidate wins on cycling durability from the current extraction.",
+      "limits": "Supplier application guidance does not establish a permanent lock after repeated rewetting.",
+      "sources": [
+        "S5",
+        "S9",
+        "S10"
+      ],
+      "unit": "",
+      "maximum": null
+    },
+    {
+      "id": "P11",
+      "family": "Clay and Earth",
+      "title": "Composition control and reproducibility",
+      "metric": "Known water basis, dry constituents, lot and grading",
+      "priority": "Evidence",
+      "kind": "evidence",
+      "rows": [
+        {
+          "label": "Type 209",
+          "status": "Preparation",
+          "note": "Named powder; 100:30 water basis",
+          "value": null,
+          "end": null,
+          "source": "S5"
+        },
+        {
+          "label": "FT-A 161",
+          "status": "Preparation",
+          "note": "Named powder; water dose proposed",
+          "value": null,
+          "end": null,
+          "source": "S7"
+        },
+        {
+          "label": "B128",
+          "status": "Preparation",
+          "note": "Named wet body; initial water must be measured",
+          "value": null,
+          "end": null,
+          "source": "S8"
+        },
+        {
+          "label": "Commercial earth",
+          "status": "Preparation",
+          "note": "Preparation known; internal ratios proprietary",
+          "value": null,
+          "end": null,
+          "source": "S9"
+        },
+        {
+          "label": "Local earth",
+          "status": "Missing",
+          "note": "Characterization and source lot needed",
+          "value": null,
+          "end": null,
+          "source": null
+        }
+      ],
+      "conclusion": "Named products improve reproducibility without revealing every mineral fraction.",
+      "limits": "Impact Printing added 25% fine grog to B128. Its material is not identical to the neat retail body or our sanded trial.",
+      "sources": [
+        "S5",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S13"
+      ],
+      "unit": "",
+      "maximum": null
+    },
+    {
+      "id": "P12",
+      "family": "Clay and Earth",
+      "title": "Procurement and preparation burden",
+      "metric": "Dry batching, wet-stock correction and soil characterization",
+      "priority": "Feasibility",
+      "kind": "evidence",
+      "rows": [
+        {
+          "label": "Type 209 / FT-A",
+          "status": "Preparation",
+          "note": "Dry weighing and mixing",
+          "value": null,
+          "end": null,
+          "source": "S5"
+        },
+        {
+          "label": "B128",
+          "status": "Preparation",
+          "note": "Wet stock requires water correction",
+          "value": null,
+          "end": null,
+          "source": "S8"
+        },
+        {
+          "label": "Mortar / Fein 06",
+          "status": "Preparation",
+          "note": "Specified water addition; mortar rests 30 min",
+          "value": null,
+          "end": null,
+          "source": "S9"
+        },
+        {
+          "label": "Local earth",
+          "status": "Missing",
+          "note": "Sieve / dry-equivalent accounting needed",
+          "value": null,
+          "end": null,
+          "source": null
+        }
+      ],
+      "conclusion": "Dry named products simplify batching; no delivered-cost ranking is established.",
+      "limits": "Preparation steps differ; a current quote, delivery date and actual lab time must decide procurement.",
+      "sources": [
+        "S5",
+        "S7",
+        "S8",
+        "S9",
+        "S10"
+      ],
+      "unit": "",
+      "maximum": null
+    },
+    {
+      "id": "F01",
+      "family": "Fiber",
+      "title": "Load-carrying capacity",
+      "metric": "Wrapped-beam bending strength — indirect strand evidence",
+      "priority": "Later gate",
+      "kind": "numeric",
+      "rows": [
+        {
+          "label": "Straight flax wrap",
+          "status": "Numeric",
+          "note": "Beam specimen, not fibre tensile strength",
+          "value": 19.3,
+          "end": null,
+          "source": "S4"
+        },
+        {
+          "label": "Twisted jute wrap",
+          "status": "Numeric",
+          "note": "Beam specimen, not fibre tensile strength",
+          "value": 14.9,
+          "end": null,
+          "source": "S4"
+        },
+        {
+          "label": "Straight sisal wrap",
+          "status": "Numeric",
+          "note": "Beam specimen, not fibre tensile strength",
+          "value": 12.5,
+          "end": null,
+          "source": "S4"
+        }
+      ],
+      "conclusion": "Flax led this exploratory beam test; intrinsic strand breaking loads remain open.",
+      "limits": "Preliminary unreplicated screening. Species and strand format differ; no error bars or general ranking.",
+      "sources": [
+        "S4"
+      ],
+      "unit": "MPa beam bending",
+      "maximum": 22
+    },
+    {
+      "id": "F02",
+      "family": "Fiber",
+      "title": "Corner and abrasion tolerance",
+      "metric": "Observed fibre damage at beam corners",
+      "priority": "Later gate",
+      "kind": "evidence",
+      "rows": [
+        {
+          "label": "Straight flax",
+          "status": "Observation",
+          "note": "Corner tearing reported",
+          "value": null,
+          "end": null,
+          "source": "S4"
+        },
+        {
+          "label": "Twisted jute",
+          "status": "Observation",
+          "note": "No corner tears reported",
+          "value": null,
+          "end": null,
+          "source": "S4"
+        },
+        {
+          "label": "Straight sisal",
+          "status": "Observation",
+          "note": "Corner tearing reported",
+          "value": null,
+          "end": null,
+          "source": "S4"
+        }
+      ],
+      "conclusion": "Jute-first is a handling choice; test actual strands on radiused anchors.",
+      "limits": "Corner observation is not a quantified abrasion-life test; twist and species are confounded.",
+      "sources": [
+        "S4"
+      ],
+      "unit": "",
+      "maximum": null
+    },
+    {
+      "id": "F03",
+      "family": "Fiber",
+      "title": "Slip and anchor efficiency",
+      "metric": "Relative slip / strand load retained at the anchor",
+      "priority": "Later gate",
+      "kind": "evidence",
+      "rows": [
+        {
+          "label": "Jute stress-line path",
+          "status": "Observation",
+          "note": "Slip / slack risk; outer plaster helped",
+          "value": null,
+          "end": null,
+          "source": "S4"
+        },
+        {
+          "label": "Jute crossed path",
+          "status": "Observation",
+          "note": "Alternative clamping path studied",
+          "value": null,
+          "end": null,
+          "source": "S4"
+        },
+        {
+          "label": "Flax / sisal anchors",
+          "status": "Missing",
+          "note": "No matched anchor-efficiency values",
+          "value": null,
+          "end": null,
+          "source": null
+        }
+      ],
+      "conclusion": "Anchor and path must be tested with the fibre; species alone cannot decide.",
+      "limits": "Qualitative assembly observation, not a measured percentage of strand strength retained.",
+      "sources": [
+        "S4"
+      ],
+      "unit": "",
+      "maximum": null
+    },
+    {
+      "id": "F04",
+      "family": "Fiber",
+      "title": "Creep and tension retention",
+      "metric": "Pretension loss over time at fixed anchor geometry",
+      "priority": "Later gate",
+      "kind": "evidence",
+      "rows": [
+        {
+          "label": "Jute",
+          "status": "Missing",
+          "note": "No matched retention curve extracted",
+          "value": null,
+          "end": null,
+          "source": null
+        },
+        {
+          "label": "Flax",
+          "status": "Missing",
+          "note": "No matched retention curve extracted",
+          "value": null,
+          "end": null,
+          "source": null
+        },
+        {
+          "label": "Sisal",
+          "status": "Missing",
+          "note": "No matched retention curve extracted",
+          "value": null,
+          "end": null,
+          "source": null
+        }
+      ],
+      "conclusion": "No long-term dry-lock ranking is supported.",
+      "limits": "Immediate wrapping success is not a creep measurement; report preload and humidity.",
+      "sources": [
+        "S4"
+      ],
+      "unit": "",
+      "maximum": null
+    },
+    {
+      "id": "F05",
+      "family": "Fiber",
+      "title": "Moisture-cycle robustness",
+      "metric": "Wet / redried breaking load and retained pretension",
+      "priority": "Later gate",
+      "kind": "evidence",
+      "rows": [
+        {
+          "label": "Jute",
+          "status": "Missing",
+          "note": "No matched wet–dry series extracted",
+          "value": null,
+          "end": null,
+          "source": null
+        },
+        {
+          "label": "Flax",
+          "status": "Missing",
+          "note": "No matched wet–dry series extracted",
+          "value": null,
+          "end": null,
+          "source": null
+        },
+        {
+          "label": "Sisal",
+          "status": "Missing",
+          "note": "No matched wet–dry series extracted",
+          "value": null,
+          "end": null,
+          "source": null
+        }
+      ],
+      "conclusion": "Test strength and anchor retention after the intended moisture cycle.",
+      "limits": "Do not import generic natural-fibre ranges into this strand / clay / anchor system.",
+      "sources": [
+        "S4",
+        "S12"
+      ],
+      "unit": "",
+      "maximum": null
+    },
+    {
+      "id": "F06",
+      "family": "Fiber",
+      "title": "Lock stiffness and curvature retention",
+      "metric": "Curvature drift in dry versus cured winding systems",
+      "priority": "Later gate",
+      "kind": "evidence",
+      "rows": [
+        {
+          "label": "Dry jute wrap",
+          "status": "Missing",
+          "note": "No hygromorph locking-stiffness result",
+          "value": null,
+          "end": null,
+          "source": null
+        },
+        {
+          "label": "Dry flax wrap",
+          "status": "Missing",
+          "note": "No matched curvature-retention result",
+          "value": null,
+          "end": null,
+          "source": null
+        },
+        {
+          "label": "Cured flax",
+          "status": "Indirect",
+          "note": "Composite structural precedent; different system",
+          "value": null,
+          "end": null,
+          "source": "S12"
+        },
+        {
+          "label": "Dry sisal wrap",
+          "status": "Missing",
+          "note": "No matched curvature-retention result",
+          "value": null,
+          "end": null,
+          "source": null
+        }
+      ],
+      "conclusion": "A strong strand is not automatically a stiff permanent shape lock.",
+      "limits": "Binder, anchor and pretension define the system; compare cured and dry locks separately.",
+      "sources": [
+        "S4",
+        "S12"
+      ],
+      "unit": "",
+      "maximum": null
+    },
+    {
+      "id": "F07",
+      "family": "Fiber",
+      "title": "Handling, winding and reuse",
+      "metric": "Reported behaviour during unwrapping",
+      "priority": "Feasibility",
+      "kind": "evidence",
+      "rows": [
+        {
+          "label": "Straight flax",
+          "status": "Observation",
+          "note": "Disbanded on unwrapping",
+          "value": null,
+          "end": null,
+          "source": "S4"
+        },
+        {
+          "label": "Twisted jute",
+          "status": "Observation",
+          "note": "Chosen for subsequent specimens",
+          "value": null,
+          "end": null,
+          "source": "S4"
+        },
+        {
+          "label": "Straight sisal",
+          "status": "Observation",
+          "note": "Disbanded on unwrapping",
+          "value": null,
+          "end": null,
+          "source": "S4"
+        }
+      ],
+      "conclusion": "Strand construction affects handling; quantify reuse for the chosen product.",
+      "limits": "This observation does not establish all flax or sisal twines as unsuitable for reuse.",
+      "sources": [
+        "S4"
+      ],
+      "unit": "",
+      "maximum": null
+    },
+    {
+      "id": "F09",
+      "family": "Fiber",
+      "title": "Procurement and preparation burden",
+      "metric": "Specified tex / twist / sizing / cost / lead time",
+      "priority": "Feasibility",
+      "kind": "evidence",
+      "rows": [
+        {
+          "label": "Jute",
+          "status": "Observation",
+          "note": "More accessible in that project",
+          "value": null,
+          "end": null,
+          "source": "S4"
+        },
+        {
+          "label": "Flax",
+          "status": "Preparation",
+          "note": "Roving grade specified in cured precedent",
+          "value": null,
+          "end": null,
+          "source": "S12"
+        },
+        {
+          "label": "Sisal",
+          "status": "Missing",
+          "note": "No matched product-cost dataset",
+          "value": null,
+          "end": null,
+          "source": null
+        }
+      ],
+      "conclusion": "Confirm the actual product; nominal diameter alone does not match fibre amount.",
+      "limits": "Historical accessibility is not current German stock or delivered cost. No price ranking is asserted.",
+      "sources": [
+        "S4",
+        "S12"
+      ],
+      "unit": "",
+      "maximum": null
+    }
+  ]
+}

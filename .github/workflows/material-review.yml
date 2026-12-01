@@ -8,6 +8,8 @@ on:
     paths:
       - 'Studies/**'
       - 'scripts/update-material-review.mjs'
+      - 'scripts/update-material-graph.mjs'
+      - 'data/material-graph.json'
       - '.github/workflows/material-review.yml'
   workflow_dispatch:
 
@@ -46,7 +48,7 @@ jobs:
           branch=automation/material-review
           file='material literature review/Study-Evidence-Feed.md'
           node scripts/update-material-review.mjs
-          git add -- "$file"
+          git add -- "$file" Materials
           if git diff --cached --quiet; then
             open_pr=$(gh pr list --state open --base main --head "$branch" --json number --jq '.[0].number // empty')
             if [ -n "$open_pr" ]; then

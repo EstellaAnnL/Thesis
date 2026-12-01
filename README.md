@@ -4,6 +4,12 @@ This Obsidian vault reviews timber–earth construction, moisture-driven shaping
 
 The vault has 29 records matched to the 74-page board export. The 22 gallery cards account for 24 records. Five additional records appear elsewhere in the export. See the [board reconciliation](Miro-board-audit.md) for page numbers and conflicting card headings. [Live board](https://miro.com/app/board/uXjVENmjLbo=/?share_link_id=741969390834).
 
+## Material graph
+
+Open Obsidian's native Graph view. The saved `path:Materials -path:Materials/Research` filter shows three material hubs: **Timber**, **Clay and Earth**, and **Fiber**, linked to species, recipes and natural resources. Project and research nodes are hidden; source links remain inside the material notes. All material nodes remain visible; hovering highlights directly connected notes. Click a recipe note to read constituent links, reporting basis, project names and source evidence.
+
+The graph represents links between notes rather than folder nesting. Node size follows connections; the native graph does not support project labels on edges or fixed per-node sizes. Hold the preview modifier while hovering a node to preview its recipe note (Ctrl on Windows/Linux, Command on macOS, with Page preview enabled).
+
 ## Literature
 
 | Study or project | Evidence |

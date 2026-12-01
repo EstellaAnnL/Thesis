@@ -1,0 +1,259 @@
+{
+  "checked_date": "2026-12-01",
+  "price_scope": "Displayed item price, excluding delivery and any destination/import charges; native currencies retained. No order has been placed.",
+  "items": [
+    {
+      "family": "Timber",
+      "rank": 1,
+      "material": "Beech",
+      "spec": "0.6 mm veneer; 24 sheets × 1,960 × 140 mm; 6.59 m² bundle",
+      "supplier": "Templin",
+      "url": "https://www.furniere-templin.de/de/buche-furnier-0-6mm-6-59m-24stk-x-196cm-x-14cm.html",
+      "price": "€26.03 / bundle",
+      "status": "Product listing; 3–6 days stated",
+      "note": "Bundle 196A30975; confirm species and any steaming/treatment. Consecutive-sheet bundle is much larger than the first pilot requires."
+    },
+    {
+      "family": "Timber",
+      "rank": 2,
+      "material": "Spruce",
+      "spec": "0.6 mm bare veneer option; 1,200 × 300 mm listed format",
+      "supplier": "Teutospan",
+      "url": "https://teutospan.de/furniere/fichte",
+      "price": "€19.38 / listed sheet",
+      "status": "Product/configurator route; about 10 working days stated",
+      "note": "Select Furnier im Fixmaß, not a veneered board. Catalogue names Picea abies and Picea obovata; confirm P. abies for the test batch."
+    },
+    {
+      "family": "Timber",
+      "rank": 3,
+      "material": "Pine",
+      "spec": "0.6 mm bare veneer option; 1,200 × 300 mm listed format; Pinus sylvestris",
+      "supplier": "Teutospan",
+      "url": "https://teutospan.de/furniere/kiefer-nordisch",
+      "price": "€19.38 / listed sheet",
+      "status": "Product/configurator route; about 10 working days stated",
+      "note": "Select Furnier im Fixmaß, not a veneered board; request one identified batch and record sapwood/heartwood."
+    },
+    {
+      "family": "Clay",
+      "rank": 1,
+      "material": "Goerg & Schneider Type 209",
+      "spec": "Dry casting-body powder, 25 kg sack",
+      "supplier": "Bagtang Keramik",
+      "url": "https://bagtangkeramik.dk/shop/115-stoebeler-til-keramik/1528-goerg-amp-schneider-209-pulver-stoebeler/",
+      "price": "DKK 225 / 25 kg",
+      "status": "Listed in stock; retailer is in Denmark",
+      "note": "Germany delivery not confirmed. Exact grade retail route; ask about a smaller sample before ordering a 25 kg sack. Keep original currency; no estimated conversion.",
+      "composition_status": "Commercial ceramic feedstock; complete internal raw-material fractions not verified. Purchase the identified body; do not invent a pure-clay formula."
+    },
+    {
+      "family": "Clay",
+      "rank": 2,
+      "material": "FT-A 161",
+      "spec": "Dry white plastic clay powder, 1 kg",
+      "supplier": "Andrea Wolbring",
+      "url": "https://shop.keramikbedarf-online.de/Tonmehl-weiss-fett-FT-A-161/1-FTA",
+      "price": "€3.95 / 1 kg",
+      "status": "Available; 3–7 working days stated",
+      "note": "Exact item 1-FTA / K96005. Separate feedstock from Type 209; its trial water/sand recipe remains proposed.",
+      "composition_status": "Commercial ceramic feedstock; complete internal raw-material fractions not verified. Purchase the identified body; do not invent a pure-clay formula."
+    },
+    {
+      "family": "Clay",
+      "rank": 3,
+      "material": "Bodmer B128 fine",
+      "spec": "Unchamotted wet clay, 20 kg sack; B128 S20",
+      "supplier": "Bodmer Ton AG",
+      "url": "https://www.bodmer-ton.ch/en/product/b128-fine",
+      "price": "CHF 39.95 / 20 kg",
+      "status": "Manufacturer product page; Swiss supplier",
+      "note": "Germany delivery/import charges not confirmed. Choose B128 fine, not B128CH. Measure initial water for dry-equivalent recipes.",
+      "composition_status": "Commercial ceramic feedstock; complete internal raw-material fractions not verified. Purchase the identified body; do not invent a pure-clay formula."
+    },
+    {
+      "family": "Earth",
+      "rank": 1,
+      "material": "ClayTec adhesive/reinforcing mortar 13.555",
+      "spec": "Dry mortar, 25 kg; EAN 4042356135551",
+      "supplier": "bausep",
+      "url": "https://www.bausep.de/claytec-lehmkleber-25-kg-sack.html",
+      "price": "€33.34 / 25 kg",
+      "status": "1–3 working days stated",
+      "note": "Retailer calls it Claytec Lehmkleber. Confirm article 13.555 and current bag/datasheet; retailer mechanical values differ from the current manufacturer sheet, so do not import them into the research comparison."
+    },
+    {
+      "family": "Earth",
+      "rank": 2,
+      "material": "ClayTec Lehm-Oberputz Fein 06",
+      "spec": "Dry fine earth plaster, 25 kg; EAN 4042356101136",
+      "supplier": "bausep",
+      "url": "https://www.bausep.de/claytec-lehmoberputz-fein-06-mit-cellulosefasern-25-kg.html",
+      "price": "€19.43 / 25 kg",
+      "status": "1–3 working days stated",
+      "note": "Exact Fein 06 grade; contains cellulose. A single-sack route replaces bulk/minimum-pallet listings."
+    },
+    {
+      "family": "Earth",
+      "rank": 3,
+      "material": "Local clay-rich earth",
+      "spec": "One traceable, characterized local soil sample",
+      "supplier": "Local lab/site source; regional enquiry via HANFWERK / Hanfingenieur",
+      "url": "https://www.hanfingenieur.de/baustoffhandel/",
+      "price": "Quote / collection cost not established",
+      "status": "Enquiry lead only; no verified raw-soil listing",
+      "note": "Regional merchant serves the Stuttgart area and sells earth-building materials, but availability of local unformulated earth is not confirmed. Do not silently substitute a formulated plaster; record source and grading."
+    },
+    {
+      "family": "Fiber",
+      "rank": 1,
+      "material": "Jute",
+      "spec": "Natural-colour jute cord, nominal 2 mm × 100 m; 100% jute stated",
+      "supplier": "Seile-schnuere.de",
+      "url": "https://www.seile-schnuere.de/verpackungsgarn-juteschnuere/juteschnur-2-mm-100-m-natur/",
+      "price": "€1.75 / 100 m (sale shown)",
+      "status": "In stock; dispatch within 24–48 h stated",
+      "note": "Require twisted, untreated cord. The listing does not establish absence of oil/wax/impregnation or a structural breaking load; confirm product treatment and measure actual strand mass/length."
+    },
+    {
+      "family": "Fiber",
+      "rank": 2,
+      "material": "Flax",
+      "spec": "Safilin continuous low-twist flax roving, TEX 2000",
+      "supplier": "Safilin",
+      "url": "https://www.safilin.fr/fibre-de-lin-composite-technique/",
+      "price": "Quote required; no public price verified",
+      "status": "Manufacturer enquiry route",
+      "note": "Request a small spool/sample, grade, sizing, twist, mass and lead time. Spinning flax sold as loose fibre is not the same technical continuous roving."
+    },
+    {
+      "family": "Fiber",
+      "rank": 3,
+      "material": "Sisal",
+      "spec": "VBS sisal cord, nominal 2 mm × 100 m; item 460149",
+      "supplier": "VBS Hobby",
+      "url": "https://www.vbs-hobby.com/vbs-sisalkordel-2-mm-a159928/",
+      "price": "€5.89 / 100 m",
+      "status": "Immediately available; current displayed arrival 4–5 December 2026",
+      "note": "Confirm twisted construction and no treatment/coating. A craft-product listing does not establish structural strength or humidity-cycle durability."
+    }
+  ],
+  "ingredient_links_checked_date": "2026-12-02",
+  "ingredient_scope": "Added ingredients required by C1–C3/E1–E3 only. E1/E2 are purchased as complete premixes; disclosed factory constituents remain recorded, with internal proportions unknown.",
+  "ingredients": [
+    {
+      "id": "sand",
+      "material": "Fine quartz sand",
+      "spec": "0.1–0.5 mm; 1 kg; FR-4101-01",
+      "supplier": "Harzspezialisten / S. u. K. Hock",
+      "url": "https://www.harzspezialisten.de/quarzsand-einstreusand-fein-1kg",
+      "price": "€3.95 / 1 kg",
+      "status": "Immediately available; 1–2 working days stated",
+      "note": "Required for sanded C1, C2, C3 and E3; record supplied batch grading."
+    },
+    {
+      "id": "water",
+      "material": "Mixing water",
+      "spec": "Use one documented laboratory water source for all batches",
+      "supplier": "Existing laboratory supply",
+      "url": null,
+      "price": "Existing supply; no additional purchase needed",
+      "status": "Record tap/deionized source",
+      "note": "Required for every paste. For wet B128 and local earth account for initial water; do not add the full total-water target on top of existing moisture."
+    }
+  ],
+  "recipe_procurement": [
+    {
+      "recipe": "C1 baseline",
+      "mix": "100 g dry Type 209 + 30 g water",
+      "buy": [
+        "https://bagtangkeramik.dk/shop/115-stoebeler-til-keramik/1528-goerg-amp-schneider-209-pulver-stoebeler/"
+      ],
+      "added_ingredients": [
+        "water"
+      ]
+    },
+    {
+      "recipe": "C1 sanded companion",
+      "mix": "70 g dry Type 209 + 30 g sand + 30 g water (proposed)",
+      "buy": [
+        "https://bagtangkeramik.dk/shop/115-stoebeler-til-keramik/1528-goerg-amp-schneider-209-pulver-stoebeler/"
+      ],
+      "added_ingredients": [
+        "sand",
+        "water"
+      ]
+    },
+    {
+      "recipe": "C2",
+      "mix": "70 g FT-A 161 + 30 g sand + 30 g water (proposed)",
+      "buy": [
+        "https://shop.keramikbedarf-online.de/Tonmehl-weiss-fett-FT-A-161/1-FTA"
+      ],
+      "added_ingredients": [
+        "sand",
+        "water"
+      ]
+    },
+    {
+      "recipe": "C3",
+      "mix": "70 g B128 dry-equivalent + 30 g sand + 30 g total water (proposed; correct wet-stock water)",
+      "buy": [
+        "https://www.bodmer-ton.ch/en/product/b128-fine"
+      ],
+      "added_ingredients": [
+        "sand",
+        "water"
+      ]
+    },
+    {
+      "recipe": "E1",
+      "mix": "100 g complete ClayTec 13.555 dry premix + 34 g water",
+      "buy": [
+        "https://www.bausep.de/claytec-lehmkleber-25-kg-sack.html"
+      ],
+      "added_ingredients": [
+        "water"
+      ],
+      "factory_constituents": [
+        "sand",
+        "clay / earth",
+        "talc",
+        "perlite",
+        "plant fibres",
+        "cellulose"
+      ],
+      "composition_source": "https://claytec.de/produkt/lehm-trockenbau/lehmklebe-und-armiermoertel/",
+      "exact_reconstruction_possible": false
+    },
+    {
+      "recipe": "E2",
+      "mix": "100 g complete ClayTec Fein 06 dry premix + 22 g water",
+      "buy": [
+        "https://www.bausep.de/claytec-lehmoberputz-fein-06-mit-cellulosefasern-25-kg.html"
+      ],
+      "added_ingredients": [
+        "water"
+      ],
+      "factory_constituents": [
+        "building earth",
+        "washed mixed-grain sand 0–0.6 mm",
+        "cellulose fibres"
+      ],
+      "composition_source": "https://claytec.de/produkt/lehmputze/lehm-oberputz-fein-06/",
+      "exact_reconstruction_possible": false
+    },
+    {
+      "recipe": "E3",
+      "mix": "70 g dry-equivalent local earth <0.5 mm + 30 g sand + 25 g total water (proposed)",
+      "buy": [
+        "https://www.hanfingenieur.de/baustoffhandel/"
+      ],
+      "added_ingredients": [
+        "sand",
+        "water"
+      ],
+      "status": "Obtain one traceable local earth sample; supplier link is an enquiry lead, not a confirmed raw-soil listing."
+    }
+  ]
+}

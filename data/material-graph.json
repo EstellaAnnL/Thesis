@@ -1,0 +1,674 @@
+{
+  "nodes": [
+    {
+      "id": "timber-01",
+      "family": "timber",
+      "label": "Spruce",
+      "detail": "Active boards in HygroShell and bilayers in Wangen Tower."
+    },
+    {
+      "id": "timber-02",
+      "family": "timber",
+      "label": "Pine",
+      "detail": "Pine lamellae in the Embraced Wood mechanical specimens. Reclaimed demonstrator stock should be recorded separately."
+    },
+    {
+      "id": "timber-03",
+      "family": "timber",
+      "label": "Willow",
+      "detail": "Continuous rods used as reinforcement and scaffold; not a winding fibre."
+    },
+    {
+      "id": "timber-04",
+      "family": "timber",
+      "label": "Beech",
+      "detail": "First timber to test: thin-bilayer research benchmark. Faster clay-contact actuation remains a hypothesis, not a measured species ranking."
+    },
+    {
+      "id": "timber-05",
+      "family": "timber",
+      "label": "Birch",
+      "detail": "Reserve veneer candidate; replaced by pine in the immediate three-species screen. No evidence here establishes birch as slower."
+    },
+    {
+      "id": "timber-06",
+      "family": "timber",
+      "label": "Maple",
+      "detail": "Reserve veneer candidate from the material conclusion; not assigned to a published project recipe."
+    },
+    {
+      "id": "timber-07",
+      "family": "timber",
+      "label": "Poplar",
+      "detail": "Reserve veneer candidate from the material conclusion; not assigned to a published project recipe."
+    },
+    {
+      "id": "clay-08",
+      "family": "clay",
+      "label": "Sludge + aggregates",
+      "detail": "Dry inventory per m³: sludge 500.6 kg; sand 935.2 kg; gravel 626.6 kg; flax 3.9 kg; Oxara 7.5 kg. Water dose remains open. Cast into timber lattice. Timber species is unverified in the current record."
+    },
+    {
+      "id": "clay-09",
+      "family": "clay",
+      "label": "TerraTimber earth",
+      "detail": "Earthen material with reclaimed timber. Mix proportions and water dose are unverified. Timber species is unverified in the current record."
+    },
+    {
+      "id": "clay-10",
+      "family": "clay",
+      "label": "Compacted local earth",
+      "detail": "Locally excavated earth in timber-framed compression vaults. Factory recipe and climate remain open. Timber species is unverified in the current record."
+    },
+    {
+      "id": "clay-11",
+      "family": "clay",
+      "label": "Willow–earth infill",
+      "detail": "Willow framework with earth infill; straw-content variants investigated. Numeric formulation remains open."
+    },
+    {
+      "id": "clay-12",
+      "family": "clay",
+      "label": "Willow–earth ceiling",
+      "detail": "Willow–earth ceilings in a timber building. Flax façade is a separate component and is not included in this recipe. Timber species is unverified in the current record."
+    },
+    {
+      "id": "clay-13",
+      "family": "clay",
+      "label": "Site earth + sisal",
+      "detail": "Inventory per m² wall: site earth 388.23 kg; clay 35.15 kg; water 35.86 kg; sisal 0.37 kg; enzyme 0.08 kg. Inventory includes naturally moist soil; not a dry-solids mixing ratio."
+    },
+    {
+      "id": "clay-14",
+      "family": "clay",
+      "label": "TECLA local earth",
+      "detail": "Printed unfired local earth. Verified fractions, grading and fresh water content remain open."
+    },
+    {
+      "id": "clay-15",
+      "family": "clay",
+      "label": "Bodmer B128 clay",
+      "detail": "Impact Printing used B128 with a reported additional 25% fine grog (0–0.2 mm). This is not equivalent to current B128 fine unchamotted or the proposed sanded screening recipe. The study investigated impact deposition, not moisture-triggered veneer actuation."
+    },
+    {
+      "id": "clay-16",
+      "family": "clay",
+      "label": "Soil slip + hemp shiv",
+      "detail": "UK3–hemp-shiv insulation trial labelled 50% hemp shiv in the source. Components weighed dry; rest 24 h; dry at 40 °C. Consult original mix table."
+    },
+    {
+      "id": "clay-17",
+      "family": "clay",
+      "label": "Clay : sand · 52 : 48",
+      "detail": "Reported trial: clay:sand 52:48 and 20% water. Water denominator requires verification. Clay fraction: 45% kaolinite, 45% illite, 10% smectite."
+    },
+    {
+      "id": "clay-18",
+      "family": "clay",
+      "label": "Claytec : SanReMo · 1 : 1",
+      "detail": "Blend of Claytec adhesive mortar and SanReMo clay plaster with straw. Blend denominator and added water not stated. Flax/sisal/jute were alternatives; jute rope used for demonstrator."
+    },
+    {
+      "id": "clay-19",
+      "family": "clay",
+      "label": "Earthen offcut infill",
+      "detail": "Timber offcuts with earthen composite infill. Project-specific formulation and conditioning remain open. Timber species is unverified in the current record."
+    },
+    {
+      "id": "clay-20",
+      "family": "clay",
+      "label": "Compressed-earth blocks",
+      "detail": "Unstabilised compressed-earth blocks with dowel-laminated timber beams. Press water and conditioning remain open. Timber species is unverified in the current record."
+    },
+    {
+      "id": "clay-21",
+      "family": "clay",
+      "label": "Earth bricks + joints",
+      "detail": "Earth bricks, timber and geopolymer joints in a wall system. Binder recipe and full chamber sequence remain unverified. Timber species is unverified in the current record."
+    },
+    {
+      "id": "clay-22",
+      "family": "clay",
+      "label": "Pourable earth · ibac / BC",
+      "detail": "Two different pourable earth mixtures: ibac max aggregate 2 mm, BC max 8 mm with sodium-salt dispersant. Compared with 18 mm timber rods. Not one interchangeable recipe. Timber species is unverified in the current record."
+    },
+    {
+      "id": "clay-23",
+      "family": "clay",
+      "label": "Type 209 + water · 100 : 30",
+      "detail": "100 g dry Goerg & Schneider type 209 clay + 30 g water by mass. 3 mm wet layer; 80% RH; observed 18–22 °C. Tested on non-active-timber carriers."
+    },
+    {
+      "id": "clay-24",
+      "family": "clay",
+      "label": "Picas mortar · E / EL / ELC",
+      "detail": "Volume parts Picas:water:lime putty:curd cheese. E 8:1:0:0; EL 8:workable water:1:0; ELC 8:workable water:0.5:0.5. Picas includes earth, sand and chopped wheat straw. Timber species is unverified in the current record."
+    },
+    {
+      "id": "clay-25",
+      "family": "clay",
+      "label": "Clay-composite plaster series",
+      "detail": "Separate formulations of clay loam, fly ash, limestone sludge, lime, dextrin and NaCl. Liquid/dry ratio 33%; use formulation tables for solids. Not a single combined mixture."
+    },
+    {
+      "id": "clay-26",
+      "family": "clay",
+      "label": "Porcelain / stoneware sheets",
+      "detail": "Dissimilar ceramic sheets; stoneware with 0–2 mm chamotte. Fired ceramic branch is separate from FRP and ambient unfired paste."
+    },
+    {
+      "id": "clay-27",
+      "family": "clay",
+      "label": "Stoneware + corn-flour dough",
+      "detail": "Composition gradients followed by firing. Numeric mixing and firing schedules remain unverified."
+    },
+    {
+      "id": "clay-28",
+      "family": "clay",
+      "label": "Conluto coarse earth",
+      "detail": "Commercial coarse rammed earth, 0–22 mm grading. Full components: 60 mm CLT and 100 mm earth. Component fractions and compaction water not disclosed. Timber species is unverified in the current record."
+    },
+    {
+      "id": "clay-29",
+      "family": "clay",
+      "label": "Graded earth · research",
+      "detail": "Programme varies earth, fibres and aggregates. No verified numeric recipe or named fibre resource in current record."
+    },
+    {
+      "id": "clay-30",
+      "family": "clay",
+      "label": "C1 - Type 209 - proposed screen",
+      "detail": "100 g dry Type 209 + 30 g water is the published paste; its use on our timber is proposed. Structural companion: 70 g Type 209 + 30 g sand + 30 g water, proposed. No demonstrated timber-contact actuation yet.",
+      "proposed": true
+    },
+    {
+      "id": "clay-31",
+      "family": "clay",
+      "label": "C2 - FT-A 161 - proposed screen",
+      "detail": "Proposed: 70 g dry FT-A 161 + 30 g fine sand + 30 g water. Pilot workability at 25/30/35 g water. Not equivalent to Type 209.",
+      "proposed": true
+    },
+    {
+      "id": "clay-32",
+      "family": "clay",
+      "label": "C3 - B128 - proposed screen",
+      "detail": "Proposed: 70 g B128 dry-solids equivalent + 30 g fine sand + 30 g total water. Correct for wet stock moisture using conclusion formula. Supplier reports approximately 7% drying shrinkage.",
+      "proposed": true
+    },
+    {
+      "id": "clay-33",
+      "family": "clay",
+      "label": "E1 - Adhesive earth mortar - proposed screen",
+      "detail": "100 g dry ClayTec 13.555 + 34 g water; manufacturer range 32–36 g. Rest 30 min, remix. Dry product strength is not wet strength or raw-veneer adhesion.",
+      "proposed": true
+    },
+    {
+      "id": "clay-34",
+      "family": "clay",
+      "label": "E2 - Fine earth plaster - proposed screen",
+      "detail": "100 g dry ClayTec Fein 06 + 22 g water. Product includes cellulose; not a fibre-free control. Proposed timber application, not demonstrated actuation.",
+      "proposed": true
+    },
+    {
+      "id": "clay-35",
+      "family": "clay",
+      "label": "E3 - Local earth - proposed screen",
+      "detail": "Proposed: 70 g dry-equivalent local earth <0.5 mm + 30 g fine sand + 25 g total water. Adjust after workability screen, record soil grading and water correction. No verified strength yet.",
+      "proposed": true
+    },
+    {
+      "id": "fiber-36",
+      "family": "fiber",
+      "label": "Flax · bast",
+      "detail": "Plant bast fibre. Short dispersed fibre and continuous winding are different formats."
+    },
+    {
+      "id": "fiber-37",
+      "family": "fiber",
+      "label": "Jute · bast",
+      "detail": "Twisted rope used for the Embraced Wood demonstrator."
+    },
+    {
+      "id": "fiber-38",
+      "family": "fiber",
+      "label": "Sisal · leaf",
+      "detail": "Short fibre in TOVA; straight fibre candidate in Embraced Wood."
+    },
+    {
+      "id": "fiber-39",
+      "family": "fiber",
+      "label": "Straw · stem",
+      "detail": "Straw is documented; crop species is retained where available."
+    },
+    {
+      "id": "fiber-40",
+      "family": "fiber",
+      "label": "Hemp · shiv",
+      "detail": "Woody hemp core used as an insulating aggregate, rather than a continuous tensile fibre."
+    },
+    {
+      "id": "fiber-41",
+      "family": "fiber",
+      "label": "Wheat straw · stem",
+      "detail": "Chopped straw in the Picas Econom commercial base."
+    },
+    {
+      "id": "fiber-42",
+      "family": "fiber",
+      "label": "Cellulose · source open",
+      "detail": "20% cellulose in UPM Formi 3D 20/19. Botanical source is not verified."
+    }
+  ],
+  "recipes": [
+    {
+      "members": [
+        "fiber-36"
+      ],
+      "status": "Partial recipe",
+      "relation": "Tested material system",
+      "project": {
+        "title": "Timber Earth Slab",
+        "path": "Studies/02-Timber-Earth-Slab.md",
+        "source": "https://www.cee.ed.tum.de/hbb/forschung/laufende-forschungsprojekte/timber-earth-slab/"
+      },
+      "source_note": "Recipes-and-Conditioning.md",
+      "id": "clay-08"
+    },
+    {
+      "members": [],
+      "status": "Partial recipe",
+      "relation": "Tested material system",
+      "project": {
+        "title": "TerraTimber",
+        "path": "Studies/03-TerraTimber.md",
+        "source": "https://www.ddf-kit.de/construction-demonstrator"
+      },
+      "source_note": "Recipes-and-Conditioning.md",
+      "id": "clay-09"
+    },
+    {
+      "members": [],
+      "status": "Partial recipe",
+      "relation": "Tested material system",
+      "project": {
+        "title": "HORTUS",
+        "path": "Studies/04-HORTUS.md",
+        "source": "https://www.herzogdemeuron.com/projects/543-hortus/"
+      },
+      "source_note": "Recipes-and-Conditioning.md",
+      "id": "clay-10"
+    },
+    {
+      "members": [
+        "timber-03",
+        "fiber-39"
+      ],
+      "status": "Partial recipe",
+      "relation": "Project system; straw variants",
+      "project": {
+        "title": "ReGrow Willow",
+        "path": "Studies/05-ReGrow-Willow.md",
+        "source": "https://www.ddf-kit.de/regrow-willow"
+      },
+      "source_note": "Recipes-and-Conditioning.md",
+      "id": "clay-11"
+    },
+    {
+      "members": [
+        "timber-03"
+      ],
+      "status": "Partial recipe",
+      "relation": "Ceiling + building context",
+      "project": {
+        "title": "ReSidence",
+        "path": "Studies/06-ReSidence.md",
+        "source": "https://www.ddf-kit.de/residence"
+      },
+      "source_note": "Recipes-and-Conditioning.md",
+      "id": "clay-12"
+    },
+    {
+      "members": [
+        "fiber-38"
+      ],
+      "status": "Reported wall inventory",
+      "relation": "Tested material system",
+      "project": {
+        "title": "TOVA",
+        "path": "Studies/07-TOVA.md",
+        "source": "https://iaac.net/projects/tova/"
+      },
+      "source_note": "Recipes-and-Conditioning.md",
+      "id": "clay-13"
+    },
+    {
+      "members": [],
+      "status": "Partial recipe",
+      "relation": "Tested material system",
+      "project": {
+        "title": "TECLA",
+        "path": "Studies/08-TECLA.md",
+        "source": "https://www.3dwasp.com/en/3d-printed-house-tecla/"
+      },
+      "source_note": "Recipes-and-Conditioning.md",
+      "id": "clay-14"
+    },
+    {
+      "members": [],
+      "status": "Commercial material",
+      "relation": "Tested material system",
+      "project": {
+        "title": "Impact Printing",
+        "path": "Studies/09-Impact-Printing.md",
+        "source": "https://masdfab.arch.ethz.ch/projects/2022-23/impact-printing.html"
+      },
+      "source_note": "Recipes-and-Conditioning.md",
+      "id": "clay-15"
+    },
+    {
+      "members": [
+        "fiber-40"
+      ],
+      "status": "Partial recipe",
+      "relation": "Tested material system",
+      "project": {
+        "title": "CobBauge",
+        "path": "Studies/10-CobBauge.md",
+        "source": "https://www.cobbauge.eu/wp-content/uploads/2022/09/CobBauge-Guide-for-Designers_EN.pdf"
+      },
+      "source_note": "Experimental-Evidence.md",
+      "id": "clay-16"
+    },
+    {
+      "members": [],
+      "status": "Partial recipe",
+      "relation": "Tested material system",
+      "project": {
+        "title": "SEAM",
+        "path": "Studies/11-SEAM.md",
+        "source": "https://www.tu-braunschweig.de/ite/research/2024-sprayed-earth-additive-manufacturing-trr277-amc-a10-fp2/"
+      },
+      "source_note": "Experimental-Evidence.md",
+      "id": "clay-17"
+    },
+    {
+      "members": [
+        "timber-02",
+        "fiber-37",
+        "fiber-36",
+        "fiber-38",
+        "fiber-39"
+      ],
+      "status": "Partial recipe",
+      "relation": "Test series; fibre alternatives",
+      "project": {
+        "title": "Embraced Wood",
+        "path": "Studies/12-Embraced-Wood.md",
+        "source": "https://www.itech.uni-stuttgart.de/itech-thesis-projects/2022-embraced-wood/"
+      },
+      "source_note": "Recipes-and-Conditioning.md",
+      "id": "clay-18"
+    },
+    {
+      "members": [],
+      "status": "Partial recipe",
+      "relation": "Tested material system",
+      "project": {
+        "title": "ReSidual",
+        "path": "Studies/15-ReSidual.md",
+        "source": "https://www.ddf-kit.de/funded-research-projects/residual"
+      },
+      "source_note": "Recipes-and-Conditioning.md",
+      "id": "clay-19"
+    },
+    {
+      "members": [],
+      "status": "Partial recipe",
+      "relation": "Tested material system",
+      "project": {
+        "title": "Timber × Earth Capsule Floor",
+        "path": "Studies/16-Timber-x-Earth-Capsule-Floor.md",
+        "source": "https://www.bauhauserde.org/subpages/products-capsule-floor-plate"
+      },
+      "source_note": "Recipes-and-Conditioning.md",
+      "id": "clay-20"
+    },
+    {
+      "members": [],
+      "status": "Partial recipe",
+      "relation": "Wall assembly; distinct constituents",
+      "project": {
+        "title": "Hydric performance of timber–earth walls",
+        "path": "Studies/17-Hydric-performance-of-timberearth-walls.md",
+        "source": "https://doi.org/10.1016/j.buildenv.2015.01.036"
+      },
+      "source_note": "Recipes-and-Conditioning.md",
+      "id": "clay-21"
+    },
+    {
+      "members": [],
+      "status": "Partial recipe",
+      "relation": "Two experimental variants",
+      "project": {
+        "title": "Bond behaviour of wood reinforcement in a clay matrix",
+        "path": "Studies/18-Bond-behaviour-of-wood-reinforcement-in-a-clay-matrix.md",
+        "source": "https://publications.rwth-aachen.de/record/1010758/files/1010758.pdf"
+      },
+      "source_note": "Experimental-Evidence.md",
+      "id": "clay-22"
+    },
+    {
+      "members": [],
+      "status": "Reported mass recipe",
+      "relation": "Tested material system",
+      "project": {
+        "title": "Controlled shaping through clay shrinkage",
+        "path": "Studies/19-Controlled-shaping-through-clay-shrinkage.md",
+        "source": "https://tugraz.elsevierpure.com/en/activities/a-controlled-shaping-method-through-the-shrinkage-of-clay/"
+      },
+      "source_note": "Recipes-and-Conditioning.md",
+      "id": "clay-23"
+    },
+    {
+      "members": [
+        "fiber-41"
+      ],
+      "status": "Reported volume recipes",
+      "relation": "Tested material system",
+      "project": {
+        "title": "Natural cavity filling in timber",
+        "path": "Studies/20-Natural-cavity-filling-in-timber.md",
+        "source": "https://www.mdpi.com/2075-5309/13/2/550"
+      },
+      "source_note": "Experimental-Evidence.md",
+      "id": "clay-24"
+    },
+    {
+      "members": [],
+      "status": "Partial recipe",
+      "relation": "Tested material system",
+      "project": {
+        "title": "Development of clay-composite plasters",
+        "path": "Studies/21-Development-of-clay-composite-plasters.md",
+        "source": "https://www.mdpi.com/1996-1944/16/14/4903"
+      },
+      "source_note": "Experimental-Evidence.md",
+      "id": "clay-25"
+    },
+    {
+      "members": [],
+      "status": "Partial recipe",
+      "relation": "Fired ceramic branch",
+      "project": {
+        "title": "Shaping by Internal Material Frustration",
+        "path": "Studies/22-Shaping-by-Internal-Material-Frustration.md",
+        "source": "https://doi.org/10.1002/advs.202102171"
+      },
+      "source_note": "Experimental-Evidence.md",
+      "id": "clay-26"
+    },
+    {
+      "members": [],
+      "status": "Partial recipe",
+      "relation": "Fired graded composition",
+      "project": {
+        "title": "Shape-Changing Clay-Dough",
+        "path": "Studies/23-Shape-Changing-Clay-Dough.md",
+        "source": "https://handandmachine.org/index.php/2023/10/21/clay-dough-shape-changing-ceramics/"
+      },
+      "source_note": "Experimental-Evidence.md",
+      "id": "clay-27"
+    },
+    {
+      "members": [],
+      "status": "Commercial material",
+      "relation": "Tested material system",
+      "project": {
+        "title": "Timber–Earth Structural Behaviour",
+        "path": "Studies/26-Timber-Earth-Structural-Behaviour.md",
+        "source": "https://doi.org/10.1002/cepa.3290"
+      },
+      "source_note": "Recipes-and-Conditioning.md",
+      "id": "clay-28"
+    },
+    {
+      "members": [],
+      "status": "Partial recipe",
+      "relation": "Research concept",
+      "project": {
+        "title": "Gradientenlehm",
+        "path": "Studies/27-Gradientenlehm.md",
+        "source": "https://www.ddf-kit.de/gradienten-lehm"
+      },
+      "source_note": "Recipes-and-Conditioning.md",
+      "id": "clay-29"
+    },
+    {
+      "members": [],
+      "status": "Proposed screening recipe — not yet tested on timber",
+      "relation": "See conclusion for test sequence and water basis",
+      "project": {
+        "title": "Revised material selection and proposed experiments",
+        "path": "material literature review/Material-Review-Conclusion.md"
+      },
+      "id": "clay-30"
+    },
+    {
+      "members": [],
+      "status": "Proposed screening recipe — not yet tested on timber",
+      "relation": "See conclusion for test sequence and water basis",
+      "project": {
+        "title": "Revised material selection and proposed experiments",
+        "path": "material literature review/Material-Review-Conclusion.md"
+      },
+      "id": "clay-31"
+    },
+    {
+      "members": [],
+      "status": "Proposed screening recipe — not yet tested on timber",
+      "relation": "See conclusion for test sequence and water basis",
+      "project": {
+        "title": "Revised material selection and proposed experiments",
+        "path": "material literature review/Material-Review-Conclusion.md"
+      },
+      "id": "clay-32"
+    },
+    {
+      "members": [],
+      "status": "Proposed screening recipe — not yet tested on timber",
+      "relation": "See conclusion for test sequence and water basis",
+      "project": {
+        "title": "Revised material selection and proposed experiments",
+        "path": "material literature review/Material-Review-Conclusion.md"
+      },
+      "id": "clay-33"
+    },
+    {
+      "members": [],
+      "status": "Proposed screening recipe — not yet tested on timber",
+      "relation": "See conclusion for test sequence and water basis",
+      "project": {
+        "title": "Revised material selection and proposed experiments",
+        "path": "material literature review/Material-Review-Conclusion.md"
+      },
+      "id": "clay-34"
+    },
+    {
+      "members": [],
+      "status": "Proposed screening recipe — not yet tested on timber",
+      "relation": "See conclusion for test sequence and water basis",
+      "project": {
+        "title": "Revised material selection and proposed experiments",
+        "path": "material literature review/Material-Review-Conclusion.md"
+      },
+      "id": "clay-35"
+    }
+  ],
+  "connections": [
+    {
+      "members": [
+        "timber-01"
+      ],
+      "status": "Documented assembly",
+      "relation": "20 mm active spruce + 4 mm restrictive plywood; 4 mm locking plywood. No clay/fibre recipe documented.",
+      "project": {
+        "title": "HygroShell",
+        "path": "Studies/13-HygroShell.md",
+        "source": "https://www.icd.uni-stuttgart.de/projects/hygroshell/"
+      },
+      "id": "connection-01"
+    },
+    {
+      "members": [
+        "timber-01"
+      ],
+      "status": "Documented assembly",
+      "relation": "30 mm active + 10 mm restrictive spruce bilayers, stacked into 130 mm CLT. No clay/fibre recipe documented.",
+      "project": {
+        "title": "Wangen Tower",
+        "path": "Studies/14-Wangen-Tower.md",
+        "source": "https://www.icd.uni-stuttgart.de/projects/wangen-tower/"
+      },
+      "id": "connection-02"
+    },
+    {
+      "members": [
+        "timber-04"
+      ],
+      "status": "Documented assembly",
+      "relation": "Published beech bilayer drying benchmark. The proposed paste-wetting test uses a different moisture path.",
+      "project": {
+        "title": "Grönquist et al. 2018 — thin beech bilayers",
+        "path": "material literature review/Experimental-Evidence.md",
+        "source": "https://doi.org/10.1371/journal.pone.0205607"
+      },
+      "id": "connection-03"
+    },
+    {
+      "members": [
+        "fiber-36"
+      ],
+      "status": "Documented assembly",
+      "relation": "Flax façade element. Separate from willow–earth ceiling; binder formulation remains open.",
+      "project": {
+        "title": "ReSidence",
+        "path": "Studies/06-ReSidence.md",
+        "source": "https://www.ddf-kit.de/residence"
+      },
+      "id": "connection-04"
+    },
+    {
+      "members": [
+        "fiber-42"
+      ],
+      "status": "Documented assembly",
+      "relation": "Wood actuators in UPM Formi 3D 20/19 containing 20% cellulose. Printed thermoplastic composite, not a clay recipe.",
+      "project": {
+        "title": "Programming material compliance and actuation",
+        "path": "Studies/24-Programming-material-compliance-and-actuation.md",
+        "source": "https://doi.org/10.1088/1748-3190/ac10af"
+      },
+      "id": "connection-05"
+    }
+  ]
+}

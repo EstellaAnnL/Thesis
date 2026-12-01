@@ -1,100 +1,148 @@
 # Material literature review conclusion
 
-Start with **one calibrated beech bilayer and one unfired clay powder** to test whether direct contact changes shaping rate, final curvature, or both. If the effect repeats, compare equal-mass bands and pockets to see whether clay placement can steer local curvature. Introduce winding after establishing a repeatable clay–timber response.
+Revised 1 December 2026. **Immediate question: can wet, unfired clay or earth supply water to initially equilibrated timber and trigger measurable hygroscopic deformation under a constant ambient climate?** Select for reproducible moisture delivery and usable mechanical behaviour, rather than maximum paste water or nominal fibre strength alone.
 
-[Material review index](README.md) · [Published recipes and conditioning](Recipes-and-Conditioning.md) · [Evidence matrix](Experimental-Evidence.md) · [Test decisions and controls](Test-Decisions.md)
+[Review index](README.md) · [Published recipes](Recipes-and-Conditioning.md) · [Evidence matrix](Experimental-Evidence.md) · [Immediate protocol](Pilot-Experiments.md) · [Native material graph](../Materials/Clay%20and%20Earth.md)
 
-## Material hierarchy
+## Why the previous order was used
 
-- **Timber**
-  - **Beech** for the first cross-grained bilayer and the active-layer thickness comparison.
-  - **Spruce** for a softwood contrast and the HygroShell scale-up lineage.
-  - **Birch** as a second hardwood.
-  - **Maple and poplar** as additional matched-thickness veneer candidates.
-  - **Thin birch plywood** as a shape-locking reference.
-- **Clay and earth**
-  - **Unfired ceramic powder** such as Goerg & Schneider type 209 for literature replication or FT-A 161 as a retail substitute.
-  - **Clay–sand paste** using the same powder and fine quartz sand.
-  - **Commercial earth plaster** such as dry ClayTec Lehm-Oberputz Fein 06.
-  - **Local clay-rich earth** with recorded source, sieve grading and initial moisture.
-  - **Modified clay pastes** with short flax, straw or sisal for cracking, or starch for a drying-shrinkage comparison.
-- **Fibre**
-  - **Twisted jute rope** for a removable, mechanically anchored wrap.
-  - **Continuous low-twist flax roving** for dry winding or a separate cured composite trial.
-  - **Sisal twine** as another dry-wrap and corner-damage comparator.
-  - **Short flax, straw or sisal** dispersed in paste for cracking and workability tests.
+| Previous order | Reason | Limitation revealed by the current question |
+| --- | --- | --- |
+| Beech → spruce → birch | Beech has a thin-bilayer validation protocol; spruce has architectural self-shaping precedents; birch supplied a second readily available veneer contrast. | This was an order of evidence and convenience, not a measured ranking of moisture-transfer speed. Birch had weaker direct relevance to timber–clay interaction than pine in the reviewed set. |
+| Ceramic powder → clay–sand → commercial earth plaster → local earth → modified pastes | Start with controlled ingredients, then add mixture complexity and source variability. | Pure clay was a mechanism baseline, not a demonstrated structural winner. The previous list also mixed clay feedstocks with earth mixtures. |
+| Twisted jute → continuous flax → sisal | Jute tolerated corners in Embraced Wood; flax offers reinforcement potential; sisal provides a handling comparator. | Fibre species, twist, rope construction and binder cannot be reduced to one intrinsic-strength ranking. |
 
-## Candidate combinations and proportions
+## What the references actually establish
 
-**These are proposed screening configurations.** Use 80 × 20 mm coupons where the stock permits. Record timber as **active + restrictive thickness**, paste as **grams per 100 g dry solids**, and fibre as **length, dry mass per coupon, turns, pitch and measured tension**. A whole-assembly mass percentage would obscure the role of each layer. Weigh each coupon and deposit so a specimen-level mass breakdown can be calculated afterward.
+| Evidence rechecked | Finding | Consequence for this pilot |
+| --- | --- | --- |
+| [Trummer et al. 2022, §3.3.2](https://www.researchgate.net/publication/363553084_Digital_Design_and_Fabrication_Strategy_of_a_Hybrid_Timber-Earth_Floor_Slab) | Over 28 days, earth moisture decreased about 8% → 4% while timber moisture increased 8.1% → 27.7%. Specimens were covered and surfaces humidified. | Direct precedent for moisture uptake by timber in wet-earth contact. It does not establish a thin-paste actuation rate or isolate liquid transport from vapour transport. |
+| [Grönquist et al. 2018, methods and Table 1](https://doi.org/10.1371/journal.pone.0205607) | Thin beech cross-ply bilayers were validated under drying; geometry, grain and moisture change influence bending. | Keep beech first, but distinguish that published drying experiment from our proposed wetting experiment. |
+| [Grönquist et al. 2019, Fig. 2 and methods](https://pmc.ncbi.nlm.nih.gov/articles/PMC6744262/) | Beech developed more curvature than spruce in the reported thick-bilayer tests, even though spruce's moisture change was larger. Species had different conditioning histories/climates. | Supports beech as an observable actuator candidate; does not prove beech is universally faster under clay contact. |
+| [Gosch et al. 2022, §2.1.1](https://www.researchgate.net/publication/363925739_A_controlled_shaping_method_through_the_shrinkage_of_clay) | Type 209 powder + water at 30% of powder dry mass; clay shrinkage mechanically shaped carriers. | Keep the exact formulation as a reference. Bending after paste application alone cannot prove moisture-induced wood actuation. |
+| [Embraced Wood, §3.1.2](https://doi.org/10.1016/j.conbuildmat.2024.135096) | Flax-wrapped specimens had higher bending strength, but straight flax and sisal tore at corners; twisted jute did not. Pine lamellae were used in specimens. | Promote pine above birch as the third integration comparator; keep jute first for an initially dry removable wrap, flax second for reinforcement development. |
+| [Embraced Wood corrigendum](https://doi.org/10.1016/j.conbuildmat.2024.135939) | Adds missing emissions Graph 4 and a reference. | The correction does not change the stated fibre-corner comparison. |
+| Current [ClayTec Fein 06 sheet](https://claytec-lehm-in-bestform.px.media/plk/W1/Lehm-Oberputzfein06Poduktblatt.pdf) and [adhesive mortar sheet](https://claytec-lehm-in-bestform.px.media/plk/dB/Lehmklebe-undArmiermrtelProduktblatt.pdf), September 2026 | Give water preparation ranges and dry mechanical product values. Both products contain fibres/additives. | Add adhesive mortar as a stronger earth-based comparator. Supplier values are not measured strengths of our wet deposits or our bond to raw veneer. |
 
-| Combination and use | Timber | Clay or earth | Fibre or lock |
+## Selection criteria and revised order
+
+[Complete criteria register and 28 evidence plots](Material-Selection-Criteria.md) makes the ranking reasons, missing measurements and source limitations explicit.
+
+**Timber:** rank actual stocks by wood-moisture increase, time to measurable curvature, curvature change per wood-MC change, repeatability and resistance to delamination. Large swelling per moisture change and fast water uptake are different properties. Thickness, growth-ring orientation, grain direction and glue lines can outweigh a species label. Keep these controlled before claiming one species is faster.
+
+**Clay/earth:** first require measurable water delivery. Among passing mixtures, compare workability, shape retention while wet, dried cracking/shrinkage, adhesion, and flexural/indentation performance. More added water does not automatically mean more transferable water or a better final composite. Treat moisture delivery and structural usability as separate measured outputs; do not infer dry strength from a fired-ceramic datasheet. Wet deposits and dry deposits need separate mechanical checks.
+
+**Fibre:** evaluate breaking load, corner/abrasion damage, slip, tension retention and moisture cycling in the intended strand format. Dry rope can restrain through anchoring and pretension, but does not automatically make a rigid permanent lock.
+
+The revised **test order** is beech → spruce → pine; Type 209 → FT-A 161 → B128 for ceramic clay feedstocks; adhesive earth mortar → fine earth plaster → controlled local-earth mixture for earth candidates; twisted jute → flax → twisted sisal for later winding. These are evidence-based screening priorities, not validated rankings of performance. The simple neat Type 209 paste remains the first mechanism control even though structural mixtures are also shortlisted.
+
+## Three timber species to test
+
+| Rank | Timber | Why selected | Proposed matched screening specimen |
 | --- | --- | --- | --- |
-| **Bare control** | Beech **0.6 + 0.6 mm**, cross-grained, **1:1** thickness ratio | None | None |
-| **Beech + powder, moisture screen** | Same beech layup | **100 g FT-A 161 + 25, 30 or 35 g water** in a small workability screen. Choose two levels that hold the same footprint and thickness for replicated tests. | None |
-| **Beech + clay–sand, composition screen** | Same beech layup | **70 g FT-A 161 + 30 g fine quartz sand**. Trial the same water ladder and compare at common workable water levels where possible. | None |
-| **Beech + commercial earth** | Same beech layup | **100 g dry ClayTec Fein 06**, with water measured from the manufacturer’s working range. Record the actual dose and check for overlap with the other pastes. | None |
-| **Spruce + selected clay + jute** | Spruce **0.6 + 0.6 mm**, cross-grained, **1:1** | Start from **100 g powder + 30 g water** for the formulation check. Carry forward the best workable level. | **100% untreated twisted jute**, nominal **2 mm**, dry wrap. Fix path and turn count after anchor calibration. Record metres and grams per coupon. |
-| **Beech + selected clay + cured flax** | Beech **0.6 + 0.6 mm** or **1.2 + 0.6 mm** in separate blocks. The thicker active ply changes the ratio to **2:1**. | Use the same selected recipe and deposit geometry as the matched control. | **100% flax in the dry reinforcement**, with binder weighed separately. If using **2,000 tex** roving, **1 m is nominally 2 g dry fibre**. Use the chosen binder’s instructions and report retained binder mass. |
-| **Birch + selected clay, transfer check** | Birch **0.6 + 0.6 mm**, cross-grained, **1:1** | Repeat the clearest low/high water contrast from beech. | None initially. Add a matched lock after confirming the bare and clay-contact response. |
-| **Short-fibre paste, later** | Use the selected bare layup | Pilot comparison of **0 vs 1 g chopped fibre per 100 g dry mineral solids**. Use one fibre type and cut length. Measure the water demand and report mineral solids and fibre separately. | No continuous wrap in this series. |
+| T1 | European beech, Fagus sylvatica | Strongest thin-bilayer benchmark in the reviewed references and a useful deformation signal. | Raw unbacked veneer, 120 × 20 mm, nominal 0.6 mm active + 0.6 mm restrictive ply. |
+| T2 | Norway spruce, Picea abies | Softwood contrast, direct bilayer research and HygroShell/Wangen relevance. | Same nominal plan size, thickness, adhesive process and orientation; calibrate independently. |
+| T3 | Pine; use one identified species and sapwood lot (e.g. Pinus sylvestris if obtainable) | Pine specimens connect directly to timber–clay–fibre integration in Embraced Wood. This is not proof of superior hygromorphic speed. | Same geometry; record sapwood/heartwood, resin-rich areas and actual species. The article's generic pine label does not establish Scots pine. |
 
-The **30 g water per 100 g dry powder** precedent comes from Gosch et al. using **type 209**. The FT-A 161 water ladder, 70:30 blend and short-fibre dose are trial inputs. For the initial contact experiment include **bare wood, film only, isolated wet paste and direct-contact paste**. Match the isolated paste to a direct-contact group in recipe, footprint and fresh deposit mass. [Published recipes and conditioning](Recipes-and-Conditioning.md)
+The 0.6 + 0.6 mm layup is **our proposed accessible screening layup**, not a reproduction of Table 1. Place the active ply's grain across the strip length and the restrictive ply's grain along it; record radial/tangential orientation separately. Use the same species in both plies for the species screen. A swelling active ply may bend in the opposite direction to the familiar drying actuator. Record signed curvature and baseline curvature rather than assuming direction. If a veneer size requires 80 × 20 mm specimens, use that length for every matched group in the block.
 
-## What to test, in priority order
+Birch is retained as a reserve; it is not shown to be slower. Compare the three species first with water-only wetting, then carry forward the most repeatable stock for the paste comparison.
 
-| Priority | Test | Measure or decide |
+## Three clay feedstocks and recipes
+
+Here **clay** means a named ceramic clay body/powder; **earth** below means a construction soil/mortar mixture containing clay plus aggregates and possibly additives. These are practical feedstock groups, not claims that commercial bodies are pure mineral species.
+
+All following ratios use **grams per 100 g dry mineral solids**. Every clay–sand screening recipe is **proposed**, not a published optimum. Fine quartz sand is 0.1–0.5 mm. No firing, starch, resin or added short fibre in the first ceramic-clay series.
+
+| Rank / feedstock | First recipe | Structural comparison and limits |
 | --- | --- | --- |
-| **Highest** | **Clay water content × direct contact**. Use lower and higher workable water levels and the matched controls above. | Time to target, curvature after conditioning and local wood moisture. Direct versus isolated contact includes the effect of adhesion. |
-| **Highest** | **Deposition position and pattern**. Compare continuous band, distributed pockets and pockets concentrated toward one end. Match paste, wet mass, nominal thickness and initial contact area where feasible. | Map curvature along the strip and check whether moving the deposit moves the region of maximum curvature. |
-| **High** | **Timber layup and initial wood moisture**. Screen active thickness, layer ratio, starting wood moisture and deposition face in distinct comparisons. | Establish the bare response and whether a matched deposit changes its rate, direction or final geometry. |
-| **High** | **Deposition timing**. Apply the same deposit when flat, during active bending and near target curvature. | Determine whether deposition should be triggered by the specimen state. |
-| **High** | **Coverage and thickness**. Change coverage at fixed thickness, then thickness at fixed footprint. | Separate geometry and loading effects as far as possible. Record wet mass and immediate sag. If useful, measure blocked force on separate matched coupons. |
-| **Medium** | **Paste composition**. Compare powder, clay–sand, commercial plaster, local earth and later modified mixes. | Retain formulations that provide repeatable moisture interaction with acceptable extrusion, cracking and adhesion. |
-| **Medium** | **Species transfer**. Screen bare beech, spruce and birch at matched layup, then repeat the strongest clay contrast on the most repeatable alternatives. | Check whether the interaction transfers across wood stocks. |
-| **Later, high thesis value** | **Winding and readiness**. Compare fixed-time, curvature-triggered and curvature-plus-clay-readiness winding, with unlocked and plywood-locked controls. | Measure time to stable lock, indentation, cracking, slip and curvature drift after RH cycling. |
+| C1 — Goerg & Schneider Type 209 | **100 g dry Type 209 + 30 g water**, the reported Gosch formulation. | Keep as mechanism baseline. Proposed practical companion: **70 g Type 209 + 30 g sand + 30 g water**. Compare shrinkage, cracking and adhesion; sand is not assumed to improve every strength property. |
+| C2 — FT-A 161 white plastic clay powder | Proposed **70 g dry FT-A 161 + 30 g sand + 30 g water**. | A separately identified retail feedstock, not an equivalent substitute for 209. Supplier reports 4.3% drying shrinkage; unfired strength and water delivery still require testing. |
+| C3 — Bodmer B128 fine, unchamotted | Proposed **70 g B128 dry-solids equivalent + 30 g sand + 30 g total water**. | Impact Printing used B128 with an added 25% fine grog (0–0.2 mm); that modified material is not identical to this unchamotted retail body or our sanded trial. Manufacturer reports about 7% drying shrinkage for the retail body. Lower priority for cracking risk and wet-stock preparation; not proven weaker. Do not buy B128CH as if it were the same material. |
 
-For the immediate pilot, prioritize **contact × water content**, followed by **band versus pockets**. Run the bare species and active-thickness screen alongside it. An effect on **time to target** supports fabrication scheduling. An effect on **local curvature after conditioning** supports geometric control.
+For C2/C3 and the sanded C1 companion, bench-check 25/30/35 g total water and retain workable, non-slumping levels. **30 g is an initial trial target, not a mandatory water demand.** If the products do not share a workable range, compare at defined workability and report the different water doses rather than silently changing them. Separate feedstock and added-sand effects: the two sanded alternatives should ultimately be compared against the sanded C1 companion, not only against the neat C1 control.
 
-## Materials worth testing without the earlier cap
+For wet-supplied B128, determine dry-basis initial water ratio w0 = (wet mass − dry mass)/dry mass on representative sacrificial aliquots. For the recipe above weigh **70(1 + w0) g wet B128**, add **30 g sand**, and add **30 − 70w0 g water**. If negative, dewater the stock under a documented procedure; do not add more water. This calculation gives a reproducible total-water recipe without inventing a factory moisture content.
 
-| Family | Candidates in order of usefulness |
-| --- | --- |
-| **Unfired clay and earth** | Type 209 or FT-A 161 baseline → same powder with fine sand → dry ClayTec Fein 06 → sieved local clay-rich earth → short-fibre earth → clay–starch comparator. |
-| **Timber** | Beech baseline → spruce for softwood and scale-up relevance → birch for a second hardwood → maple and poplar if raw veneer of comparable thickness is available. Rank stocks afterward by speed and repeatability of their measured bare curvature. |
-| **Fibre and locking** | Twisted jute for removable wrapping → dry low-twist flax → resin-impregnated low-twist flax in a separate cured series → sisal for corner damage and slip comparisons. Include a thin plywood lock as the reference. |
+Type 209 manufacturer's drying shrinkage is 3%; FT-A 161 supplier value is 4.3%; B128 manufacturer value is about 7%. These are screening clues from different supplier procedures, not a controlled comparison. Fired water-absorption figures are irrelevant to the wet unfired interface test. [Type 209 sheet](https://www.goerg-schneider.de/fileadmin/goergschneider/downloads/giessmasse/209%20D.pdf) · [FT-A 161](https://shop.keramikbedarf-online.de/Tonmehl-weiss-fett-FT-A-161/1-FTA) · [B128](https://www.bodmer-ton.ch/en/product/b128-fine)
 
-## Buying links
+## Three earth materials and recipes
 
-Amazon.de links below are **search links**. Use exact supplier listings where product grade, size or grading matters. Check current stock and delivery to Stuttgart before fixing the test dates.
-
-### Clay and earth
-
-| Material | Direct supplier or source | Amazon.de |
+| Rank / earth material | Preparation per 100 g dry material/solids | Why it belongs in the comparison |
 | --- | --- | --- |
-| FT-A 161 dry white clay powder, 1 kg | [Wolbring exact product](https://shop.keramikbedarf-online.de/Tonmehl-weiss-fett-FT-A-161/1-FTA) | [Dry ceramic clay search](https://www.amazon.de/s?k=Tonmehl+weiss+trocken+Keramik) |
-| Goerg & Schneider type 209 | [Manufacturer documentation](https://www.goerg-schneider.de/fileadmin/goergschneider/downloads/giessmasse/209%20D.pdf). Small retail pack unverified. | — |
-| Fine quartz sand, 0.1–0.5 mm, 1 kg option | [Quarz-Sand](https://quarz-sand.de/garten/quarzsand/quarzsand-weiss/quarzsand-weiss-0-1-0-5-mm/) | [Fine quartz sand search](https://www.amazon.de/s?k=Quarzsand+0%2C1-0%2C5+mm+1+kg) |
-| ClayTec Fein 06, dry, 25 kg | [OBI exact product](https://www.obi.de/p/3554821/claytec-lehm-oberputz-fein-06-25-kg) · [ClayTec product page](https://claytec.de/produkt/lehmputze/lehm-oberputz-fein-06/) | [Exact-name search](https://www.amazon.de/s?k=Claytec+Lehm+Oberputz+Fein+06) |
-| Local clay-rich earth | Lab or local sample. Record source and lot. | — |
-| Short flax and corn starch | [STW flax supplier](https://stw-faser.de/rohstoffe/naturfasern/flachsfaser/) | [Short flax](https://www.amazon.de/s?k=Flachsfasern+Kurzfasern) · [Corn starch](https://www.amazon.de/s?k=Maisst%C3%A4rke) |
+| E1 — ClayTec Lehmklebe- und Armiermörtel 13.555 | **100 g complete dry ClayTec 13.555 premix + 34 g water** as a declared point within the manufacturer's **32–36 g/100 g** range (8–9 L/25 kg). Rest 30 min, remix. | Highest structural priority in this shortlist: manufacturer reports 3.9 MPa dry compressive strength and 0.85 MPa adhesion in its tests. Contains sand, clay/earth, talc, perlite, plant fibres and cellulose. Its water delivery to veneer remains untested. |
+| E2 — ClayTec Lehm-Oberputz Fein 06 | **100 g complete dry ClayTec Fein 06 premix + 22 g water** as a point in the manufacturer's approximately **20–23%** range. The same sheet also rounds this to 5–6 L/25 kg; use weighed 22 g consistently. | Fine aggregate suits 2–3 mm layers. Reports 2.0 MPa dry compressive and 0.9 MPa flexural strength, 0.10 MPa adhesion. Contains cellulose fibres; it is not a fibre-free mineral control. |
+| E3 — One characterized local clay-rich earth | Proposed **70 g dry-equivalent earth sieved <0.5 mm + 30 g fine sand + 25 g total water**; pilot-adjust at 20/25/30 g to workable consistency and record the selected dose. | Tests local-resource transferability. Soil already contains clay/silt/sand: “70 g earth” is not “70 g clay.” Verify grading, initial moisture, cracking and bond; no strength or water-delivery claim yet. |
 
-### Timber veneer
+For E1/E2 use the **whole proprietary product**; internal fractions are undisclosed. These recipes reproduce the water addition, not a chemically reconstructed formula. Do not sieve commercial products and then claim their original fibre content, grading or supplier strength applies. On E3, record the removed coarse fraction and use the same source lot. Adjust water for its measured initial moisture using dry-solids accounting.
 
-| Material | Direct supplier | Amazon.de |
+E1/E2 values describe dry standardized material tests and intended substrates, not wet paste strength or adhesion to moving raw timber. The relatively stronger dry E1 may also mechanically restrain bending, so do not equate less curvature with less moisture transfer.
+
+## Three fibres to test later
+
+| Rank | Fibre and first format | Reason and test |
 | --- | --- | --- |
-| Beech, 0.6 mm | [Templin beech veneer](https://www.furniere-templin.de/de/furniere/Buche/0-6mm-buche-furnier/) | [Beech 0.6 mm](https://www.amazon.de/s?k=Buche+Rohfurnier+0%2C6+mm) · [Beech 1.2 mm](https://www.amazon.de/s?k=Buche+Rohfurnier+1%2C2+mm), exact single-ply listing unverified |
-| Spruce, 0.6 mm | [Templin 90 × 110 mm sheets](https://www.furniere-templin.de/de/fichte-furnier-0-6mm-0-22m-22stk-x-9cm-x-11cm.html) | [Spruce search](https://www.amazon.de/s?k=Fichte+Rohfurnier+0%2C6+mm) |
-| Birch, 0.6 mm | [Holz-Sturm European birch](https://www.holz-sturm.de/detail/index/sArticle/12100/number/1010260002.0601) | [Birch search](https://www.amazon.de/s?k=Birke+Rohfurnier+0%2C6+mm) |
-| Maple or poplar | [Templin maple](https://www.furniere-templin.de/de/furniere/Ahorn---Vogelaugenahorn/) | [Poplar search](https://www.amazon.de/s?k=Pappel+Rohfurnier+0%2C6+mm) |
+| F1 | Untreated twisted jute rope, nominal 2 mm | Closest corner-tolerant wrap precedent. Measure actual breaking load, corner damage, creep/slip and tension loss when wet and redried. |
+| F2 | Continuous flax yarn/roving, with declared tex and twist | Reinforcement candidate. Compare a manageable yarn/strand with jute over radiused anchors; do not assume loose straight roving survives a sharp finger joint. Cured flax is a separate later system. |
+| F3 | Untreated twisted sisal twine, nominal 2 mm | Resource and handling contrast. The straight-sisal failure in Embraced Wood does not establish that every twisted sisal product is fragile. |
 
-Specify raw, unbacked single-ply veneer. If making a 1.2 mm active layer from two 0.6 mm sheets, record the added glue line and identify it as a distinct layup.
+Use matched strand construction where possible and report linear density as well as nominal diameter. Compare breaking load and retained load around the actual anchor, not manufacturer single-fibre strength alone. Keep continuous winding separate from chopped fibres already present in commercial earth mixes.
 
-### Later winding trials
+## Immediate experiment and pass criteria
 
-| Material | Buying link |
-| --- | --- |
-| Untreated twisted jute, approximately 2 mm | [Amazon.de jute search](https://www.amazon.de/s?k=Juteschnur+2+mm+natur+gedreht) |
-| Low-twist flax roving | [Alliance supplier listing](https://allianceflaxlinenhemp.eu/en/sourcing-platform/reinforcements/low-twist-roving-1232) · [Amazon.de flax search](https://www.amazon.de/s?k=Flachsroving). Verify tex, twist and sizing. |
-| Untreated sisal twine | [Amazon.de sisal search](https://www.amazon.de/s?k=Sisalschnur+natur+2+mm) |
-| Thin birch plywood, approximately 1 mm | [Amazon.de birch plywood search](https://www.amazon.de/s?k=Birkensperrholz+1+mm+Modellbau) |
+The first gate is **water enters wood**. The second is **that moisture change produces repeatable wood deformation**. The third is **the deposit remains mechanically usable**. A paste that transfers water but prevents the bilayer moving is informative, not a successful combined actuator.
+
+1. Precondition bare timber at a fixed proposed **20 ± 2 °C and 50 ± 5% RH** until a declared stable-mass criterion is met. Apply paste without changing chamber RH. Do not pre-soak all samples or start the 85% → 35% RH drying benchmark during this experiment.
+2. Start with **T1 beech + neat C1 Type 209 (100:30)**. In parallel check water-only response of T1/T2/T3. Bring in **E1** next as the structural comparator. The other recipes are the next screening round, not a full 3 × 6 matrix now.
+3. Keep the first paste geometry constant: proposed **40 × 20 mm footprint, 2 mm nominal wet thickness** on the active face of a 120 × 20 mm strip. Weigh each deposit; never claim identical footprint/thickness also guarantees identical mass or water inventory across formulations.
+4. Use **bare wood; water-only positive control; film-only; impermeable-film-separated wet paste; direct-contact wet paste**. Match direct/isolated pairs in paste recipe, footprint and deposited mass. Water-only control should have a declared water dose equal to the initial paste-water inventory per coupon, applied by a recorded method; log run-off and evaporation. It is not expected to match paste release kinetics. Add a dry inert matched load if immediate sag is significant.
+5. Measure **wood MC independently of paste**, together with signed curvature, local temperature/RH, contact loss and cracking. Proposed observations: **0, 5, 15, 30 min; 1, 2, 4, 8, 24 and 48 h**, then 72 h if still evolving. Repeated images may be collected on the same coupons; destructive MC specimens must be additional matched replicates.
+6. Use at least **three independent coupons per condition** for exploratory curvature, randomized within originating board. Separately allocate sacrificial moisture coupons at selected times, e.g. 0/1/4/24 h, with replicated specimens per condition/time. Record actual sample counts and uncertainty. This is a pilot design, not a power calculation.
+
+**Measuring transfer:** total wood–clay assembly mass cannot identify wood water uptake. Use matched sacrificial wood coupons and a validated method that controls paste residue and surface-water contamination; dry wood reference mass and paste-residue error must be accounted for. If clean direct-contact separation is not reliable, first run a separately calibrated water-permeable release-interface uptake test and describe that changed interface, then validate on direct contact. Electrical moisture meters must be validated for veneer thickness, adhesive, temperature and wet clay before their readings are accepted as wood MC.
+
+**Decision rule:** advance a paste when direct contact causes a repeatable wood-MC increase beyond baseline/control variation and measurement uncertainty, followed by curvature change consistent with the calibrated wetting response, while contact and dried deposit integrity remain acceptable. Define numerical tolerances after the pilot. Isolated-to-contact differences also include adhesion/shrinkage, so do not attribute every curvature difference to water transfer. Wet paste behind film can humidify nearby air; log this and use identical ventilation/exposure or independent matched test enclosures if it affects controls.
+
+The present pilot does not by itself quantify what fraction travels by liquid contact versus water vapour. It can establish whether the wet deposit supplies water and whether direct contact improves delivery under the declared conditions. Do not begin pattern optimisation, simultaneous thickness sweeps or fibre locking until these gates are clear.
+
+## Buying links and recipe ingredients
+
+Product prices checked **1 December 2026**; added sand checked **2 December 2026**. Prices exclude delivery/import charges. Stock and lead times are supplier statements.
+
+### Timber
+
+Buy raw, unbacked, uncoated single-ply veneer.
+
+| Rank | Material / specification | Buying link | Price | Check |
+| --- | --- | --- | --- | --- |
+| T1 | Beech, 0.6 mm; 24 sheets × 1,960 × 140 mm | [Templin](https://www.furniere-templin.de/de/buche-furnier-0-6mm-6-59m-24stk-x-196cm-x-14cm.html) | €26.03 / bundle | Confirm treatment; bundle exceeds pilot needs. |
+| T2 | Spruce, 0.6 mm; 1,200 × 300 mm option | [Teutospan](https://teutospan.de/furniere/fichte) | €19.38 / listed sheet | Select bare veneer; confirm species. |
+| T3 | Pine, 0.6 mm; 1,200 × 300 mm option | [Teutospan](https://teutospan.de/furniere/kiefer-nordisch) | €19.38 / listed sheet | Select bare veneer; record sapwood/heartwood. |
+
+### Clay and earth: complete ingredients
+
+**Dry premix** means the complete factory-blended powder, ready for water addition. E1 is an adhesive/reinforcing earth mortar; E2 is a surface-finishing earth plaster. Both already contain fibres. Their internal proportions are undisclosed; use the complete product.
+
+| Recipe | Ingredients and buying links | Product price | Mix |
+| --- | --- | --- | --- |
+| C1 baseline | [Type 209](https://bagtangkeramik.dk/shop/115-stoebeler-til-keramik/1528-goerg-amp-schneider-209-pulver-stoebeler/) + lab water | DKK 225 / 25 kg | 100 g dry powder + 30 g water |
+| C1 sanded | Type 209 above + [fine quartz sand](https://www.harzspezialisten.de/quarzsand-einstreusand-fein-1kg) + lab water | Sand: €3.95 / kg | Proposed: 70 g powder + 30 g sand + 30 g water |
+| C2 | [FT-A 161](https://shop.keramikbedarf-online.de/Tonmehl-weiss-fett-FT-A-161/1-FTA) + [fine quartz sand](https://www.harzspezialisten.de/quarzsand-einstreusand-fein-1kg) + lab water | Clay: €3.95 / kg; sand: €3.95 / kg | Proposed: 70 g powder + 30 g sand + 30 g water |
+| C3 | [B128 fine](https://www.bodmer-ton.ch/en/product/b128-fine) + [fine quartz sand](https://www.harzspezialisten.de/quarzsand-einstreusand-fein-1kg) + lab water | Clay: CHF 39.95 / 20 kg; sand: €3.95 / kg | Proposed: 70 g dry-equivalent clay + 30 g sand + 30 g total water |
+| E1 | [ClayTec 13.555 complete premix](https://www.bausep.de/claytec-lehmkleber-25-kg-sack.html) + lab water | €33.34 / 25 kg | 100 g dry premix + 34 g water; rest 30 min, remix |
+| E2 | [ClayTec Fein 06 complete premix](https://www.bausep.de/claytec-lehmoberputz-fein-06-mit-cellulosefasern-25-kg.html) + lab water | €19.43 / 25 kg | 100 g dry premix + 22 g water |
+| E3 | Traceable local earth + [fine quartz sand](https://www.harzspezialisten.de/quarzsand-einstreusand-fein-1kg) + lab water | Earth: collection/quote; sand: €3.95 / kg | Proposed: 70 g dry-equivalent earth sieved <0.5 mm + 30 g sand + 25 g total water |
+
+Sand specification: **0.1–0.5 mm**, product FR-4101-01; record the supplied grading. For wet B128 and local earth, subtract existing moisture from the total-water target. Type 209 ships from Denmark and B128 from Switzerland; delivery to Germany is unconfirmed. [Regional earth sourcing enquiry](https://www.hanfingenieur.de/baustoffhandel/) is a lead, not a verified raw-soil listing.
+
+Premix composition: [E1](https://claytec.de/produkt/lehm-trockenbau/lehmklebe-und-armiermoertel/) contains sand, clay/earth, talc, perlite, plant fibres and cellulose; [E2](https://claytec.de/produkt/lehmputze/lehm-oberputz-fein-06/) contains building earth, washed sand and cellulose fibres. These are already included; no separate purchase is needed for the listed recipes.
+
+### Fibres — later winding trials
+
+| Rank | Material / specification | Buying or enquiry link | Price | Check |
+| --- | --- | --- | --- | --- |
+| F1 | Jute cord, 2 mm × 100 m | [Seile-schnuere.de](https://www.seile-schnuere.de/verpackungsgarn-juteschnuere/juteschnur-2-mm-100-m-natur/) | €1.75 / 100 m, sale | Confirm untreated; measure strand strength. |
+| F2 | Safilin continuous flax roving, TEX 2000 | [Safilin](https://www.safilin.fr/fibre-de-lin-composite-technique/) | Quote required | Request sample; confirm sizing and twist. |
+| F3 | Sisal cord, 2 mm × 100 m | [VBS Hobby](https://www.vbs-hobby.com/vbs-sisalkordel-2-mm-a159928/) | €5.89 / 100 m | Confirm untreated; measure strand strength. |
+
+**Buy first:** beech veneer + Type 209; use existing lab water. Add E1 for the structural comparison. Sand and other shortlisted materials are for the next screening round; winding fibres come later.

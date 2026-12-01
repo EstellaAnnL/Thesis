@@ -4,13 +4,21 @@ Start with the [experimental evidence matrix](Experimental-Evidence.md) for mate
 
 - [Material coverage](Material-Coverage.md) checks all 29 vault records.
 - [Recipes and conditioning](Recipes-and-Conditioning.md) records source-reported values, reporting bases, and copy-ready climate schedules.
+- [Pink spiderweb plots](Material-Spiderweb-Plots.md) is the current comparison format: four material groups showing every material record, with the selected three highlighted.
+- [Selection criteria and 28 plots](Material-Selection-Criteria.md) records each ranking criterion, measurements, categorical findings and evidence gaps.
 - [Test decisions](Test-Decisions.md) specifies comparisons for paste pattern, fibre choice, and winding readiness.
 
 - [Study evidence feed](Study-Evidence-Feed.md) is generated from the study notes. See [Contributing](../CONTRIBUTING.md) for how to refresh it and review changes.
 
+## Explore by material
+
+Use Obsidian's native Graph view with `path:Materials -path:Materials/Research`: [[Materials/Timber|Timber species]] · [[Materials/Clay and Earth|Clay / Earth recipes]] · [[Materials/Fiber|Fiber resources]]. Hover highlights directly linked notes; click a recipe to inspect its material connections and supporting studies. Proposed trial recipes are explicitly distinguished from published recipes.
+
 ## Research conclusions
 
 [Material review conclusion](Material-Review-Conclusion.md) contains the material hierarchy, proposed combinations and proportions, ranked experiments, and buying links.
+
+- **Immediate priority.** Verify that wet clay/earth increases initially equilibrated wood moisture and triggers deformation at constant ambient RH. Use water-only and contact-isolation controls; distinguish wetting from the published drying benchmarks. The [revised conclusion](Material-Review-Conclusion.md) gives three timber, three clay, three earth and three fibre candidates.
 
 - **Wood actuation.** Control species, grain orientation, active/restrictive layer thickness, and initial wood moisture content. The thin beech bilayer study provides a repeatable chamber protocol. HygroShell and Wangen validate different scale-up routes and use permanent timber locking layers.
 - **Clay deposition.** Wet earth can change the boundary condition of the timber and can mechanically restrain it after adhesion and shrinkage. The net curvature change depends on both mechanisms. The sign of the effect remains an experimental question.

@@ -45,3 +45,23 @@ After a study lands on main, GitHub Actions regenerates the feed if needed. It o
 Use Miro for visual discussion and discovery. Use Obsidian for the canonical study record, evidence extraction and review history. Put new items in a Miro intake frame with a title, DOI or original URL, and the reason the study matters. Copy qualified items into Studies using the template. Save the Miro item URL in the note's miro_item property, and put the Obsidian filename or GitHub note link on the card so the team can find the accepted record.
 
 For batches, export the selected intake frame to CSV and use it to reconcile titles and URLs before editing the vault. Use PDF for a visual snapshot. Deduplicate by DOI or original project URL before creating new notes. Once a study is in Obsidian, correct recipes, dimensions, citations and conclusions there. Review study PRs before marking Miro cards as incorporated. This process works without a live board integration. A later read-only Miro API importer would need board access and stable item IDs, and should create drafts for review.
+
+
+## Material graph
+
+Obsidian's native graph reads the generated `Materials/` notes and their internal links. The saved graph filter is `path:Materials -path:Materials/Research`. Folder names alone do not create graph edges. Provenance notes in `Materials/Research/` are excluded from the material graph filter, keeping project/research nodes hidden while source links remain available inside notes. Each source node links to its documented materials/recipes and original study note. Native Graph view does not label edges, so these are source nodes, not edge labels. Proposed trials link to the conclusion rather than acquiring a false published-study source. Graph node size follows note connectivity and cannot be fixed per material.
+
+`data/material-graph.json` maps curated published material relationships. Update it alongside the relevant study evidence; do not infer species or recipes from project titles. Each recipe links only its documented constituents, without creating links between alternative fibres. Proposed screening recipes must say **proposed** and link to the conclusion rather than presenting untested combinations as project findings.
+
+Run `node scripts/update-material-review.mjs` to refresh both the evidence feed and the native material notes; `--check` verifies both. `--watch` responds to changes in Studies. After changing graph JSON, rerun the command manually. When renaming or deleting material nodes in the mapping, remove the corresponding obsolete generated note before regenerating. Commit generated `Materials/` notes with the mapping. New study prose is not automatically classified into materials: review the mapping explicitly.
+
+
+## Maintenance scripts
+
+Obsidian reads the notes and links directly. Run scripts only to refresh generated content:
+
+- `node scripts/update-material-review.mjs` updates the evidence feed and material notes; `--check` verifies them, and `--watch` follows study changes.
+- `python3 scripts/plot-material-criteria.py` rebuilds the criterion SVG figures and register.
+- `python3 scripts/plot-material-spiderweb.py` rebuilds the spiderweb SVG figures and register.
+
+Graph relationships are curated in `data/material-graph.json`; chart inputs are in the other `data/` files. Commit source data and generated outputs together. The plotting scripts use Python's standard library and produce SVGs directly.
