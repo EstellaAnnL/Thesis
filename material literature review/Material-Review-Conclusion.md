@@ -4,14 +4,6 @@ Revised 1 December 2026. **Immediate question: can wet, unfired clay or earth su
 
 [Review index](README.md) · [Published recipes](Recipes-and-Conditioning.md) · [Evidence matrix](Experimental-Evidence.md) · [Immediate protocol](Pilot-Experiments.md) · [Native material graph](../Materials/Clay%20and%20Earth.md)
 
-## Why the previous order was used
-
-| Previous order | Reason | Limitation revealed by the current question |
-| --- | --- | --- |
-| Beech → spruce → birch | Beech has a thin-bilayer validation protocol; spruce has architectural self-shaping precedents; birch supplied a second readily available veneer contrast. | This was an order of evidence and convenience, not a measured ranking of moisture-transfer speed. Birch had weaker direct relevance to timber–clay interaction than pine in the reviewed set. |
-| Ceramic powder → clay–sand → commercial earth plaster → local earth → modified pastes | Start with controlled ingredients, then add mixture complexity and source variability. | Pure clay was a mechanism baseline, not a demonstrated structural winner. The previous list also mixed clay feedstocks with earth mixtures. |
-| Twisted jute → continuous flax → sisal | Jute tolerated corners in Embraced Wood; flax offers reinforcement potential; sisal provides a handling comparator. | Fibre species, twist, rope construction and binder cannot be reduced to one intrinsic-strength ranking. |
-
 ## What the references actually establish
 
 | Evidence rechecked | Finding | Consequence for this pilot |
@@ -113,25 +105,25 @@ Product prices checked **1 December 2026**; added sand checked **2 December 2026
 
 Buy raw, unbacked, uncoated single-ply veneer.
 
-| Rank | Material / specification | Buying link | Price | Check |
-| --- | --- | --- | --- | --- |
-| T1 | Beech, 0.6 mm; 24 sheets × 1,960 × 140 mm | [Templin](https://www.furniere-templin.de/de/buche-furnier-0-6mm-6-59m-24stk-x-196cm-x-14cm.html) | €26.03 / bundle | Confirm treatment; bundle exceeds pilot needs. |
-| T2 | Spruce, 0.6 mm; 1,200 × 300 mm option | [Teutospan](https://teutospan.de/furniere/fichte) | €19.38 / listed sheet | Select bare veneer; confirm species. |
-| T3 | Pine, 0.6 mm; 1,200 × 300 mm option | [Teutospan](https://teutospan.de/furniere/kiefer-nordisch) | €19.38 / listed sheet | Select bare veneer; record sapwood/heartwood. |
+| Rank | Material / specification                  | Buying link                                                                                       | Price                 | Check                                          |
+| ---- | ----------------------------------------- | ------------------------------------------------------------------------------------------------- | --------------------- | ---------------------------------------------- |
+| T1   | Beech, 0.6 mm; 24 sheets × 1,960 × 140 mm | [Templin](https://www.furniere-templin.de/de/buche-furnier-0-6mm-6-59m-24stk-x-196cm-x-14cm.html) | €26.03 / bundle       | Confirm treatment; bundle exceeds pilot needs. |
+| T2   | Spruce, 0.6 mm; 1,200 × 300 mm option     | [Teutospan](https://teutospan.de/furniere/fichte)                                                 | €19.38 / listed sheet | Select bare veneer; confirm species.           |
+| T3   | Pine, 0.6 mm; 1,200 × 300 mm option       | [Teutospan](https://teutospan.de/furniere/kiefer-nordisch)                                        | €19.38 / listed sheet | Select bare veneer; record sapwood/heartwood.  |
 
 ### Clay and earth: complete ingredients
 
 **Dry premix** means the complete factory-blended powder, ready for water addition. E1 is an adhesive/reinforcing earth mortar; E2 is a surface-finishing earth plaster. Both already contain fibres. Their internal proportions are undisclosed; use the complete product.
 
-| Recipe | Ingredients and buying links | Product price | Mix |
-| --- | --- | --- | --- |
-| C1 baseline | [Type 209](https://bagtangkeramik.dk/shop/115-stoebeler-til-keramik/1528-goerg-amp-schneider-209-pulver-stoebeler/) + lab water | DKK 225 / 25 kg | 100 g dry powder + 30 g water |
-| C1 sanded | Type 209 above + [fine quartz sand](https://www.harzspezialisten.de/quarzsand-einstreusand-fein-1kg) + lab water | Sand: €3.95 / kg | Proposed: 70 g powder + 30 g sand + 30 g water |
-| C2 | [FT-A 161](https://shop.keramikbedarf-online.de/Tonmehl-weiss-fett-FT-A-161/1-FTA) + [fine quartz sand](https://www.harzspezialisten.de/quarzsand-einstreusand-fein-1kg) + lab water | Clay: €3.95 / kg; sand: €3.95 / kg | Proposed: 70 g powder + 30 g sand + 30 g water |
-| C3 | [B128 fine](https://www.bodmer-ton.ch/en/product/b128-fine) + [fine quartz sand](https://www.harzspezialisten.de/quarzsand-einstreusand-fein-1kg) + lab water | Clay: CHF 39.95 / 20 kg; sand: €3.95 / kg | Proposed: 70 g dry-equivalent clay + 30 g sand + 30 g total water |
-| E1 | [ClayTec 13.555 complete premix](https://www.bausep.de/claytec-lehmkleber-25-kg-sack.html) + lab water | €33.34 / 25 kg | 100 g dry premix + 34 g water; rest 30 min, remix |
-| E2 | [ClayTec Fein 06 complete premix](https://www.bausep.de/claytec-lehmoberputz-fein-06-mit-cellulosefasern-25-kg.html) + lab water | €19.43 / 25 kg | 100 g dry premix + 22 g water |
-| E3 | Traceable local earth + [fine quartz sand](https://www.harzspezialisten.de/quarzsand-einstreusand-fein-1kg) + lab water | Earth: collection/quote; sand: €3.95 / kg | Proposed: 70 g dry-equivalent earth sieved <0.5 mm + 30 g sand + 25 g total water |
+| Recipe      | Ingredients and buying links                                                                                                                                                         | Product price                             | Mix                                                                               |
+| ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------- | --------------------------------------------------------------------------------- |
+| C1 baseline | [Type 209](https://bagtangkeramik.dk/shop/115-stoebeler-til-keramik/1528-goerg-amp-schneider-209-pulver-stoebeler/) + lab water                                                      | DKK 225 / 25 kg                           | 100 g dry powder + 30 g water                                                     |
+| C1 sanded   | Type 209 above + [fine quartz sand](https://www.harzspezialisten.de/quarzsand-einstreusand-fein-1kg) + lab water                                                                     | Sand: €3.95 / kg                          | Proposed: 70 g powder + 30 g sand + 30 g water                                    |
+| C2          | [FT-A 161](https://shop.keramikbedarf-online.de/Tonmehl-weiss-fett-FT-A-161/1-FTA) + [fine quartz sand](https://www.harzspezialisten.de/quarzsand-einstreusand-fein-1kg) + lab water | Clay: €3.95 / kg; sand: €3.95 / kg        | Proposed: 70 g powder + 30 g sand + 30 g water                                    |
+| C3          | [B128 fine](https://www.bodmer-ton.ch/en/product/b128-fine) + [fine quartz sand](https://www.harzspezialisten.de/quarzsand-einstreusand-fein-1kg) + lab water                        | Clay: CHF 39.95 / 20 kg; sand: €3.95 / kg | Proposed: 70 g dry-equivalent clay + 30 g sand + 30 g total water                 |
+| E1          | [ClayTec 13.555 complete premix](https://www.bausep.de/claytec-lehmkleber-25-kg-sack.html) + lab water                                                                               | €33.34 / 25 kg                            | 100 g dry premix + 34 g water; rest 30 min, remix                                 |
+| E2          | [ClayTec Fein 06 complete premix](https://www.bausep.de/claytec-lehmoberputz-fein-06-mit-cellulosefasern-25-kg.html) + lab water                                                     | €19.43 / 25 kg                            | 100 g dry premix + 22 g water                                                     |
+| E3          | Traceable local earth + [fine quartz sand](https://www.harzspezialisten.de/quarzsand-einstreusand-fein-1kg) + lab water                                                              | Earth: collection/quote; sand: €3.95 / kg | Proposed: 70 g dry-equivalent earth sieved <0.5 mm + 30 g sand + 25 g total water |
 
 Sand specification: **0.1–0.5 mm**, product FR-4101-01; record the supplied grading. For wet B128 and local earth, subtract existing moisture from the total-water target. Type 209 ships from Denmark and B128 from Switzerland; delivery to Germany is unconfirmed. [Regional earth sourcing enquiry](https://www.hanfingenieur.de/baustoffhandel/) is a lead, not a verified raw-soil listing.
 
