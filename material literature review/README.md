@@ -27,3 +27,5 @@ Use Obsidian's native Graph view with `path:Materials -path:Materials/Research`:
 - **Winding readiness.** Use measured curvature, curvature rate and resistance of the clay to local winding pressure. The evidence does not establish a transferable time or moisture threshold for the combined system.
 
 Values in the evidence matrix describe the cited specimen and phase. A recipe percentage is only reproducible with its stated denominator. Air RH, wood moisture content and paste water content are separate fields. The review follows one citation generation from the study notes and adds explicitly marked method comparators. Full-text and bibliography access varies by source.
+
+- [Physical experiment priorities](Material-Review-Conclusion.md#what-to-test-in-priority-order) — ranked tests, measurements and stage gates.

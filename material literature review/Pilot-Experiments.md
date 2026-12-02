@@ -8,7 +8,7 @@ The revised [conclusion](Material-Review-Conclusion.md#Immediate%20experiment%20
 
 Use bare, water-only, film-only, isolated wet paste, and direct-contact wet paste controls. Record local RH as the wet donor can also humidify nearby air. Measure wood moisture independently of total assembly mass; any sacrificial measurement must control residue and surface-water error. Include separate moisture replicates, not just repeated images of curvature specimens. These controls do not by themselves partition liquid and vapour transport.
 
-Screen beech, spruce and pine with the water-only positive control first. Use one selected stock for the paste comparison. Fibre locking and pattern/thickness optimisation follow a repeatable moisture-transfer result. Proposed recipes are marked separately from published values in the conclusion.
+Follow the [physical-experiment priority table](Material-Review-Conclusion.md#what-to-test-in-priority-order): **first fix clay/earth thickness and vary timber thickness within one species; then fix the selected timber thickness and vary clay/earth thickness**. Keep the bilayer ratio, grain orientation and paste recipe fixed in the first block, with matched controls for each timber thickness. Broader species, composition, pattern and winding comparisons follow these initial blocks. Proposed recipes are marked separately from published values in the conclusion.
 
 ## 1. Optional reference calibration: published drying experiment
 
