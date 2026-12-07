@@ -72,3 +72,9 @@ Research addresses material-process qualification. Quantify the layer-support an
 ## Sources
 
 - [Primary project or paper record](https://www.tu-braunschweig.de/ite/research/2024-sprayed-earth-additive-manufacturing-trr277-amc-a10-fp2/)
+
+## Research graph classification
+
+[[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Adaptive Fabrication Framework]] · [[Research Graph/Fabrication Levels/Half-Half]]
+
+Radial records already represented here by DOI · `oa_w4388050625_276`

@@ -98,3 +98,7 @@ Analogous evidence. See the [[Interactions/Extractions/Shrinkage of timber repai
 ![[Interactions/Extractions/Shrinkage of timber repair mortars#Extraction criteria]]
 
 ![[Interactions/Extractions/Shrinkage of timber repair mortars#Thesis interpretation]]
+
+## Research graph classification
+
+[[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]]

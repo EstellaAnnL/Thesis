@@ -92,3 +92,9 @@ Contextual evidence. See the [[Interactions/Extractions/Structural monitoring of
 ![[Interactions/Extractions/Structural monitoring of HORTUS#Extraction criteria]]
 
 ![[Interactions/Extractions/Structural monitoring of HORTUS#Thesis interpretation]]
+
+## Research graph classification
+
+[[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Prediction and Inverse Design]]
+
+Radial records already represented here by DOI · `hurek_2026_parametric_slab`

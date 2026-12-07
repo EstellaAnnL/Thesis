@@ -92,3 +92,7 @@ Direct evidence. See the [[Interactions/Extractions/Condensation risk in timber-
 ![[Interactions/Extractions/Condensation risk in timber-frame retrofits#Extraction criteria]]
 
 ![[Interactions/Extractions/Condensation risk in timber-frame retrofits#Thesis interpretation]]
+
+## Research graph classification
+
+[[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]]

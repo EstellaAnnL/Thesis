@@ -62,3 +62,7 @@ A direct conceptual precedent for spatial deposition. Quantitative evidence for 
 ## Research publications
 
 - [Original project record](https://www.ddf-kit.de/gradienten-lehm)
+
+## Research graph classification
+
+[[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]] · [[Research Graph/Research Areas/Prediction and Inverse Design]]

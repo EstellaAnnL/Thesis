@@ -90,3 +90,7 @@ Analogous evidence. See the [[Interactions/Extractions/Clay shrinkage on a carri
 ![[Interactions/Extractions/Clay shrinkage on a carrier#Extraction criteria]]
 
 ![[Interactions/Extractions/Clay shrinkage on a carrier#Thesis interpretation]]
+
+## Research graph classification
+
+[[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]]

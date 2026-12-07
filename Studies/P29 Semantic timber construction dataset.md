@@ -60,3 +60,7 @@ The [DaRUS record](https://doi.org/10.18419/DARUS-6131) provides the original Rh
 ## Research publications
 
 - [Original dataset](https://doi.org/10.18419/DARUS-6131)
+
+## Research graph classification
+
+[[Materials/Timber]] · [[Research Graph/Research Areas/Prediction and Inverse Design]] · [[Research Graph/Research Areas/Adaptive Fabrication Framework]]

@@ -86,3 +86,7 @@ Demonstrates shrinkage programming in ceramic objects. Transfer the concept of s
 
 - [Primary project or paper record](https://handandmachine.org/index.php/2023/10/21/clay-dough-shape-changing-ceramics/)
 - [Additional technical or bibliographic source](https://doi.org/10.1145/3613904.3642246)
+
+## Research graph classification
+
+[[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]] · [[Research Graph/Fabrication Levels/Half-Half]]

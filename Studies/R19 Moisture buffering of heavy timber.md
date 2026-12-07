@@ -90,3 +90,7 @@ Contextual evidence. See the [[Interactions/Extractions/Moisture buffering of ex
 ![[Interactions/Extractions/Moisture buffering of exposed timber#Extraction criteria]]
 
 ![[Interactions/Extractions/Moisture buffering of exposed timber#Thesis interpretation]]
+
+## Research graph classification
+
+[[Materials/Timber]] · [[Research Graph/Research Areas/Material Behavior Programming]] · [[Research Graph/Research Areas/Prediction and Inverse Design]]

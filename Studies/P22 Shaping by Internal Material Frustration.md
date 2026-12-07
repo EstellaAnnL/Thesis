@@ -80,3 +80,7 @@ Analogous evidence. See the [[Interactions/Extractions/Curvature from incompatib
 ![[Interactions/Extractions/Curvature from incompatible strains#Extraction criteria]]
 
 ![[Interactions/Extractions/Curvature from incompatible strains#Thesis interpretation]]
+
+## Research graph classification
+
+[[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]]

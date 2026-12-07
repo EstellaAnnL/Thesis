@@ -91,3 +91,7 @@ Direct evidence. See the [[Interactions/Extractions/Seasonal moisture in timber 
 ![[Interactions/Extractions/Seasonal moisture in timber infill panels#Extraction criteria]]
 
 ![[Interactions/Extractions/Seasonal moisture in timber infill panels#Thesis interpretation]]
+
+## Research graph classification
+
+[[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]]

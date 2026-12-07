@@ -68,3 +68,7 @@ Historical evidence supports the composite construction principle. For transfer,
 ## Sources
 
 - [Primary project or paper record](https://wheki-dev.globalquakemodel.org/orig_reports/report_146)
+
+## Research graph classification
+
+[[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]] · [[Research Graph/Fabrication Levels/Craft]]

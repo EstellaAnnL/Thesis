@@ -84,3 +84,7 @@ Demonstrated as a willow–earth hybrid. Quantify how rod variability and drying
 ## Sources
 
 - [Primary project or paper record](https://www.ddf-kit.de/regrow-willow)
+
+## Research graph classification
+
+[[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]] · [[Research Graph/Fabrication Levels/Half-Half]]

@@ -62,3 +62,7 @@ Relevant to the thesis decision model. Validate whether observations of timber c
 ## Research publications
 
 - [Original project record](https://www.intcdc.uni-stuttgart.de/research/associated-projects/ap-52/)
+
+## Research graph classification
+
+[[Materials/Timber]] · [[Research Graph/Research Areas/Prediction and Inverse Design]] · [[Research Graph/Research Areas/Adaptive Fabrication Framework]]

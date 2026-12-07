@@ -90,3 +90,9 @@ Direct evidence. See the [[Interactions/Extractions/Timber reinforcement in eart
 ![[Interactions/Extractions/Timber reinforcement in earth masonry#Extraction criteria]]
 
 ![[Interactions/Extractions/Timber reinforcement in earth masonry#Thesis interpretation]]
+
+## Research graph classification
+
+[[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]]
+
+Radial records already represented here by DOI · `oa_w3011957578_135`

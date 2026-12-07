@@ -72,3 +72,7 @@ The floor prototype demonstrates geometric interlocking and demountable assembly
 ## Sources
 
 - [Primary project or paper record](https://www.bauhauserde.org/subpages/products-capsule-floor-plate)
+
+## Research graph classification
+
+[[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]] · [[Research Graph/Fabrication Levels/Craft]]

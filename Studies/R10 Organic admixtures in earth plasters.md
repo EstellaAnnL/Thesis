@@ -91,3 +91,7 @@ Analogous evidence. See the [[Interactions/Extractions/Drying cracks in fibre-mo
 ![[Interactions/Extractions/Drying cracks in fibre-modified earth plasters#Extraction criteria]]
 
 ![[Interactions/Extractions/Drying cracks in fibre-modified earth plasters#Thesis interpretation]]
+
+## Research graph classification
+
+[[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]]

@@ -94,3 +94,7 @@ Direct evidence. See the [[Interactions/Extractions/Timber–earth interlocking 
 ![[Interactions/Extractions/Timber–earth interlocking — TerraTimber#Extraction criteria]]
 
 ![[Interactions/Extractions/Timber–earth interlocking — TerraTimber#Thesis interpretation]]
+
+## Research graph classification
+
+[[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]] · [[Research Graph/Research Areas/Prediction and Inverse Design]] · [[Research Graph/Fabrication Levels/Half-Half]]

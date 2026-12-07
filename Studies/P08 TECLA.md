@@ -80,3 +80,7 @@ The housing prototype demonstrates geometric and equipment integration. Durabili
 ## Sources
 
 - [Primary project or paper record](https://www.3dwasp.com/en/3d-printed-house-tecla/)
+
+## Research graph classification
+
+[[Materials/Clay and Earth]] · [[Research Graph/Fabrication Levels/Half-Half]]

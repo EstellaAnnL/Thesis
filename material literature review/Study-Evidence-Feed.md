@@ -2,7 +2,7 @@
 
 This note is generated from the Studies folder. Edit the study note to change the evidence here. Published-method summaries and author-entered data carry through as written. Comparative conclusions and experiment decisions remain in the material review.
 
-[Material review index](README.md) · 48 study records
+[Material review index](README.md) · 50 study records
 
 ## Study index
 
@@ -54,6 +54,8 @@ This note is generated from the Studies folder. Edit the study note to change th
 - [Parametric modelling of a hybrid timber-earth floor slab for structural and fire safety requirements](../Studies/R17%20Parametric%20model%20of%20the%20HORTUS%20floor.md)
 - [Fachwerk neu gedacht – Entwurf eines Wandelements aus Holz und Lehm für die industrielle Vorfertigung](../Studies/R18%20Fachwerk%20neu%20gedacht.md)
 - [Moisture buffering capacity of heavy timber structures directly exposed to an indoor climate: a numerical study](../Studies/R19%20Moisture%20buffering%20of%20heavy%20timber.md)
+- [Design and assembly automation of the Robotic Reversible Timber Beam](../Studies/R20%20Robotic%20Reversible%20Timber%20Beam.md)
+- [Toolpath Design Calibration for Robotic Spatial Printing with Supervised Learning](../Studies/R21%20Toolpath%20calibration%20for%20robotic%20clay%20printing.md)
 
 ## Vernacular timber–earth systems
 
@@ -686,3 +688,19 @@ Numerical hygrothermal model
 - Conditioning: RH, temperature, ventilation and indoor moisture sources. Sudden step and daily cycles; Fig. 4 up to 360 h; cyclic simulations until repeatable daily response.
 - Measurements and findings: 1D finite difference model in NMF/IDA, first surface cell 1 mm; no direct physical validation in paper. No stress, swelling, curvature or strength calculation; simulated RH fluctuation reduced 27% winter and 52% summer for 60 g/h, 1 h⁻¹ scenario. See extraction for verification status.
 - Evidence locator: https://doi.org/10.1016/j.buildenv.2004.10.017; PDF pp. 4–7 (§§2.2–2.5, Eqs. 2–5, 11–14); pp. 8–11 Figs. 4–10; pp. 11–12 discussion/conclusion.
+
+## Design and assembly automation of the Robotic Reversible Timber Beam
+
+[Study note](../Studies/R20%20Robotic%20Reversible%20Timber%20Beam.md) · [Primary source](<https://doi.org/10.1016/j.autcon.2020.103531>)
+
+Robotic assembly demonstrator and analogous process evidence
+
+**Material evidence pending.** Add the methods section to the study note.
+
+## Toolpath Design Calibration for Robotic Spatial Printing with Supervised Learning
+
+[Study note](../Studies/R21%20Toolpath%20calibration%20for%20robotic%20clay%20printing.md) · [Primary source](<https://doi.org/10.1007/978-3-032-22607-5_24>)
+
+Clay lattice printing experiment and analogous process evidence
+
+**Material evidence pending.** Add the methods section to the study note.

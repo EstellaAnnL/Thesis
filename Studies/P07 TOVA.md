@@ -68,3 +68,7 @@ Built prototype supports construction feasibility. Extract drying cracks, tolera
 ## Sources
 
 - [Primary project or paper record](https://iaac.net/projects/tova/)
+
+## Research graph classification
+
+[[Materials/Clay and Earth]] · [[Research Graph/Fabrication Levels/Half-Half]]

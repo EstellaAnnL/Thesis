@@ -1,52 +1,101 @@
 {
   "collapse-filter": false,
-  "search": "((path:\"Interactions/Categories/\" OR file:\"Material Interaction & Temporal Behaviour\") OR path:/^Studies\\/[PR][0-9][0-9] / OR (path:\"Materials/Timber.md\" OR path:\"Materials/Clay and Earth.md\" OR path:\"Materials/Fiber.md\")) -file:/\\.[jJ][pP]([eE])?[gG]$/",
+  "search": "path:Studies OR path:\"Research Graph\" OR path:\"Interactions/Categories\" OR path:\"Interactions/Extractions\" OR path:\"Interactions/Material Interaction & Temporal Behaviour.md\" OR path:\"Materials/Timber.md\" OR path:\"Materials/Clay and Earth.md\" OR file:\"State of the art\" OR file:\"Evidence synthesis\"",
   "showTags": false,
   "showAttachments": false,
   "hideUnresolved": true,
-  "showOrphans": false,
-  "collapse-color-groups": true,
+  "showOrphans": true,
+  "collapse-color-groups": false,
   "colorGroups": [
     {
-      "query": "path:\"Materials/Timber\" OR path:\"Materials/Species\"",
+      "query": "path:\"Materials/Timber.md\"",
       "color": {
         "a": 1,
-        "rgb": 526944
+        "rgb": 14066528
       }
     },
     {
-      "query": "path:\"Materials/Clay and Earth\" OR path:\"Materials/Recipes\"",
+      "query": "path:\"Materials/Clay and Earth.md\"",
       "color": {
         "a": 1,
-        "rgb": 21759
+        "rgb": 15101834
       }
     },
     {
-      "query": "path:\"Materials/Fiber\" OR path:\"Materials/Resources\"",
+      "query": "path:\"Research Graph/Material Behaviors\" OR path:Interactions",
       "color": {
         "a": 1,
-        "rgb": 42239
+        "rgb": 5289385
       }
     },
     {
-      "query": "path:\"Interactions/Categories/\" OR file:\"Material Interaction & Temporal Behaviour\"",
+      "query": "path:\"Research Graph/Fabrication Levels/Craft.md\"",
       "color": {
         "a": 1,
-        "rgb": 16711850
+        "rgb": 10013036
       }
     },
     {
-      "query": "path:/^Studies\\/P[0-9][0-9] /",
+      "query": "path:\"Research Graph/Fabrication Levels/Half-Half.md\"",
       "color": {
         "a": 1,
-        "rgb": 16777215
+        "rgb": 5352920
       }
     },
     {
-      "query": "path:/^Studies\\/R[0-9][0-9] /",
+      "query": "path:\"Research Graph/Fabrication Levels/Full Automation.md\"",
       "color": {
         "a": 1,
-        "rgb": 5823838
+        "rgb": 14513098
+      }
+    },
+    {
+      "query": "path:\"Research Graph/Research Areas/Material Behavior Programming.md\"",
+      "color": {
+        "a": 1,
+        "rgb": 15829847
+      }
+    },
+    {
+      "query": "path:\"Research Graph/Research Areas/Prediction and Inverse Design.md\"",
+      "color": {
+        "a": 1,
+        "rgb": 10390517
+      }
+    },
+    {
+      "query": "path:\"Research Graph/Research Areas/Adaptive Fabrication Framework.md\"",
+      "color": {
+        "a": 1,
+        "rgb": 15389533
+      }
+    },
+    {
+      "query": "path:\"Research Graph/Research Graph.md\" OR file:\"State of the art\" OR file:\"Evidence synthesis\"",
+      "color": {
+        "a": 1,
+        "rgb": 15856887
+      }
+    },
+    {
+      "query": "path:/^Studies\\/P(01|02|03|04|05|06|07|08|09|10|11|12|13|14|15|16|25|27|28) /",
+      "color": {
+        "a": 1,
+        "rgb": 10334149
+      }
+    },
+    {
+      "query": "path:Studies -path:\"Studies/Radial Literature\"",
+      "color": {
+        "a": 1,
+        "rgb": 12371406
+      }
+    },
+    {
+      "query": "path:\"Studies/Radial Literature\"",
+      "color": {
+        "a": 1,
+        "rgb": 6648964
       }
     }
   ],
@@ -61,5 +110,5 @@
   "linkStrength": 1,
   "linkDistance": 165,
   "scale": 0.7495399469481525,
-  "close": true
+  "close": false
 }

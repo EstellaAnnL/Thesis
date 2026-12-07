@@ -83,3 +83,7 @@ Direct evidence. See the [[Interactions/Extractions/Fibre slip in timber–clay 
 ![[Interactions/Extractions/Fibre slip in timber–clay beams — Embraced Wood#Extraction criteria]]
 
 ![[Interactions/Extractions/Fibre slip in timber–clay beams — Embraced Wood#Thesis interpretation]]
+
+## Research graph classification
+
+[[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]] · [[Research Graph/Fabrication Levels/Half-Half]]

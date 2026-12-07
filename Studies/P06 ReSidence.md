@@ -84,3 +84,7 @@ The full-scale building section demonstrates coordination across material stream
 ## Sources
 
 - [Primary project or paper record](https://www.ddf-kit.de/residence)
+
+## Research graph classification
+
+[[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]] · [[Research Graph/Fabrication Levels/Half-Half]]

@@ -85,3 +85,9 @@ Building precedents support the dual-layer wall concept. Verify which formulatio
 
 - [Primary project or paper record](https://www.cobbauge.eu/wp-content/uploads/2022/09/CobBauge-Guide-for-Designers_EN.pdf)
 - [Additional technical or bibliographic source](https://www.cobbauge.eu/wp-content/uploads/2023/09/T1.1-output-report-EN.pdf)
+
+## Research graph classification
+
+[[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]]
+
+Radial records already represented here by DOI · `goodhew_2021_cobbauge`

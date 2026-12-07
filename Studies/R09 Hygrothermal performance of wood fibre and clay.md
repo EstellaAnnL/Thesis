@@ -90,3 +90,11 @@ Analogous evidence. See the [[Interactions/Extractions/Moisture and mould in woo
 ![[Interactions/Extractions/Moisture and mould in wood fibre–clay envelopes#Extraction criteria]]
 
 ![[Interactions/Extractions/Moisture and mould in wood fibre–clay envelopes#Thesis interpretation]]
+
+## Research graph classification
+
+[[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]]
+
+Wood-fibre insulation is classified under the timber evidence family. The monitored response is specific to the insulation and clay assembly.
+
+Radial records already represented here by DOI · `oa_w4388534996_175`

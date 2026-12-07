@@ -1,10 +1,26 @@
 # Obsidian Graph Views
 
-The right-hand Local Graph is the overview. It shows the five behaviour categories and three material families around Material Interaction & Temporal Behaviour. Use the left-hand Graph view to read one behaviour at a time.
+## Combined research graph
+
+Open **Graph view** from the ribbon. If the filter still shows `path:Materials`, paste the current saved query into **Filters → Search files**.
+
+```text
+path:Studies OR path:"Research Graph" OR path:"Interactions/Categories" OR path:"Interactions/Extractions" OR path:"Interactions/Material Interaction & Temporal Behaviour.md" OR path:"Materials/Timber.md" OR path:"Materials/Clay and Earth.md" OR file:"State of the art" OR file:"Evidence synthesis"
+```
+
+Open [[Research Graph/Research Graph|Research Graph]] for category definitions. Hover over a hub to highlight its links. Append ` -path:"Studies/Radial Literature"` to show the curated overview without the expanded bibliography.
+
+| Node | Color |
+| --- | --- |
+| Timber · Clay and Earth | Ochre · Rose |
+| Material behaviors and interactions | Teal |
+| Craft · Half-Half · Full Automation | Green · Sky blue · Magenta |
+| Material Behavior Programming · Prediction and Inverse Design · Adaptive Fabrication Framework | Orange · Violet · Yellow |
+| Project precedents · Curated research · Radial records | Blue-grey · Light grey · Slate |
 
 ## Focus on one behaviour
 
-The left graph starts on **Differential Deformation**. To switch topics, copy the corresponding query into **Graph view → Filters → Search files**. Turn on **Existing files only** if missing image links appear. Open a category note to see the reason for each link and the comparisons between records.
+To focus on one topic, copy the corresponding query into **Graph view → Filters → Search files**. Turn on **Existing files only** if missing image links appear. Open a category note to see the reason for each link and the comparisons between records.
 
 ### Ageing & Long-term Behaviour
 

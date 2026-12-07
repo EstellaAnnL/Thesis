@@ -85,3 +85,9 @@ Contextual evidence. See the [[Interactions/Extractions/Timber–earth casting �
 ![[Interactions/Extractions/Timber–earth casting — TUM slab#Extraction criteria]]
 
 ![[Interactions/Extractions/Timber–earth casting — TUM slab#Thesis interpretation]]
+
+## Research graph classification
+
+[[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]] · [[Research Graph/Research Areas/Prediction and Inverse Design]]
+
+Radial records already represented here by DOI · `trummer_2022_tes_slab`

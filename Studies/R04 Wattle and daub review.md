@@ -91,3 +91,9 @@ Contextual evidence. See the [[Interactions/Extractions/Wattle-and-daub decay an
 ![[Interactions/Extractions/Wattle-and-daub decay and repair#Extraction criteria]]
 
 ![[Interactions/Extractions/Wattle-and-daub decay and repair#Thesis interpretation]]
+
+## Research graph classification
+
+[[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]] · [[Research Graph/Fabrication Levels/Craft]]
+
+Radial records already represented here by DOI · `umurigirwa_2026_wattle_daub`

@@ -87,3 +87,9 @@ Analogous evidence. See the [[Interactions/Extractions/Humidity-driven wood actu
 ![[Interactions/Extractions/Humidity-driven wood actuation#Extraction criteria]]
 
 ![[Interactions/Extractions/Humidity-driven wood actuation#Thesis interpretation]]
+
+## Research graph classification
+
+[[Materials/Timber]] · [[Research Graph/Research Areas/Material Behavior Programming]] · [[Research Graph/Research Areas/Prediction and Inverse Design]]
+
+Radial records already represented here by DOI · `oa_w3176902221_27`

@@ -93,3 +93,7 @@ Contextual evidence. See the [[Interactions/Extractions/Frame–infill separatio
 ![[Interactions/Extractions/Frame–infill separation in historic walls#Extraction criteria]]
 
 ![[Interactions/Extractions/Frame–infill separation in historic walls#Thesis interpretation]]
+
+## Research graph classification
+
+[[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]] · [[Research Graph/Fabrication Levels/Craft]]

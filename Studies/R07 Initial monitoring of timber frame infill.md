@@ -91,3 +91,7 @@ Direct evidence for the wattle-and-daub subset. See the [[Interactions/Extractio
 ![[Interactions/Extractions/Rain wetting at timber–infill junctions#Extraction criteria]]
 
 ![[Interactions/Extractions/Rain wetting at timber–infill junctions#Thesis interpretation]]
+
+## Research graph classification
+
+[[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]]

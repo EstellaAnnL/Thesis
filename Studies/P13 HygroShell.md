@@ -93,3 +93,9 @@ Full-scale deployment validates passive forming and a monitored locking sequence
 ## Sources
 
 - [Primary project or paper record](https://www.icd.uni-stuttgart.de/projects/hygroshell/)
+
+## Research graph classification
+
+[[Materials/Timber]] · [[Research Graph/Research Areas/Material Behavior Programming]] · [[Research Graph/Research Areas/Prediction and Inverse Design]] · [[Research Graph/Research Areas/Adaptive Fabrication Framework]] · [[Research Graph/Fabrication Levels/Half-Half]]
+
+Radial records already represented here by DOI · `wood_2023_hygroshell`

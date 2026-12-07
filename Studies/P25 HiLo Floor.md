@@ -80,3 +80,9 @@ Contextual evidence. See the [[Interactions/Extractions/Thrust restraint in the 
 ![[Interactions/Extractions/Thrust restraint in the HiLo floor#Extraction criteria]]
 
 ![[Interactions/Extractions/Thrust restraint in the HiLo floor#Thesis interpretation]]
+
+## Research graph classification
+
+[[Research Graph/Research Areas/Prediction and Inverse Design]]
+
+Structural analogy for thrust restraint. The floor is a concrete precedent.

@@ -80,3 +80,9 @@ Built tower supports the industrial route. For transfer, compare the strength an
 ## Sources
 
 - [Primary project or paper record](https://www.icd.uni-stuttgart.de/projects/wangen-tower/)
+
+## Research graph classification
+
+[[Materials/Timber]] · [[Research Graph/Research Areas/Material Behavior Programming]] · [[Research Graph/Research Areas/Prediction and Inverse Design]] · [[Research Graph/Fabrication Levels/Half-Half]]
+
+Radial records already represented here by DOI · `gronquist_2019_self_shaping`

@@ -90,3 +90,7 @@ Direct evidence. See the [[Interactions/Extractions/Cyclic slip in timber–ramm
 ![[Interactions/Extractions/Cyclic slip in timber–rammed-earth joints#Extraction criteria]]
 
 ![[Interactions/Extractions/Cyclic slip in timber–rammed-earth joints#Thesis interpretation]]
+
+## Research graph classification
+
+[[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]]

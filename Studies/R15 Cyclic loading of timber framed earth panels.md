@@ -91,3 +91,9 @@ Direct evidence. See the [[Interactions/Extractions/Timber confinement under cyc
 ![[Interactions/Extractions/Timber confinement under cyclic shear#Extraction criteria]]
 
 ![[Interactions/Extractions/Timber confinement under cyclic shear#Thesis interpretation]]
+
+## Research graph classification
+
+[[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]]
+
+Radial records already represented here by DOI · `baleca_2023_cyclic_timber_re`

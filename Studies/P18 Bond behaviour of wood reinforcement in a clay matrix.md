@@ -86,3 +86,7 @@ Direct evidence. See the [[Interactions/Extractions/Wood reinforcement pull-out 
 ![[Interactions/Extractions/Wood reinforcement pull-out in clay#Extraction criteria]]
 
 ![[Interactions/Extractions/Wood reinforcement pull-out in clay#Thesis interpretation]]
+
+## Research graph classification
+
+[[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]]

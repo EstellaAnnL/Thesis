@@ -4,11 +4,11 @@ This Obsidian vault reviews timber–earth construction, moisture-driven shaping
 
 The original review has 29 records matched to the 74-page board export. The 22 gallery cards account for 24 records. Five additional records appear elsewhere in the export. See the [board reconciliation](Miro-board-audit.md) for page numbers and conflicting card headings. [Live board](https://miro.com/app/board/uXjVENmjLbo=/?share_link_id=741969390834).
 
-## Material graph
+## Research graph
 
-Open Obsidian's native Graph view. The saved `path:Materials -path:Materials/Research` filter shows three material hubs: **Timber**, **Clay and Earth**, and **Fiber**, linked to species, recipes and natural resources. Project and research nodes are hidden; source links remain inside the material notes. All material nodes remain visible; hovering highlights directly connected notes. Click a recipe note to read constituent links, reporting basis, project names and source evidence.
+Open Obsidian’s **Graph view** to see evidence connected to **Timber** and **Clay and Earth**, their behaviors and interactions, three fabrication levels, and three research areas. [[Research Graph/Research Graph|Research Graph]] explains how the records were classified. [[Interactions/Obsidian Graph Views|Graph filters and color legend]] gives the query to paste if Obsidian still shows the old material filter.
 
-The graph represents links between notes rather than folder nesting. Node size follows connections; the native graph does not support project labels on edges or fixed per-node sizes. Hold the preview modifier while hovering a node to preview its recipe note (Ctrl on Windows/Linux, Command on macOS, with Page preview enabled).
+[[State of the art]] connects the radial citation map to the thesis experiments and the two additional curated fabrication studies, [[Studies/R20 Robotic Reversible Timber Beam|R20]] and [[Studies/R21 Toolpath calibration for robotic clay printing|R21]].
 
 ## Original review · P01–P29
 

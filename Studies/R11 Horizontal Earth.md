@@ -91,3 +91,9 @@ Direct evidence. See the [[Interactions/Extractions/Timber–earth shear bond an
 ![[Interactions/Extractions/Timber–earth shear bond and nonlinear slab modelling#Extraction criteria]]
 
 ![[Interactions/Extractions/Timber–earth shear bond and nonlinear slab modelling#Thesis interpretation]]
+
+## Research graph classification
+
+[[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Prediction and Inverse Design]]
+
+Radial records already represented here by DOI · `hausser_2025_horizontal_earth`

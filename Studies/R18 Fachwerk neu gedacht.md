@@ -91,3 +91,7 @@ Direct evidence. See the [[Interactions/Extractions/Shrinkage at grooved timber�
 ![[Interactions/Extractions/Shrinkage at grooved timber–earth wall joints#Extraction criteria]]
 
 ![[Interactions/Extractions/Shrinkage at grooved timber–earth wall joints#Thesis interpretation]]
+
+## Research graph classification
+
+[[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]]

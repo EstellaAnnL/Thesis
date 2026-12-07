@@ -81,3 +81,7 @@ Wall prototypes support process feasibility. Compare bond strength, moisture win
 ## Material identification correction — 1 December 2026
 
 The [original article, Materials and Methods](https://doi.org/10.1089/3dp.2021.0068) identifies B128 with a reported additional 25% fine grog (0–0.2 mm). The current unchamotted B128 fine retail product and the proposed clay–sand screening mixture must not be presented as identical reproductions of that research material. The paper's percentage wording is retained; no unverified normalization to a new dry-mass recipe is implied.
+
+## Research graph classification
+
+[[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Adaptive Fabrication Framework]] · [[Research Graph/Fabrication Levels/Half-Half]]

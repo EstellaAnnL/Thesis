@@ -94,3 +94,7 @@ Analogous evidence. See the [[Interactions/Extractions/Clay plaster shrinkage an
 ![[Interactions/Extractions/Clay plaster shrinkage and adhesion#Extraction criteria]]
 
 ![[Interactions/Extractions/Clay plaster shrinkage and adhesion#Thesis interpretation]]
+
+## Research graph classification
+
+[[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]]

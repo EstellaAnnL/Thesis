@@ -32,3 +32,7 @@ A project or extraction can appear under more than one category. The category no
 - [[Interactions/Obsidian Graph Views]] gives the analysis, materials and combined filters.
 - [[Interactions/Integration-Audit]] records publication identity and source checks.
 - [[Interactions/Validation Report]] records integration checks.
+
+## Material behavior
+
+[[Research Graph/Material Behaviors/Timber Behavior]] · [[Research Graph/Material Behaviors/Clay and Earth Behavior]]

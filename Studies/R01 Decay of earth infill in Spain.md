@@ -93,3 +93,7 @@ Contextual evidence. See the [[Interactions/Extractions/Decay in earth-infilled 
 ![[Interactions/Extractions/Decay in earth-infilled timber walls#Extraction criteria]]
 
 ![[Interactions/Extractions/Decay in earth-infilled timber walls#Thesis interpretation]]
+
+## Research graph classification
+
+[[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]] · [[Research Graph/Fabrication Levels/Craft]]

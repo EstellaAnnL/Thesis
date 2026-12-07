@@ -72,3 +72,7 @@ Direct evidence. See the [[Interactions/Extractions/Timber–earth connector sli
 ![[Interactions/Extractions/Timber–earth connector slip and slab deflection#Extraction criteria]]
 
 ![[Interactions/Extractions/Timber–earth connector slip and slab deflection#Thesis interpretation]]
+
+## Research graph classification
+
+[[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]] · [[Research Graph/Research Areas/Prediction and Inverse Design]]

@@ -91,3 +91,7 @@ Direct evidence. See the [[Interactions/Extractions/Drying gaps at timber–eart
 ![[Interactions/Extractions/Drying gaps at timber–earth connections#Extraction criteria]]
 
 ![[Interactions/Extractions/Drying gaps at timber–earth connections#Thesis interpretation]]
+
+## Research graph classification
+
+[[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]]

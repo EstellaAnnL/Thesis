@@ -91,3 +91,7 @@ Contextual evidence. See the [[Interactions/Extractions/Climate and half-timber 
 ![[Interactions/Extractions/Climate and half-timber wall detailing#Extraction criteria]]
 
 ![[Interactions/Extractions/Climate and half-timber wall detailing#Thesis interpretation]]
+
+## Research graph classification
+
+[[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]] · [[Research Graph/Fabrication Levels/Craft]]

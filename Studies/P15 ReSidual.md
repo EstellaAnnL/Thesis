@@ -84,3 +84,7 @@ Prototype evidence supports stock-aware fabrication. Transfer the data loop by t
 ## Sources
 
 - [Primary project or paper record](https://www.ddf-kit.de/funded-research-projects/residual)
+
+## Research graph classification
+
+[[Materials/Timber]] · [[Research Graph/Research Areas/Prediction and Inverse Design]] · [[Research Graph/Research Areas/Adaptive Fabrication Framework]] · [[Research Graph/Fabrication Levels/Half-Half]]
