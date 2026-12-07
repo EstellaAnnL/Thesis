@@ -93,3 +93,11 @@ Analogous evidence. See the [[Interactions/Extractions/Humidity-driven wood actu
 [[Materials/Timber]] · [[Research Graph/Research Areas/Material Behavior Programming]] · [[Research Graph/Research Areas/Prediction and Inverse Design]]
 
 Radial records already represented here by DOI · `oa_w3176902221_27`
+
+[[Research Graph/Fabrication Levels/High Digitalization]]
+
+## Digitalization classification
+
+Provisional mapping from radial capability and workflow metadata. Check the source method before using the assignment as a research finding.
+
+#graph/timber-only #graph/high-digitalization

@@ -9,3 +9,11 @@ Radial record · `vieux_champagne_2014_seismic` · A_citation_checker · capabil
 Map annotation · Multi-scale cyclic testing of timber-framed structures with stone and earth infill demonstrates high ductility and hysteretic energy dissipation.
 
 [Source](<https://doi.org/10.1016/j.engstruct.2014.02.020>)
+
+[[Research Graph/Fabrication Levels/Low Digitalization]]
+
+## Digitalization classification
+
+Provisional mapping from radial capability and workflow metadata. Check the source method before using the assignment as a research finding.
+
+#graph/timber-earth #graph/low-digitalization

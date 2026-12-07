@@ -9,3 +9,11 @@ Radial record · `dutu_2012_timbered_masonry` · A_citation_checker · capabilit
 Map annotation · Review of traditional European timber-framed masonry buildings notes cyclic seismic resilience, while cited Turkish himis earthquake studies report energy dissipation through straining and sliding of masonry and timber elements and motion along weak mortar joints.
 
 [Source](<https://doi.org/10.3989/mc.2012.01811>)
+
+[[Research Graph/Fabrication Levels/Low Digitalization]]
+
+## Digitalization classification
+
+Provisional mapping from radial capability and workflow metadata. Check the source method before using the assignment as a research finding.
+
+#graph/timber-earth #graph/low-digitalization

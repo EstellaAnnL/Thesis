@@ -1,0 +1,55 @@
+filters:
+  and:
+    - or:
+        - file.inFolder("Studies")
+        - file.inFolder("Research Graph/Research Areas")
+    - '!file.name.endsWith(" 2")'
+formulas:
+  uniformSize: "1"
+  researchAreas: '[if(file.hasLink("Research Graph/Research Areas/Material Behavior Programming.md") || file.path == "Research Graph/Research Areas/Material Behavior Programming.md", "Material behavior programming", ""), if(file.hasLink("Research Graph/Research Areas/Prediction and Inverse Design.md") || file.path == "Research Graph/Research Areas/Prediction and Inverse Design.md", "Prediction and inverse design", ""), if(file.hasLink("Research Graph/Research Areas/Adaptive Fabrication Framework.md") || file.path == "Research Graph/Research Areas/Adaptive Fabrication Framework.md", "Adaptive fabrication framework", "")].filter(value != "")'
+  contourGroups: if([if(file.hasLink("Research Graph/Research Areas/Material Behavior Programming.md") || file.path == "Research Graph/Research Areas/Material Behavior Programming.md", "Material behavior programming", ""), if(file.hasLink("Research Graph/Research Areas/Prediction and Inverse Design.md") || file.path == "Research Graph/Research Areas/Prediction and Inverse Design.md", "Prediction and inverse design", ""), if(file.hasLink("Research Graph/Research Areas/Adaptive Fabrication Framework.md") || file.path == "Research Graph/Research Areas/Adaptive Fabrication Framework.md", "Adaptive fabrication framework", ""), if(formula.comparison != "Unclassified", formula.comparison, "")].filter(value != "").length == 0, ["Unclassified"], [if(file.hasLink("Research Graph/Research Areas/Material Behavior Programming.md") || file.path == "Research Graph/Research Areas/Material Behavior Programming.md", "Material behavior programming", ""), if(file.hasLink("Research Graph/Research Areas/Prediction and Inverse Design.md") || file.path == "Research Graph/Research Areas/Prediction and Inverse Design.md", "Prediction and inverse design", ""), if(file.hasLink("Research Graph/Research Areas/Adaptive Fabrication Framework.md") || file.path == "Research Graph/Research Areas/Adaptive Fabrication Framework.md", "Adaptive fabrication framework", ""), if(formula.comparison != "Unclassified", formula.comparison, "")].filter(value != ""))
+  comparison: if(file.hasTag("graph/timber-only") && file.hasTag("graph/high-digitalization"), "Timber only · High digitalization", if(file.hasTag("graph/earth-only") && file.hasTag("graph/high-digitalization"), "Clay and earth only · High digitalization", if(file.hasTag("graph/timber-earth") && file.hasTag("graph/low-digitalization"), "Timber and earth · Low digitalization", if(file.hasTag("graph/timber-earth") && file.hasTag("graph/high-digitalization"), "Timber and earth · High digitalization", "Unclassified"))))
+views:
+  - type: base-graph
+    name: Research clusters
+    groupBy:
+      property: formula.contourGroups
+      direction: ASC
+    clusterByGroup: true
+    clusterOutlines: true
+    depth: 1
+    sizeProperty: formula.uniformSize
+    groupColors:
+      formula.contourGroups:
+        Unclassified: "#60656d"
+        Material behavior programming: "#f18b57"
+        Prediction and inverse design: "#9e8bf5"
+        Adaptive fabrication framework: "#ead35d"
+        Timber only · High digitalization: "#f09a45"
+        Clay and earth only · High digitalization: "#e66ca0"
+        Timber and earth · Low digitalization: "#62c2ab"
+        Timber and earth · High digitalization: "#a78bfa"
+    customGroups:
+      - name: Timber only · High digitalization
+        property: formula.comparison
+        value: Timber only · High digitalization
+        color: "#f09a45"
+      - name: Clay and earth only · High digitalization
+        property: formula.comparison
+        value: Clay and earth only · High digitalization
+        color: "#e66ca0"
+      - name: Timber and earth · Low digitalization
+        property: formula.comparison
+        value: Timber and earth · Low digitalization
+        color: "#62c2ab"
+      - name: Timber and earth · High digitalization
+        property: formula.comparison
+        value: Timber and earth · High digitalization
+        color: "#a78bfa"
+    direction: both
+    layout: layered
+    separateClusters: false
+    includeAttachments: false
+    showUnresolved: false
+  - type: table
+    name: Evidence list

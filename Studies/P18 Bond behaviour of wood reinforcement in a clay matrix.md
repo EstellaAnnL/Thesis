@@ -90,3 +90,5 @@ Direct evidence. See the [[Interactions/Extractions/Wood reinforcement pull-out 
 ## Research graph classification
 
 [[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]]
+
+#graph/timber-earth

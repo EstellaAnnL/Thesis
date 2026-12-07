@@ -34,3 +34,45 @@ Adhesion, friction, interlocking, bond, shear transfer, slip, cracking and delam
 | [[Studies/P12 Embraced Wood\|P12 Embraced Wood]] | [[Studies/R12 Connections in timber and earth construction\|R12 Connections in timber and earth construction]] | Compare slip in fibre-wrapped timber–clay beams with gaps after drying around geometric timber connectors. Record the location and mechanism of movement. |
 | [[Studies/P18 Bond behaviour of wood reinforcement in a clay matrix\|P18 Bond behaviour of wood reinforcement in a clay matrix]] | [[Studies/R12 Connections in timber and earth construction\|R12 Connections in timber and earth construction]] and [[Studies/R18 Fachwerk neu gedacht\|R18 Fachwerk neu gedacht]] | Use profiled rod pull-out tests to frame questions about interlock geometry and loss of contact in timber–earth joints. Record pull-out, splitting and gaps separately. |
 | [[Studies/P04 HORTUS\|P04 HORTUS]] and [[Studies/P26 Structural behaviour of timber and earth\|P26 Structural behaviour of timber and earth]] | [[Studies/R14 Monotonic loading of timber framed earth panels\|R14 Monotonic loading of timber framed earth panels]] and [[Studies/R15 Cyclic loading of timber framed earth panels\|R15 Cyclic loading of timber framed earth panels]] | Compare bearing in HORTUS, connector slip in slab tests and load transfer through panel perimeter frames. Follow the load path for each assembly. |
+
+## Evidence graph preview
+
+```base
+filters:
+  and:
+    - file.inFolder("Studies")
+    - '!file.name.endsWith(" 2")'
+    - or:
+        - file.hasLink(this.file)
+        - this.file.hasLink(file)
+views:
+  - type: base-graph
+    name: Linked evidence
+    depth: 0
+    height: 480
+    showUnresolved: false
+    includeAttachments: false
+    showOrphans: true
+    customGroups:
+      - name: Timber only · High digitalization
+        property: formula.timberHigh
+        value: ""
+        color: "#f09a45"
+      - name: Clay and earth only · High digitalization
+        property: formula.earthHigh
+        value: ""
+        color: "#e66ca0"
+      - name: Timber and earth · Low digitalization
+        property: formula.hybridLow
+        value: ""
+        color: "#62c2ab"
+      - name: Timber and earth · High digitalization
+        property: formula.hybridHigh
+        value: ""
+        color: "#a78bfa"
+formulas:
+  timberHigh: 'file.hasTag("graph/timber-only") && file.hasTag("graph/high-digitalization")'
+  earthHigh: 'file.hasTag("graph/earth-only") && file.hasTag("graph/high-digitalization")'
+  hybridLow: 'file.hasTag("graph/timber-earth") && file.hasTag("graph/low-digitalization")'
+  hybridHigh: 'file.hasTag("graph/timber-earth") && file.hasTag("graph/high-digitalization")'
+```

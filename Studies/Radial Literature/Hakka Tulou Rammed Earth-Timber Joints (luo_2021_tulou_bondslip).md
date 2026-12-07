@@ -9,3 +9,11 @@ Radial record · `luo_2021_tulou_bondslip` · A_citation_checker · capability C
 Map annotation · Pull-out tests on rammed earth-timber joints in Hakka Tulou buildings quantify cohesive adhesion, overburden-dependent friction, and residual bond-slip behavior.
 
 [Source](<https://doi.org/10.1061/(asce)st.1943-541x.0002986>)
+
+[[Research Graph/Fabrication Levels/Low Digitalization]]
+
+## Digitalization classification
+
+Provisional mapping from radial capability and workflow metadata. Check the source method before using the assignment as a research finding.
+
+#graph/timber-earth #graph/low-digitalization

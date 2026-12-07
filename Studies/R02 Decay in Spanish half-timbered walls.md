@@ -7,8 +7,8 @@ miro_item: ""
 
 # Reflections on the Decay Mechanisms of Half-Timbered Walls in Traditional Spanish Architecture: Statistical Analysis of Material and Structural Damage
 
-**Authors** · Hueto-Escobar et al.  
-**Year** · 2024  
+**Authors** · Hueto-Escobar et al.
+**Year** · 2024
 
 ## Aim and research question
 
@@ -96,4 +96,6 @@ Contextual evidence. See the [[Interactions/Extractions/Frame–infill separatio
 
 ## Research graph classification
 
-[[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]] · [[Research Graph/Fabrication Levels/Craft]]
+[[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]] · [[Research Graph/Fabrication Levels/Low Digitalization]]
+
+#graph/timber-earth #graph/low-digitalization

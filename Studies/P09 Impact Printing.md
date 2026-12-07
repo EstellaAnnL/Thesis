@@ -85,3 +85,5 @@ The [original article, Materials and Methods](https://doi.org/10.1089/3dp.2021.0
 ## Research graph classification
 
 [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Adaptive Fabrication Framework]] · [[Research Graph/Fabrication Levels/Half-Half]]
+
+#graph/earth-only #graph/half-half

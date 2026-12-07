@@ -90,3 +90,5 @@ Demonstrates shrinkage programming in ceramic objects. Transfer the concept of s
 ## Research graph classification
 
 [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]] · [[Research Graph/Fabrication Levels/Half-Half]]
+
+#graph/earth-only #graph/half-half

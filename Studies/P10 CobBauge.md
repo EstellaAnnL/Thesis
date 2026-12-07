@@ -91,3 +91,11 @@ Building precedents support the dual-layer wall concept. Verify which formulatio
 [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]]
 
 Radial records already represented here by DOI · `goodhew_2021_cobbauge`
+
+[[Research Graph/Fabrication Levels/Half-Half]]
+
+## Digitalization classification
+
+Provisional mapping from radial capability and workflow metadata. Check the source method before using the assignment as a research finding.
+
+#graph/earth-only #graph/half-half

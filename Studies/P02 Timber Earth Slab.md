@@ -91,3 +91,11 @@ Contextual evidence. See the [[Interactions/Extractions/Timber–earth casting �
 [[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]] · [[Research Graph/Research Areas/Prediction and Inverse Design]]
 
 Radial records already represented here by DOI · `trummer_2022_tes_slab`
+
+[[Research Graph/Fabrication Levels/Half-Half]]
+
+## Digitalization classification
+
+Provisional mapping from radial capability and workflow metadata. Check the source method before using the assignment as a research finding.
+
+#graph/timber-earth #graph/half-half

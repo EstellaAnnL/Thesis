@@ -7,8 +7,8 @@ miro_item: ""
 
 # Experimental investigation of in-plane loaded timber-framed rammed earth panels. Part I: Monotonic shear-compression tests
 
-**Authors** · Baleca, Barsotti and Bennati  
-**Year** · 2023  
+**Authors** · Baleca, Barsotti and Bennati
+**Year** · 2023
 
 ## Aim and research question
 
@@ -95,3 +95,5 @@ Direct evidence. See the [[Interactions/Extractions/Timber confinement under mon
 ## Research graph classification
 
 [[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]]
+
+#graph/timber-earth

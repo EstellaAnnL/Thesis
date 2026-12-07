@@ -17,7 +17,7 @@ Open [[Research Graph/Research Graph|Research Graph]] for category definitions. 
 | Project evidence · Research evidence | Blue-grey · Light grey |
 | Timber · Clay and Earth | Ochre · Rose |
 | Timber Behavior · Clay and Earth Behavior · Interactions | Turquoise · Mint · Teal |
-| Craft · Half-Half · Full Automation | Green · Sky blue · Magenta |
+| Low Digitalization · Half-Half · High Digitalization | Green · Sky blue · Magenta |
 | Material Behavior Programming · Prediction and Inverse Design · Adaptive Fabrication Framework | Orange · Violet · Yellow |
 
 
@@ -84,3 +84,7 @@ P01–P29 retain the original review order. R01–R19 index the added research. 
 ```text
 ((path:Materials -path:Materials/Research) OR (path:"Interactions/Categories/" OR file:"Material Interaction & Temporal Behaviour") OR path:/^Studies\/[PR][0-9][0-9] /) -file:/\.[jJ][pP]([eE])?[gG]$/
 ```
+
+## Material and digitalization comparisons
+
+[[Research Graph/Digitalization Comparisons]] lists the records and filters for timber-only high digitalization, earth-only high digitalization, and timber–earth low digitalization. The saved graph assigns these evidence subsets orange, rose and turquoise, ahead of the other color rules.

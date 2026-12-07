@@ -9,3 +9,11 @@ Radial record · `poletti_2015_pombalina` · A_citation_checker · capability C2
 Map annotation · Quasi-static cyclic lateral tests on traditional Portuguese Pombalino (gaiola) timber frame walls with brick masonry or lath-and-plaster infill show infill confinement increases lateral strength and energy dissipation compared with unfilled frames.
 
 [Source](<https://doi.org/10.1007/s10518-014-9650-9>)
+
+[[Research Graph/Fabrication Levels/Low Digitalization]]
+
+## Digitalization classification
+
+Provisional mapping from radial capability and workflow metadata. Check the source method before using the assignment as a research finding.
+
+#graph/timber-earth #graph/low-digitalization

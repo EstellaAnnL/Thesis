@@ -7,3 +7,11 @@ Radial record · `oa_w2557290218_190` · B_openalex_bibliometric · capability C
 [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]]
 
 [Source](<http://opus.bath.ac.uk/53150/1/lehm2016_b_maskell_thomson_walker_lemke_en.pdf>)
+
+[[Research Graph/Fabrication Levels/Low Digitalization]]
+
+## Digitalization classification
+
+Provisional mapping from radial capability and workflow metadata. Check the source method before using the assignment as a research finding.
+
+#graph/earth-only #graph/low-digitalization

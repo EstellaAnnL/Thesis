@@ -1,0 +1,117 @@
+filters:
+  and:
+    - '!file.name.endsWith(" 2")'
+    - or:
+        - file.inFolder("Studies")
+        - file.inFolder("Research Graph/Material Behaviors")
+        - file.inFolder("Research Graph/Fabrication Levels")
+        - file.inFolder("Research Graph/Research Areas")
+        - file.inFolder("Interactions/Categories")
+        - file.path == "Materials/Timber.md"
+        - file.path == "Materials/Clay and Earth.md"
+formulas:
+  nodeSize: if(file.path == "Materials/Timber.md" || file.path == "Materials/Clay and Earth.md", 4, if(file.inFolder("Research Graph/Material Behaviors") || file.inFolder("Interactions/Categories"), 3, if(file.inFolder("Research Graph/Fabrication Levels"), 2, 1)))
+  materialCluster: if(file.hasTag("graph/timber-earth"), "Timber + clay/earth", if(file.hasTag("graph/timber-only") || file.path == "Materials/Timber.md" || file.path == "Research Graph/Material Behaviors/Timber Behavior.md", "Timber only", if(file.hasTag("graph/earth-only") || file.path == "Materials/Clay and Earth.md" || file.path == "Research Graph/Material Behaviors/Clay and Earth Behavior.md", "Clay/earth only", "Shared categories")))
+  digitalization: if(file.hasTag("graph/high-digitalization") || file.name == "High Digitalization", "High digitalization", if(file.hasTag("graph/half-half") || file.name == "Half-Half", "Intermediate digitalization", if(file.hasTag("graph/low-digitalization") || file.name == "Low Digitalization", "Low digitalization", "Other evidence and categories")))
+views:
+  - type: base-graph
+    name: Research gap
+    groupBy:
+      property: formula.digitalization
+      direction: ASC
+    clusterByGroup: false
+    clusterBy: formula.materialCluster
+    clusterOutlines: true
+    sizeProperty: formula.nodeSize
+    depth: 0
+    layout: free
+    showOrphans: true
+    showUnresolved: false
+    includeAttachments: false
+    maxNodes: 2000
+    height: 700
+    groupColors:
+      formula.digitalization:
+        High digitalization: "#a78bfa"
+        Intermediate digitalization: "#51add8"
+        Low digitalization: "#98c96c"
+        Other evidence and categories: "#8995a5"
+    textFade: 3
+  - type: base-graph
+    name: Material behavior programming
+    filters:
+      or:
+        - '!file.inFolder("Studies")'
+        - file.hasLink("Research Graph/Research Areas/Material Behavior Programming.md")
+    groupBy:
+      property: formula.digitalization
+      direction: ASC
+    clusterByGroup: false
+    clusterBy: formula.materialCluster
+    clusterOutlines: true
+    sizeProperty: formula.nodeSize
+    depth: 0
+    layout: free
+    showOrphans: true
+    showUnresolved: false
+    includeAttachments: false
+    maxNodes: 2000
+    height: 700
+    groupColors:
+      formula.digitalization:
+        High digitalization: "#a78bfa"
+        Intermediate digitalization: "#51add8"
+        Low digitalization: "#98c96c"
+        Other evidence and categories: "#8995a5"
+  - type: base-graph
+    name: Prediction and inverse design
+    filters:
+      or:
+        - '!file.inFolder("Studies")'
+        - file.hasLink("Research Graph/Research Areas/Prediction and Inverse Design.md")
+    groupBy:
+      property: formula.digitalization
+      direction: ASC
+    clusterByGroup: false
+    clusterBy: formula.materialCluster
+    clusterOutlines: true
+    sizeProperty: formula.nodeSize
+    depth: 0
+    layout: free
+    showOrphans: true
+    showUnresolved: false
+    includeAttachments: false
+    maxNodes: 2000
+    height: 700
+    groupColors:
+      formula.digitalization:
+        High digitalization: "#a78bfa"
+        Intermediate digitalization: "#51add8"
+        Low digitalization: "#98c96c"
+        Other evidence and categories: "#8995a5"
+  - type: base-graph
+    name: Adaptive fabrication framework
+    filters:
+      or:
+        - '!file.inFolder("Studies")'
+        - file.hasLink("Research Graph/Research Areas/Adaptive Fabrication Framework.md")
+    groupBy:
+      property: formula.digitalization
+      direction: ASC
+    clusterByGroup: false
+    clusterBy: formula.materialCluster
+    clusterOutlines: true
+    sizeProperty: formula.nodeSize
+    depth: 0
+    layout: free
+    showOrphans: true
+    showUnresolved: false
+    includeAttachments: false
+    maxNodes: 2000
+    height: 700
+    groupColors:
+      formula.digitalization:
+        High digitalization: "#a78bfa"
+        Intermediate digitalization: "#51add8"
+        Low digitalization: "#98c96c"
+        Other evidence and categories: "#8995a5"

@@ -9,3 +9,11 @@ Radial record · `langenbach_2008_dhajji` · A_citation_checker · capability C1
 Map annotation · Subdivided vernacular timber frames with mud-mortared infill achieve high seismic resilience through friction and crack distribution without collapse.
 
 [Source](<https://doi.org/10.2749/101686608784218806>)
+
+[[Research Graph/Fabrication Levels/Low Digitalization]]
+
+## Digitalization classification
+
+Provisional mapping from radial capability and workflow metadata. Check the source method before using the assignment as a research finding.
+
+#graph/timber-earth #graph/low-digitalization

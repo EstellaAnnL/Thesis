@@ -34,3 +34,7 @@ The zero in the hybrid row describes the current export and its coding. The case
 ## Experimental comparison
 
 Use the same layup, clay formulation, coverage, fibre and environmental conditions across three fabrication rules: a fixed schedule, a schedule set from prior calibration, and a rule updated by measurements on the current specimen. Timestamp curvature, curvature rate, face-specific moisture and clay readiness with each deposit, hold, inspection or winding decision. Compare time to target, winding-induced curvature change, interface damage and curvature retained after re-equilibration. The [[Evidence synthesis]] links this timing comparison to the material and locking controls.
+
+## Research graph preview
+
+![[Research Graph/Research Evidence.base#Research clusters]]

@@ -9,3 +9,11 @@ Radial record · `poppinga_2021_compliant_wood` · A_citation_checker · capabil
 Map annotation · Handcrafted paper and wood models demonstrate hygromorphic self-actuated bending for biomimetic compliant systems.
 
 [Source](<https://doi.org/10.3390/biomimetics6030042>)
+
+[[Research Graph/Fabrication Levels/Low Digitalization]]
+
+## Digitalization classification
+
+Provisional mapping from radial capability and workflow metadata. Check the source method before using the assignment as a research finding.
+
+#graph/timber-only #graph/low-digitalization

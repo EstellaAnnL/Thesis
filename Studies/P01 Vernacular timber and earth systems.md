@@ -71,4 +71,6 @@ Historical evidence supports the composite construction principle. For transfer,
 
 ## Research graph classification
 
-[[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]] · [[Research Graph/Fabrication Levels/Craft]]
+[[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]] · [[Research Graph/Fabrication Levels/Low Digitalization]]
+
+#graph/timber-earth #graph/low-digitalization

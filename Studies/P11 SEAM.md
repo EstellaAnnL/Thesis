@@ -75,6 +75,14 @@ Research addresses material-process qualification. Quantify the layer-support an
 
 ## Research graph classification
 
-[[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Adaptive Fabrication Framework]] · [[Research Graph/Fabrication Levels/Half-Half]]
+[[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Adaptive Fabrication Framework]]
 
 Radial records already represented here by DOI · `oa_w4388050625_276`
+
+[[Research Graph/Fabrication Levels/High Digitalization]]
+
+## Digitalization classification
+
+Provisional mapping from radial capability and workflow metadata. Check the source method before using the assignment as a research finding.
+
+#graph/earth-only #graph/high-digitalization

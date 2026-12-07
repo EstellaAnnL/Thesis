@@ -7,8 +7,8 @@ miro_item: ""
 
 # Wattle and daub: A critical review on composition, construction techniques and deterioration mechanisms
 
-**Authors** · Vasseur et al.  
-**Year** · 2026  
+**Authors** · Vasseur et al.
+**Year** · 2026
 
 ## Aim and research question
 
@@ -94,6 +94,14 @@ Contextual evidence. See the [[Interactions/Extractions/Wattle-and-daub decay an
 
 ## Research graph classification
 
-[[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]] · [[Research Graph/Fabrication Levels/Craft]]
+[[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]]
 
 Radial records already represented here by DOI · `umurigirwa_2026_wattle_daub`
+
+[[Research Graph/Fabrication Levels/Low Digitalization]]
+
+## Digitalization classification
+
+Provisional mapping from radial capability and workflow metadata. Check the source method before using the assignment as a research finding.
+
+#graph/timber-earth #graph/low-digitalization

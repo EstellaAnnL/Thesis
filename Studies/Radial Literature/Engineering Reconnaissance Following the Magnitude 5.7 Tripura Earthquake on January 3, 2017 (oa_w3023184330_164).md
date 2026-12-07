@@ -7,3 +7,11 @@ Radial record · `oa_w3023184330_164` · B_openalex_bibliometric · capability C
 [[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]]
 
 [Source](<https://doi.org/10.1061/(asce)cf.1943-5509.0001446>)
+
+[[Research Graph/Fabrication Levels/Low Digitalization]]
+
+## Digitalization classification
+
+Provisional mapping from radial capability and workflow metadata. Check the source method before using the assignment as a research finding.
+
+#graph/timber-earth #graph/low-digitalization

@@ -98,3 +98,5 @@ Analogous evidence. See the [[Interactions/Extractions/Clay plaster shrinkage an
 ## Research graph classification
 
 [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]]
+
+#graph/earth-only

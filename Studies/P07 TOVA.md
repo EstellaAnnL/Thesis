@@ -72,3 +72,5 @@ Built prototype supports construction feasibility. Extract drying cracks, tolera
 ## Research graph classification
 
 [[Materials/Clay and Earth]] · [[Research Graph/Fabrication Levels/Half-Half]]
+
+#graph/earth-only #graph/half-half

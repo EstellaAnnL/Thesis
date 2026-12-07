@@ -84,3 +84,5 @@ The housing prototype demonstrates geometric and equipment integration. Durabili
 ## Research graph classification
 
 [[Materials/Clay and Earth]] · [[Research Graph/Fabrication Levels/Half-Half]]
+
+#graph/earth-only #graph/half-half

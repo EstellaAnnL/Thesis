@@ -32,3 +32,45 @@ Differences in shrinkage, swelling, anisotropy or imposed movement that generate
 | [[Studies/P12 Embraced Wood\|P12 Embraced Wood]] | [[Studies/R13 Cyclic loading of rammed earth and timber joints\|R13 Cyclic loading of rammed earth and timber joints]] | Compare how slip is measured in fibre-wrapped timber–clay beams and in cyclic tests on timber–rammed-earth joints. Record where slip occurs and the corresponding load. |
 | [[Studies/P26 Structural behaviour of timber and earth\|P26 Structural behaviour of timber and earth]] | [[Studies/R14 Monotonic loading of timber framed earth panels\|R14 Monotonic loading of timber framed earth panels]] and [[Studies/R15 Cyclic loading of timber framed earth panels\|R15 Cyclic loading of timber framed earth panels]] | Follow connector slip and slab deflection in P26, and frame restraint and deformation under monotonic and cyclic shear in the panel studies. Keep the results tied to each test geometry and loading history. |
 | [[Studies/P20 Natural cavity filling in timber\|P20 Natural cavity filling in timber]] and [[Studies/P19 Controlled shaping through clay shrinkage\|P19 Controlled shaping through clay shrinkage]] | [[Studies/R10 Organic admixtures in earth plasters\|R10 Organic admixtures in earth plasters]] | Use free shrinkage measurements as a baseline for tests with a timber substrate. Record whether restrained drying leads to curvature, cracking or loss of contact. P19 provides a comparison for shrinkage-driven curvature on a carrier. |
+
+## Evidence graph preview
+
+```base
+filters:
+  and:
+    - file.inFolder("Studies")
+    - '!file.name.endsWith(" 2")'
+    - or:
+        - file.hasLink(this.file)
+        - this.file.hasLink(file)
+views:
+  - type: base-graph
+    name: Linked evidence
+    depth: 0
+    height: 480
+    showUnresolved: false
+    includeAttachments: false
+    showOrphans: true
+    customGroups:
+      - name: Timber only · High digitalization
+        property: formula.timberHigh
+        value: ""
+        color: "#f09a45"
+      - name: Clay and earth only · High digitalization
+        property: formula.earthHigh
+        value: ""
+        color: "#e66ca0"
+      - name: Timber and earth · Low digitalization
+        property: formula.hybridLow
+        value: ""
+        color: "#62c2ab"
+      - name: Timber and earth · High digitalization
+        property: formula.hybridHigh
+        value: ""
+        color: "#a78bfa"
+formulas:
+  timberHigh: 'file.hasTag("graph/timber-only") && file.hasTag("graph/high-digitalization")'
+  earthHigh: 'file.hasTag("graph/earth-only") && file.hasTag("graph/high-digitalization")'
+  hybridLow: 'file.hasTag("graph/timber-earth") && file.hasTag("graph/low-digitalization")'
+  hybridHigh: 'file.hasTag("graph/timber-earth") && file.hasTag("graph/high-digitalization")'
+```

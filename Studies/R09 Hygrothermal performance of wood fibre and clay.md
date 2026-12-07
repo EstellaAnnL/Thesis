@@ -7,8 +7,8 @@ miro_item: ""
 
 # Hygrothermal performance of natural building materials: Simulations and field monitoring of a case study home made of wood fiber insulation and clay
 
-**Authors** · Bastien et al.  
-**Year** · 2023  
+**Authors** · Bastien et al.
+**Year** · 2023
 
 ## Aim and research question
 
@@ -98,3 +98,11 @@ Analogous evidence. See the [[Interactions/Extractions/Moisture and mould in woo
 Wood-fibre insulation is classified under the timber evidence family. The monitored response is specific to the insulation and clay assembly.
 
 Radial records already represented here by DOI · `oa_w4388534996_175`
+
+[[Research Graph/Fabrication Levels/Low Digitalization]]
+
+## Digitalization classification
+
+Provisional mapping from radial capability and workflow metadata. Check the source method before using the assignment as a research finding.
+
+#graph/timber-earth #graph/low-digitalization

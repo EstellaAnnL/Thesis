@@ -75,4 +75,6 @@ The floor prototype demonstrates geometric interlocking and demountable assembly
 
 ## Research graph classification
 
-[[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]] · [[Research Graph/Fabrication Levels/Craft]]
+[[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]] · [[Research Graph/Fabrication Levels/Low Digitalization]]
+
+#graph/timber-earth #graph/low-digitalization

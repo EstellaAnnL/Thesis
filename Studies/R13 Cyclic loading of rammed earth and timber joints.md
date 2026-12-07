@@ -7,8 +7,8 @@ miro_item: ""
 
 # Energy dissipation of rammed earth-timber joints under cyclic loading
 
-**Authors** · Luo et al.  
-**Year** · 2021  
+**Authors** · Luo et al.
+**Year** · 2021
 
 ## Aim and research question
 
@@ -94,3 +94,5 @@ Direct evidence. See the [[Interactions/Extractions/Cyclic slip in timber–ramm
 ## Research graph classification
 
 [[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]]
+
+#graph/timber-earth

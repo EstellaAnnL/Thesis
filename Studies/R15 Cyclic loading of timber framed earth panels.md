@@ -7,8 +7,8 @@ miro_item: ""
 
 # Experimental investigation of in-plane loaded timber-framed rammed earth panels. Part II: Cyclic shear-compression tests
 
-**Authors** · Baleca, Barsotti and Bennati  
-**Year** · 2023  
+**Authors** · Baleca, Barsotti and Bennati
+**Year** · 2023
 
 ## Aim and research question
 
@@ -97,3 +97,11 @@ Direct evidence. See the [[Interactions/Extractions/Timber confinement under cyc
 [[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]]
 
 Radial records already represented here by DOI · `baleca_2023_cyclic_timber_re`
+
+[[Research Graph/Fabrication Levels/Half-Half]]
+
+## Digitalization classification
+
+Provisional mapping from radial capability and workflow metadata. Check the source method before using the assignment as a research finding.
+
+#graph/timber-earth #graph/half-half

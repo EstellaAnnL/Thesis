@@ -7,8 +7,8 @@ miro_item: ""
 
 # Preliminary Analysis of Material Degradation Processes in Half-Timbered Walls with Earth Infill in Spain
 
-**Authors** · Hueto Escobar et al.  
-**Year** · 2021  
+**Authors** · Hueto Escobar et al.
+**Year** · 2021
 
 ## Aim and research question
 
@@ -96,4 +96,6 @@ Contextual evidence. See the [[Interactions/Extractions/Decay in earth-infilled 
 
 ## Research graph classification
 
-[[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]] · [[Research Graph/Fabrication Levels/Craft]]
+[[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]] · [[Research Graph/Fabrication Levels/Low Digitalization]]
+
+#graph/timber-earth #graph/low-digitalization

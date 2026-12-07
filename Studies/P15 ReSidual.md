@@ -88,3 +88,5 @@ Prototype evidence supports stock-aware fabrication. Transfer the data loop by t
 ## Research graph classification
 
 [[Materials/Timber]] · [[Research Graph/Research Areas/Prediction and Inverse Design]] · [[Research Graph/Research Areas/Adaptive Fabrication Framework]] · [[Research Graph/Fabrication Levels/Half-Half]]
+
+#graph/timber-only #graph/half-half

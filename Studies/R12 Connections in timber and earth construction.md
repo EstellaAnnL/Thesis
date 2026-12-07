@@ -7,8 +7,8 @@ miro_item: ""
 
 # Preliminary Studies on Connection Strategies in Timber and Earth Hybrid Construction Systems
 
-**Authors** · Schmitz et al.  
-**Year** · 2025  
+**Authors** · Schmitz et al.
+**Year** · 2025
 
 ## Aim and research question
 
@@ -95,3 +95,5 @@ Direct evidence. See the [[Interactions/Extractions/Drying gaps at timber–eart
 ## Research graph classification
 
 [[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]]
+
+#graph/timber-earth

@@ -24,3 +24,47 @@ How the response of one constituent changes or constrains another, including sel
 | [[Studies/P05 ReGrow Willow\|P05 ReGrow Willow]] | [[Studies/R14 Monotonic loading of timber framed earth panels\|R14 Monotonic loading of timber framed earth panels]] and [[Studies/R15 Cyclic loading of timber framed earth panels\|R15 Cyclic loading of timber framed earth panels]] | Compare how a willow network retains earth with how a timber perimeter restrains earth panels under shear. Compare the role of restraint at each scale. |
 | [[Studies/P12 Embraced Wood\|P12 Embraced Wood]] | [[Studies/R16 Timber inclusions in earth masonry\|R16 Timber inclusions in earth masonry]] | Compare how timber and fibre contribute to the behaviour of hybrid beams with how timber inclusions change deformation and damage in earth masonry. |
 | [[Studies/P26 Structural behaviour of timber and earth\|P26 Structural behaviour of timber and earth]] | [[Studies/R14 Monotonic loading of timber framed earth panels\|R14 Monotonic loading of timber framed earth panels]] and [[Studies/R15 Cyclic loading of timber framed earth panels\|R15 Cyclic loading of timber framed earth panels]] | Compare composite action through slab connectors with load sharing between timber frames and earth panels. Track slip, stiffness and damage by loading mode. |
+
+## Evidence graph preview
+
+```base
+filters:
+  and:
+    - file.inFolder("Studies")
+    - '!file.name.endsWith(" 2")'
+    - or:
+        - file.hasLink(this.file)
+        - this.file.hasLink(file)
+formulas:
+  timberHigh: file.hasTag("graph/timber-only") && file.hasTag("graph/high-digitalization")
+  earthHigh: file.hasTag("graph/earth-only") && file.hasTag("graph/high-digitalization")
+  hybridLow: file.hasTag("graph/timber-earth") && file.hasTag("graph/low-digitalization")
+  hybridHigh: file.hasTag("graph/timber-earth") && file.hasTag("graph/high-digitalization")
+views:
+  - type: base-graph
+    name: Linked evidence
+    depth: 0
+    height: 480
+    showUnresolved: false
+    includeAttachments: false
+    showOrphans: true
+    customGroups:
+      - name: Timber only · High digitalization
+        property: formula.timberHigh
+        value: ""
+        color: "#f09a45"
+      - name: Clay and earth only · High digitalization
+        property: formula.earthHigh
+        value: ""
+        color: "#e66ca0"
+      - name: Timber and earth · Low digitalization
+        property: formula.hybridLow
+        value: ""
+        color: "#62c2ab"
+      - name: Timber and earth · High digitalization
+        property: formula.hybridHigh
+        value: ""
+        color: "#a78bfa"
+    nodeSize: 1.5
+
+```

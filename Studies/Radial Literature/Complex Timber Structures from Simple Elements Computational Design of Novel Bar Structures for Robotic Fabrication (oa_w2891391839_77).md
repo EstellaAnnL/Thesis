@@ -7,3 +7,11 @@ Radial record · `oa_w2891391839_77` · B_openalex_bibliometric · capability C6
 [[Materials/Timber]] · [[Research Graph/Research Areas/Material Behavior Programming]] · [[Research Graph/Research Areas/Prediction and Inverse Design]]
 
 [Source](<https://doi.org/10.3929/ethz-b-000266723>)
+
+[[Research Graph/Fabrication Levels/High Digitalization]]
+
+## Digitalization classification
+
+Provisional mapping from radial capability and workflow metadata. Check the source method before using the assignment as a research finding.
+
+#graph/timber-only #graph/high-digitalization

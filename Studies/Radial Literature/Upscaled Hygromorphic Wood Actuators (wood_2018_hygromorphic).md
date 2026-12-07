@@ -4,8 +4,16 @@ Dylan Marx Wood, C. Vailati, Achim Menges, Markus Rüggeberg (2018). Hygroscopic
 
 Radial record · `wood_2018_hygromorphic` · A_citation_checker · capability C5 (digital open loop)
 
-[[Materials/Timber]] · [[Research Graph/Research Areas/Material Behavior Programming]] · [[Research Graph/Fabrication Levels/Half-Half]]
+[[Materials/Timber]] · [[Research Graph/Research Areas/Material Behavior Programming]]
 
 Map annotation · Hygroscopically actuated spruce-beech wood bilayers upscale weather-responsive and self-forming architectural elements without mechanical actuators.
 
 [Source](<https://doi.org/10.1016/j.conbuildmat.2017.12.134>)
+
+[[Research Graph/Fabrication Levels/Half-Half]]
+
+## Digitalization classification
+
+Provisional mapping from radial capability and workflow metadata. Check the source method before using the assignment as a research finding.
+
+#graph/timber-only #graph/half-half

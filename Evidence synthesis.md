@@ -18,3 +18,7 @@ flowchart TD
 ```
 
 Use specimen IDs to join material formulation, conditioning history, measured states, fabrication decisions and post-lock outcomes. Store the decision threshold and its version with each run so the same experiment can be interpreted across revisions.
+
+## Research graph preview
+
+![[Research Graph/Research Evidence.base#Research clusters]]

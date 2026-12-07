@@ -83,6 +83,14 @@ Built tower supports the industrial route. For transfer, compare the strength an
 
 ## Research graph classification
 
-[[Materials/Timber]] · [[Research Graph/Research Areas/Material Behavior Programming]] · [[Research Graph/Research Areas/Prediction and Inverse Design]] · [[Research Graph/Fabrication Levels/Half-Half]]
+[[Materials/Timber]] · [[Research Graph/Research Areas/Material Behavior Programming]] · [[Research Graph/Research Areas/Prediction and Inverse Design]]
 
 Radial records already represented here by DOI · `gronquist_2019_self_shaping`
+
+[[Research Graph/Fabrication Levels/Half-Half]]
+
+## Digitalization classification
+
+Provisional mapping from radial capability and workflow metadata. Check the source method before using the assignment as a research finding.
+
+#graph/timber-only #graph/half-half

@@ -102,3 +102,5 @@ Analogous evidence. See the [[Interactions/Extractions/Shrinkage of timber repai
 ## Research graph classification
 
 [[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]]
+
+#graph/timber-earth

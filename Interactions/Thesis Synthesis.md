@@ -50,3 +50,7 @@ Synchronize wood moisture near both faces, chamber RH and temperature, specimen 
 The [[State of the art|radial map synthesis]] identifies a gap within the mapped timber–earth literature. [[Studies/R20 Robotic Reversible Timber Beam|R20]] provides a precedent for a measured assembly check and operator intervention. [[Studies/R21 Toolpath calibration for robotic clay printing|R21]] provides a precedent for calibrating toolpaths from measured geometry before a run. Include a pre-calibrated schedule alongside fixed timing and current-specimen feedback so the trials can isolate the benefit of updating the decision during fabrication.
 
 Start each trial with a recorded initial wood MC spread and paste water content. Share curvature, curvature rate, local moisture and interface condition with the controller as timestamped observations with confidence bounds. Permit deposition, hold, or inspection when observations meet the stage condition. Evaluate success after material re-equilibration and an unloaded geometry check. Compare state-based decisions to a fixed-time baseline. Derive decision thresholds from replicated trials.
+
+## Research graph preview
+
+![[Research Graph/Research Evidence.base#Research clusters]]

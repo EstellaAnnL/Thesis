@@ -8,6 +8,34 @@
   "collapse-color-groups": false,
   "colorGroups": [
     {
+      "query": "tag:#graph/timber-only tag:#graph/high-digitalization",
+      "color": {
+        "a": 1,
+        "rgb": 15768133
+      }
+    },
+    {
+      "query": "tag:#graph/earth-only tag:#graph/high-digitalization",
+      "color": {
+        "a": 1,
+        "rgb": 15101088
+      }
+    },
+    {
+      "query": "tag:#graph/timber-earth tag:#graph/low-digitalization",
+      "color": {
+        "a": 1,
+        "rgb": 6472363
+      }
+    },
+    {
+      "query": "tag:#graph/timber-earth tag:#graph/high-digitalization",
+      "color": {
+        "a": 1,
+        "rgb": 10980346
+      }
+    },
+    {
       "query": "path:\"Materials/Timber.md\"",
       "color": {
         "a": 1,
@@ -43,7 +71,7 @@
       }
     },
     {
-      "query": "path:\"Research Graph/Fabrication Levels/Craft.md\"",
+      "query": "path:\"Research Graph/Fabrication Levels/Low Digitalization.md\"",
       "color": {
         "a": 1,
         "rgb": 10013036
@@ -57,7 +85,7 @@
       }
     },
     {
-      "query": "path:\"Research Graph/Fabrication Levels/Full Automation.md\"",
+      "query": "path:\"Research Graph/Fabrication Levels/High Digitalization.md\"",
       "color": {
         "a": 1,
         "rgb": 14513098
@@ -106,16 +134,16 @@
       }
     }
   ],
-  "collapse-display": true,
+  "collapse-display": false,
   "showArrow": false,
   "textFadeMultiplier": 0,
-  "nodeSizeMultiplier": 1,
-  "lineSizeMultiplier": 0.65,
-  "collapse-forces": true,
+  "nodeSizeMultiplier": 1.50152479892761,
+  "lineSizeMultiplier": 0.204820151921358,
+  "collapse-forces": false,
   "centerStrength": 0.36,
   "repelStrength": 13,
   "linkStrength": 1,
   "linkDistance": 165,
-  "scale": 0.7495399469481525,
+  "scale": 0.40785317160370177,
   "close": false
 }

@@ -7,8 +7,8 @@ miro_item: ""
 
 # Hygrothermal monitoring of replacement infill panels for historic timber-frame buildings: initial findings
 
-**Authors** · Whitman et al.  
-**Year** · 2022  
+**Authors** · Whitman et al.
+**Year** · 2022
 
 ## Aim and research question
 
@@ -95,3 +95,5 @@ Direct evidence for the wattle-and-daub subset. See the [[Interactions/Extractio
 ## Research graph classification
 
 [[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]]
+
+#graph/timber-earth

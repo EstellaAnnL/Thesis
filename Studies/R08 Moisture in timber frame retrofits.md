@@ -7,8 +7,8 @@ miro_item: ""
 
 # Retrofitting historic timber-framed buildings in the UK: Monitoring the risk of increased moisture content
 
-**Authors** · Whitman  
-**Year** · 2025  
+**Authors** · Whitman
+**Year** · 2025
 
 ## Aim and research question
 
@@ -96,3 +96,5 @@ Direct evidence. See the [[Interactions/Extractions/Condensation risk in timber-
 ## Research graph classification
 
 [[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]]
+
+#graph/timber-earth

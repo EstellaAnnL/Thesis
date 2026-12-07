@@ -25,6 +25,14 @@ Use this assembly precedent to define a response to an out-of-range measurement 
 
 ## Research graph classification
 
-[[Materials/Timber]] · [[Research Graph/Research Areas/Adaptive Fabrication Framework]] · [[Research Graph/Fabrication Levels/Half-Half]]
+[[Materials/Timber]] · [[Research Graph/Research Areas/Adaptive Fabrication Framework]]
 
 Radial records already represented here by DOI · `kunic_2020_reversible_timber`
+
+[[Research Graph/Fabrication Levels/High Digitalization]]
+
+## Digitalization classification
+
+Provisional mapping from radial capability and workflow metadata. Check the source method before using the assignment as a research finding.
+
+#graph/timber-only #graph/high-digitalization

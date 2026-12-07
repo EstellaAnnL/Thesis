@@ -66,3 +66,5 @@ Relevant to the thesis decision model. Validate whether observations of timber c
 ## Research graph classification
 
 [[Materials/Timber]] · [[Research Graph/Research Areas/Prediction and Inverse Design]] · [[Research Graph/Research Areas/Adaptive Fabrication Framework]]
+
+#graph/timber-only

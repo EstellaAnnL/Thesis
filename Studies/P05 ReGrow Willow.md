@@ -88,3 +88,5 @@ Demonstrated as a willow–earth hybrid. Quantify how rod variability and drying
 ## Research graph classification
 
 [[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]] · [[Research Graph/Fabrication Levels/Half-Half]]
+
+#graph/timber-earth #graph/half-half

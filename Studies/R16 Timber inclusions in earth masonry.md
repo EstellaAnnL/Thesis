@@ -7,8 +7,8 @@ miro_item: ""
 
 # Experimental analysis of timber inclusions effect on paraseismic behavior of earth masonry walls
 
-**Authors** · Aranguren et al.  
-**Year** · 2020  
+**Authors** · Aranguren et al.
+**Year** · 2020
 
 ## Aim and research question
 
@@ -96,3 +96,11 @@ Direct evidence. See the [[Interactions/Extractions/Timber reinforcement in eart
 [[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]]
 
 Radial records already represented here by DOI · `oa_w3011957578_135`
+
+[[Research Graph/Fabrication Levels/Low Digitalization]]
+
+## Digitalization classification
+
+Provisional mapping from radial capability and workflow metadata. Check the source method before using the assignment as a research finding.
+
+#graph/timber-earth #graph/low-digitalization

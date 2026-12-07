@@ -7,8 +7,8 @@ miro_item: ""
 
 # Parametric modelling of a hybrid timber-earth floor slab for structural and fire safety requirements
 
-**Authors** · Hurek and Fleming  
-**Year** · 2026  
+**Authors** · Hurek and Fleming
+**Year** · 2026
 **Interaction extraction** · [[Structural monitoring of HORTUS]]
 
 ## Aim and research question
@@ -98,3 +98,11 @@ Contextual evidence. See the [[Interactions/Extractions/Structural monitoring of
 [[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Prediction and Inverse Design]]
 
 Radial records already represented here by DOI · `hurek_2026_parametric_slab`
+
+[[Research Graph/Fabrication Levels/Half-Half]]
+
+## Digitalization classification
+
+Provisional mapping from radial capability and workflow metadata. Check the source method before using the assignment as a research finding.
+
+#graph/timber-earth #graph/half-half

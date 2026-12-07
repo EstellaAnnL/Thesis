@@ -90,3 +90,5 @@ Contextual evidence. See the [[Interactions/Extractions/HORTUS|extraction note]]
 ## Research graph classification
 
 [[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]] · [[Research Graph/Research Areas/Prediction and Inverse Design]] · [[Research Graph/Fabrication Levels/Half-Half]]
+
+#graph/timber-earth #graph/half-half

@@ -81,3 +81,7 @@ Open Obsidian’s **Graph view** to see evidence connected to **Timber** and **C
 - [[CONTRIBUTING|Contributing]] describes how to update a case and cite evidence.
 
 Mermaid diagrams are editable summaries. Source imagery is linked where a matching project or publisher asset was identified. Remote images require a connection and may depend on the host. Project pages linked in each note provide source context and credits.
+
+## Research graph preview
+
+![[Research Graph/Research Evidence.base#Research clusters]]

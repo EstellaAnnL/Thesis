@@ -9,3 +9,11 @@ Radial record · `quagliarini_2018_cob` · A_citation_checker · capability C3 (
 Map annotation · Experimental compression tests and finite-element modeling quantify compressive strength and ductile post-peak behavior of straw-reinforced cob walls.
 
 [Source](<https://doi.org/10.1155/2018/7027432>)
+
+[[Research Graph/Fabrication Levels/Low Digitalization]]
+
+## Digitalization classification
+
+Provisional mapping from radial capability and workflow metadata. Check the source method before using the assignment as a research finding.
+
+#graph/earth-only #graph/low-digitalization

@@ -20,3 +20,45 @@ Moisture uptake, release, transfer and buffering, vapour transport, drying and t
 | Project or study | Related research | What to compare |
 | --- | --- | --- |
 | [[Studies/P17 Hydric performance of timber–earth walls\|P17 Hydric performance of timber–earth walls]] | [[Studies/R05 Long-term monitoring of timber frame infill\|R05 Long-term monitoring of timber frame infill]] and [[Studies/R07 Initial monitoring of timber frame infill\|R07 Initial monitoring of timber frame infill]] and [[Studies/R08 Moisture in timber frame retrofits\|R08 Moisture in timber frame retrofits]] | Compare chamber tests with wall monitoring under rain and seasonal exposure. Track moisture at the junction, drying time and possible condensation. |
+
+## Evidence graph preview
+
+```base
+filters:
+  and:
+    - file.inFolder("Studies")
+    - '!file.name.endsWith(" 2")'
+    - or:
+        - file.hasLink(this.file)
+        - this.file.hasLink(file)
+views:
+  - type: base-graph
+    name: Linked evidence
+    depth: 0
+    height: 480
+    showUnresolved: false
+    includeAttachments: false
+    showOrphans: true
+    customGroups:
+      - name: Timber only · High digitalization
+        property: formula.timberHigh
+        value: ""
+        color: "#f09a45"
+      - name: Clay and earth only · High digitalization
+        property: formula.earthHigh
+        value: ""
+        color: "#e66ca0"
+      - name: Timber and earth · Low digitalization
+        property: formula.hybridLow
+        value: ""
+        color: "#62c2ab"
+      - name: Timber and earth · High digitalization
+        property: formula.hybridHigh
+        value: ""
+        color: "#a78bfa"
+formulas:
+  timberHigh: 'file.hasTag("graph/timber-only") && file.hasTag("graph/high-digitalization")'
+  earthHigh: 'file.hasTag("graph/earth-only") && file.hasTag("graph/high-digitalization")'
+  hybridLow: 'file.hasTag("graph/timber-earth") && file.hasTag("graph/low-digitalization")'
+  hybridHigh: 'file.hasTag("graph/timber-earth") && file.hasTag("graph/high-digitalization")'
+```

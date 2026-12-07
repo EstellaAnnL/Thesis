@@ -4,8 +4,16 @@ Nikhil Keetha, Jay Karhade, J. Krishna Murthy, Gengshan Yang, Sebastian Scherer,
 
 Radial record · `keetha_2024_splatam` · A_citation_checker · capability C7 (closed loop adaptive)
 
-[[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Adaptive Fabrication Framework]] · [[Research Graph/Research Areas/Prediction and Inverse Design]] · [[Research Graph/Fabrication Levels/Half-Half]]
+[[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Adaptive Fabrication Framework]] · [[Research Graph/Research Areas/Prediction and Inverse Design]]
 
 Map annotation · SplaTAM leverages 3D Gaussian Splatting for dense online RGB-D SLAM, achieving 400 FPS novel-view rendering and 1.3-2.0 cm geometric depth error with 0.19-1.00 s per-frame tracking runtime.
 
 [Source](<https://doi.org/10.1109/cvpr52733.2024.02018>)
+
+[[Research Graph/Fabrication Levels/High Digitalization]]
+
+## Digitalization classification
+
+Provisional mapping from radial capability and workflow metadata. Check the source method before using the assignment as a research finding.
+
+#graph/earth-only #graph/high-digitalization

@@ -23,6 +23,14 @@ Use this method as a precedent for calibrating a model from geometry measurement
 
 ## Research graph classification
 
-[[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Prediction and Inverse Design]] · [[Research Graph/Research Areas/Adaptive Fabrication Framework]] · [[Research Graph/Fabrication Levels/Half-Half]]
+[[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Prediction and Inverse Design]] · [[Research Graph/Research Areas/Adaptive Fabrication Framework]]
 
 Radial records already represented here by DOI · `alothman_2026_spatial_clay_ml`
+
+[[Research Graph/Fabrication Levels/High Digitalization]]
+
+## Digitalization classification
+
+Provisional mapping from radial capability and workflow metadata. Check the source method before using the assignment as a research finding.
+
+#graph/earth-only #graph/high-digitalization

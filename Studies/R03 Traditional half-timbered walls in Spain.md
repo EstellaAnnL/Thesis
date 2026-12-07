@@ -7,8 +7,8 @@ miro_item: ""
 
 # Traditional Constructive Techniques and Their Relation to Geographical Conditioning Factors. The Case of Half-Timbered Walls in Spain
 
-**Authors** · Hueto-Escobar et al.  
-**Year** · 2022 online / 2024 issue  
+**Authors** · Hueto-Escobar et al.
+**Year** · 2022 online / 2024 issue
 
 ## Aim and research question
 
@@ -94,4 +94,6 @@ Contextual evidence. See the [[Interactions/Extractions/Climate and half-timber 
 
 ## Research graph classification
 
-[[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]] · [[Research Graph/Fabrication Levels/Craft]]
+[[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]] · [[Research Graph/Fabrication Levels/Low Digitalization]]
+
+#graph/timber-earth #graph/low-digitalization

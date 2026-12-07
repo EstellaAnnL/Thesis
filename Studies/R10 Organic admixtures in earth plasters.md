@@ -7,8 +7,8 @@ miro_item: ""
 
 # Effects of organic admixtures on the fresh and mechanical properties of earth-based plasters
 
-**Authors** · Lagouin et al.  
-**Year** · 2021  
+**Authors** · Lagouin et al.
+**Year** · 2021
 
 ## Aim and research question
 
@@ -95,3 +95,5 @@ Analogous evidence. See the [[Interactions/Extractions/Drying cracks in fibre-mo
 ## Research graph classification
 
 [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]]
+
+#graph/earth-only

@@ -84,3 +84,5 @@ Analogous evidence. See the [[Interactions/Extractions/Curvature from incompatib
 ## Research graph classification
 
 [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]]
+
+#graph/earth-only

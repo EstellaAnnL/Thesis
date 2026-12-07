@@ -87,3 +87,5 @@ Direct evidence. See the [[Interactions/Extractions/Moisture buffering in timber
 ## Research graph classification
 
 [[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]] · [[Research Graph/Research Areas/Prediction and Inverse Design]]
+
+#graph/timber-earth

@@ -7,8 +7,8 @@ miro_item: ""
 
 # Fachwerk neu gedacht – Entwurf eines Wandelements aus Holz und Lehm für die industrielle Vorfertigung
 
-**Authors** · Henninger and Acker  
-**Year** · 2025  
+**Authors** · Henninger and Acker
+**Year** · 2025
 
 ## Aim and research question
 
@@ -95,3 +95,5 @@ Direct evidence. See the [[Interactions/Extractions/Shrinkage at grooved timber�
 ## Research graph classification
 
 [[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]]
+
+#graph/timber-earth

@@ -4,8 +4,16 @@ Jan Sebastian Willmann, Michael Knauss, Tobias Bonwetsch, Aleksandra Anna Apolin
 
 Radial record · `willmann_2015_robotic_timber` · A_citation_checker · capability C6 (digital open loop)
 
-[[Materials/Timber]] · [[Research Graph/Research Areas/Prediction and Inverse Design]] · [[Research Graph/Fabrication Levels/Half-Half]]
+[[Materials/Timber]] · [[Research Graph/Research Areas/Prediction and Inverse Design]]
 
 Map annotation · Demonstrates automated robotic spatial timber assembly combining computational design with multi-axis cutting and placement.
 
 [Source](<https://doi.org/10.1016/j.autcon.2015.09.011>)
+
+[[Research Graph/Fabrication Levels/High Digitalization]]
+
+## Digitalization classification
+
+Provisional mapping from radial capability and workflow metadata. Check the source method before using the assignment as a research finding.
+
+#graph/timber-only #graph/high-digitalization

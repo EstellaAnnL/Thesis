@@ -7,8 +7,8 @@ miro_item: ""
 
 # Horizontal Earth: A Novel Perspective on the Shear-Bond between Timber and Earth in Bending-Stressed Components
 
-**Authors** · Haußer and La Magna  
-**Year** · 2025  
+**Authors** · Haußer and La Magna
+**Year** · 2025
 
 ## Aim and research question
 
@@ -97,3 +97,11 @@ Direct evidence. See the [[Interactions/Extractions/Timber–earth shear bond an
 [[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Prediction and Inverse Design]]
 
 Radial records already represented here by DOI · `hausser_2025_horizontal_earth`
+
+[[Research Graph/Fabrication Levels/Half-Half]]
+
+## Digitalization classification
+
+Provisional mapping from radial capability and workflow metadata. Check the source method before using the assignment as a research finding.
+
+#graph/timber-earth #graph/half-half

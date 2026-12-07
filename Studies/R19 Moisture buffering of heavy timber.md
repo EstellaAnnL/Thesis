@@ -7,8 +7,8 @@ miro_item: ""
 
 # Moisture buffering capacity of heavy timber structures directly exposed to an indoor climate: a numerical study
 
-**Authors** · Hameury  
-**Year** · 2005  
+**Authors** · Hameury
+**Year** · 2005
 
 ## Aim and research question
 
@@ -94,3 +94,5 @@ Contextual evidence. See the [[Interactions/Extractions/Moisture buffering of ex
 ## Research graph classification
 
 [[Materials/Timber]] · [[Research Graph/Research Areas/Material Behavior Programming]] · [[Research Graph/Research Areas/Prediction and Inverse Design]]
+
+#graph/timber-only

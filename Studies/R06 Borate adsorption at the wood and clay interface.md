@@ -7,8 +7,8 @@ miro_item: ""
 
 # Adsorption Dynamics of Disodium Octaborate Tetrahydrate on Clay Minerals: Implications for Construction Wood Protection
 
-**Authors** · Brisebois et al.  
-**Year** · 2024 online / 2025 issue  
+**Authors** · Brisebois et al.
+**Year** · 2024 online / 2025 issue
 
 ## Aim and research question
 
@@ -94,3 +94,5 @@ Direct evidence. See the [[Interactions/Extractions/Borate migration across wood
 ## Research graph classification
 
 [[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]]
+
+#graph/timber-earth

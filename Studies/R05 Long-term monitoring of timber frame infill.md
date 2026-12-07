@@ -7,8 +7,8 @@ miro_item: ""
 
 # Hygrothermal Monitoring of Timber-Frame Replacement Infill Panels: Material Testing and Extended Monitoring
 
-**Authors** · Whitman, Maddalena and Alhamdan  
-**Year** · 2026 release / Report 68/2025  
+**Authors** · Whitman, Maddalena and Alhamdan
+**Year** · 2026 release / Report 68/2025
 
 ## Aim and research question
 
@@ -95,3 +95,5 @@ Direct evidence. See the [[Interactions/Extractions/Seasonal moisture in timber 
 ## Research graph classification
 
 [[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]]
+
+#graph/timber-earth

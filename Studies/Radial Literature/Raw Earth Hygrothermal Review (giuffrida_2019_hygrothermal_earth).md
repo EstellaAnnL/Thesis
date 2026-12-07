@@ -9,3 +9,11 @@ Radial record · `giuffrida_2019_hygrothermal_earth` · A_citation_checker · ca
 Map annotation · A literature review synthesizes thermal conductivity, vapor permeability, and moisture buffering properties across raw and fiber-reinforced earthen materials.
 
 [Source](<https://doi.org/10.3390/su11195342>)
+
+[[Research Graph/Fabrication Levels/Low Digitalization]]
+
+## Digitalization classification
+
+Provisional mapping from radial capability and workflow metadata. Check the source method before using the assignment as a research finding.
+
+#graph/earth-only #graph/low-digitalization

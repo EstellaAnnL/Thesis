@@ -9,3 +9,11 @@ Radial record · `aktas_2014_himis` · A_citation_checker · capability C2 (manu
 Map annotation · Full-scale cyclic frame and material tests confirm that traditional Ottoman timber-frame hımış houses resist seismic lateral loads via ductile joint and infill interaction.
 
 [Source](<https://doi.org/10.1193/011412eqs011m>)
+
+[[Research Graph/Fabrication Levels/Low Digitalization]]
+
+## Digitalization classification
+
+Provisional mapping from radial capability and workflow metadata. Check the source method before using the assignment as a research finding.
+
+#graph/timber-earth #graph/low-digitalization
