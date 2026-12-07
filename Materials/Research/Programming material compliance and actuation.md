@@ -5,7 +5,7 @@ tags: [research-source]
 
 # Programming material compliance and actuation
 
-[[Studies/24-Programming-material-compliance-and-actuation|Full study / evidence note]] · [Primary source](https://doi.org/10.1088/1748-3190/ac10af)
+[[Studies/P24 Programming material compliance and actuation|Full study / evidence note]] · [Primary source](https://doi.org/10.1088/1748-3190/ac10af)
 
 ## Documented materials and recipes
 

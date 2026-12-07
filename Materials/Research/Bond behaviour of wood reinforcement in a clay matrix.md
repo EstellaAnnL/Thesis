@@ -5,7 +5,7 @@ tags: [research-source]
 
 # Bond behaviour of wood reinforcement in a clay matrix
 
-[[Studies/18-Bond-behaviour-of-wood-reinforcement-in-a-clay-matrix|Full study / evidence note]] · [Primary source](https://publications.rwth-aachen.de/record/1010758/files/1010758.pdf)
+[[Studies/P18 Bond behaviour of wood reinforcement in a clay matrix|Full study / evidence note]] · [Primary source](https://publications.rwth-aachen.de/record/1010758/files/1010758.pdf)
 
 ## Documented materials and recipes
 

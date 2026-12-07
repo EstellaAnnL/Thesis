@@ -5,7 +5,7 @@ tags: [research-source]
 
 # HygroShell
 
-[[Studies/13-HygroShell|Full study / evidence note]] · [Primary source](https://www.icd.uni-stuttgart.de/projects/hygroshell/)
+[[Studies/P13 HygroShell|Full study / evidence note]] · [Primary source](https://www.icd.uni-stuttgart.de/projects/hygroshell/)
 
 ## Documented materials and recipes
 

@@ -5,7 +5,7 @@ tags: [research-source]
 
 # Hydric performance of timber–earth walls
 
-[[Studies/17-Hydric-performance-of-timberearth-walls|Full study / evidence note]] · [Primary source](https://doi.org/10.1016/j.buildenv.2015.01.036)
+[[Studies/P17 Hydric performance of timber–earth walls|Full study / evidence note]] · [Primary source](https://doi.org/10.1016/j.buildenv.2015.01.036)
 
 ## Documented materials and recipes
 

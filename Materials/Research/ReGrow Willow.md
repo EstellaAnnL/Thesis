@@ -5,7 +5,7 @@ tags: [research-source]
 
 # ReGrow Willow
 
-[[Studies/05-ReGrow-Willow|Full study / evidence note]] · [Primary source](https://www.ddf-kit.de/regrow-willow)
+[[Studies/P05 ReGrow Willow|Full study / evidence note]] · [Primary source](https://www.ddf-kit.de/regrow-willow)
 
 ## Documented materials and recipes
 

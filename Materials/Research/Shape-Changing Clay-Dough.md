@@ -5,7 +5,7 @@ tags: [research-source]
 
 # Shape-Changing Clay-Dough
 
-[[Studies/23-Shape-Changing-Clay-Dough|Full study / evidence note]] · [Primary source](https://handandmachine.org/index.php/2023/10/21/clay-dough-shape-changing-ceramics/)
+[[Studies/P23 Shape-Changing Clay-Dough|Full study / evidence note]] · [Primary source](https://handandmachine.org/index.php/2023/10/21/clay-dough-shape-changing-ceramics/)
 
 ## Documented materials and recipes
 

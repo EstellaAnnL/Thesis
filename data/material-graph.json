@@ -268,7 +268,7 @@
       "relation": "Tested material system",
       "project": {
         "title": "Timber Earth Slab",
-        "path": "Studies/02-Timber-Earth-Slab.md",
+        "path": "Studies/P02 Timber Earth Slab.md",
         "source": "https://www.cee.ed.tum.de/hbb/forschung/laufende-forschungsprojekte/timber-earth-slab/"
       },
       "source_note": "Recipes-and-Conditioning.md",
@@ -280,7 +280,7 @@
       "relation": "Tested material system",
       "project": {
         "title": "TerraTimber",
-        "path": "Studies/03-TerraTimber.md",
+        "path": "Studies/P03 TerraTimber.md",
         "source": "https://www.ddf-kit.de/construction-demonstrator"
       },
       "source_note": "Recipes-and-Conditioning.md",
@@ -292,7 +292,7 @@
       "relation": "Tested material system",
       "project": {
         "title": "HORTUS",
-        "path": "Studies/04-HORTUS.md",
+        "path": "Studies/P04 HORTUS.md",
         "source": "https://www.herzogdemeuron.com/projects/543-hortus/"
       },
       "source_note": "Recipes-and-Conditioning.md",
@@ -307,7 +307,7 @@
       "relation": "Project system; straw variants",
       "project": {
         "title": "ReGrow Willow",
-        "path": "Studies/05-ReGrow-Willow.md",
+        "path": "Studies/P05 ReGrow Willow.md",
         "source": "https://www.ddf-kit.de/regrow-willow"
       },
       "source_note": "Recipes-and-Conditioning.md",
@@ -321,7 +321,7 @@
       "relation": "Ceiling + building context",
       "project": {
         "title": "ReSidence",
-        "path": "Studies/06-ReSidence.md",
+        "path": "Studies/P06 ReSidence.md",
         "source": "https://www.ddf-kit.de/residence"
       },
       "source_note": "Recipes-and-Conditioning.md",
@@ -335,7 +335,7 @@
       "relation": "Tested material system",
       "project": {
         "title": "TOVA",
-        "path": "Studies/07-TOVA.md",
+        "path": "Studies/P07 TOVA.md",
         "source": "https://iaac.net/projects/tova/"
       },
       "source_note": "Recipes-and-Conditioning.md",
@@ -347,7 +347,7 @@
       "relation": "Tested material system",
       "project": {
         "title": "TECLA",
-        "path": "Studies/08-TECLA.md",
+        "path": "Studies/P08 TECLA.md",
         "source": "https://www.3dwasp.com/en/3d-printed-house-tecla/"
       },
       "source_note": "Recipes-and-Conditioning.md",
@@ -359,7 +359,7 @@
       "relation": "Tested material system",
       "project": {
         "title": "Impact Printing",
-        "path": "Studies/09-Impact-Printing.md",
+        "path": "Studies/P09 Impact Printing.md",
         "source": "https://masdfab.arch.ethz.ch/projects/2022-23/impact-printing.html"
       },
       "source_note": "Recipes-and-Conditioning.md",
@@ -373,7 +373,7 @@
       "relation": "Tested material system",
       "project": {
         "title": "CobBauge",
-        "path": "Studies/10-CobBauge.md",
+        "path": "Studies/P10 CobBauge.md",
         "source": "https://www.cobbauge.eu/wp-content/uploads/2022/09/CobBauge-Guide-for-Designers_EN.pdf"
       },
       "source_note": "Experimental-Evidence.md",
@@ -385,7 +385,7 @@
       "relation": "Tested material system",
       "project": {
         "title": "SEAM",
-        "path": "Studies/11-SEAM.md",
+        "path": "Studies/P11 SEAM.md",
         "source": "https://www.tu-braunschweig.de/ite/research/2024-sprayed-earth-additive-manufacturing-trr277-amc-a10-fp2/"
       },
       "source_note": "Experimental-Evidence.md",
@@ -403,7 +403,7 @@
       "relation": "Test series; fibre alternatives",
       "project": {
         "title": "Embraced Wood",
-        "path": "Studies/12-Embraced-Wood.md",
+        "path": "Studies/P12 Embraced Wood.md",
         "source": "https://www.itech.uni-stuttgart.de/itech-thesis-projects/2022-embraced-wood/"
       },
       "source_note": "Recipes-and-Conditioning.md",
@@ -415,7 +415,7 @@
       "relation": "Tested material system",
       "project": {
         "title": "ReSidual",
-        "path": "Studies/15-ReSidual.md",
+        "path": "Studies/P15 ReSidual.md",
         "source": "https://www.ddf-kit.de/funded-research-projects/residual"
       },
       "source_note": "Recipes-and-Conditioning.md",
@@ -427,7 +427,7 @@
       "relation": "Tested material system",
       "project": {
         "title": "Timber × Earth Capsule Floor",
-        "path": "Studies/16-Timber-x-Earth-Capsule-Floor.md",
+        "path": "Studies/P16 Timber × Earth Capsule Floor.md",
         "source": "https://www.bauhauserde.org/subpages/products-capsule-floor-plate"
       },
       "source_note": "Recipes-and-Conditioning.md",
@@ -439,7 +439,7 @@
       "relation": "Wall assembly; distinct constituents",
       "project": {
         "title": "Hydric performance of timber–earth walls",
-        "path": "Studies/17-Hydric-performance-of-timberearth-walls.md",
+        "path": "Studies/P17 Hydric performance of timber–earth walls.md",
         "source": "https://doi.org/10.1016/j.buildenv.2015.01.036"
       },
       "source_note": "Recipes-and-Conditioning.md",
@@ -451,7 +451,7 @@
       "relation": "Two experimental variants",
       "project": {
         "title": "Bond behaviour of wood reinforcement in a clay matrix",
-        "path": "Studies/18-Bond-behaviour-of-wood-reinforcement-in-a-clay-matrix.md",
+        "path": "Studies/P18 Bond behaviour of wood reinforcement in a clay matrix.md",
         "source": "https://publications.rwth-aachen.de/record/1010758/files/1010758.pdf"
       },
       "source_note": "Experimental-Evidence.md",
@@ -463,7 +463,7 @@
       "relation": "Tested material system",
       "project": {
         "title": "Controlled shaping through clay shrinkage",
-        "path": "Studies/19-Controlled-shaping-through-clay-shrinkage.md",
+        "path": "Studies/P19 Controlled shaping through clay shrinkage.md",
         "source": "https://tugraz.elsevierpure.com/en/activities/a-controlled-shaping-method-through-the-shrinkage-of-clay/"
       },
       "source_note": "Recipes-and-Conditioning.md",
@@ -477,7 +477,7 @@
       "relation": "Tested material system",
       "project": {
         "title": "Natural cavity filling in timber",
-        "path": "Studies/20-Natural-cavity-filling-in-timber.md",
+        "path": "Studies/P20 Natural cavity filling in timber.md",
         "source": "https://www.mdpi.com/2075-5309/13/2/550"
       },
       "source_note": "Experimental-Evidence.md",
@@ -489,7 +489,7 @@
       "relation": "Tested material system",
       "project": {
         "title": "Development of clay-composite plasters",
-        "path": "Studies/21-Development-of-clay-composite-plasters.md",
+        "path": "Studies/P21 Development of clay-composite plasters.md",
         "source": "https://www.mdpi.com/1996-1944/16/14/4903"
       },
       "source_note": "Experimental-Evidence.md",
@@ -501,7 +501,7 @@
       "relation": "Fired ceramic branch",
       "project": {
         "title": "Shaping by Internal Material Frustration",
-        "path": "Studies/22-Shaping-by-Internal-Material-Frustration.md",
+        "path": "Studies/P22 Shaping by Internal Material Frustration.md",
         "source": "https://doi.org/10.1002/advs.202102171"
       },
       "source_note": "Experimental-Evidence.md",
@@ -513,7 +513,7 @@
       "relation": "Fired graded composition",
       "project": {
         "title": "Shape-Changing Clay-Dough",
-        "path": "Studies/23-Shape-Changing-Clay-Dough.md",
+        "path": "Studies/P23 Shape-Changing Clay-Dough.md",
         "source": "https://handandmachine.org/index.php/2023/10/21/clay-dough-shape-changing-ceramics/"
       },
       "source_note": "Experimental-Evidence.md",
@@ -525,7 +525,7 @@
       "relation": "Tested material system",
       "project": {
         "title": "Timber–Earth Structural Behaviour",
-        "path": "Studies/26-Timber-Earth-Structural-Behaviour.md",
+        "path": "Studies/P26 Structural behaviour of timber and earth.md",
         "source": "https://doi.org/10.1002/cepa.3290"
       },
       "source_note": "Recipes-and-Conditioning.md",
@@ -537,7 +537,7 @@
       "relation": "Research concept",
       "project": {
         "title": "Gradientenlehm",
-        "path": "Studies/27-Gradientenlehm.md",
+        "path": "Studies/P27 Gradientenlehm.md",
         "source": "https://www.ddf-kit.de/gradienten-lehm"
       },
       "source_note": "Recipes-and-Conditioning.md",
@@ -613,7 +613,7 @@
       "relation": "20 mm active spruce + 4 mm restrictive plywood; 4 mm locking plywood. No clay/fibre recipe documented.",
       "project": {
         "title": "HygroShell",
-        "path": "Studies/13-HygroShell.md",
+        "path": "Studies/P13 HygroShell.md",
         "source": "https://www.icd.uni-stuttgart.de/projects/hygroshell/"
       },
       "id": "connection-01"
@@ -626,7 +626,7 @@
       "relation": "30 mm active + 10 mm restrictive spruce bilayers, stacked into 130 mm CLT. No clay/fibre recipe documented.",
       "project": {
         "title": "Wangen Tower",
-        "path": "Studies/14-Wangen-Tower.md",
+        "path": "Studies/P14 Wangen Tower.md",
         "source": "https://www.icd.uni-stuttgart.de/projects/wangen-tower/"
       },
       "id": "connection-02"
@@ -652,7 +652,7 @@
       "relation": "Flax façade element. Separate from willow–earth ceiling; binder formulation remains open.",
       "project": {
         "title": "ReSidence",
-        "path": "Studies/06-ReSidence.md",
+        "path": "Studies/P06 ReSidence.md",
         "source": "https://www.ddf-kit.de/residence"
       },
       "id": "connection-04"
@@ -665,7 +665,7 @@
       "relation": "Wood actuators in UPM Formi 3D 20/19 containing 20% cellulose. Printed thermoplastic composite, not a clay recipe.",
       "project": {
         "title": "Programming material compliance and actuation",
-        "path": "Studies/24-Programming-material-compliance-and-actuation.md",
+        "path": "Studies/P24 Programming material compliance and actuation.md",
         "source": "https://doi.org/10.1088/1748-3190/ac10af"
       },
       "id": "connection-05"

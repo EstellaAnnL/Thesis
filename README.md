@@ -2,7 +2,7 @@
 
 This Obsidian vault reviews timber–earth construction, moisture-driven shaping and related fabrication precedents for a timber–clay–continuous fibre thesis. Open this folder as an Obsidian vault and use this note as the index.
 
-The vault has 29 records matched to the 74-page board export. The 22 gallery cards account for 24 records. Five additional records appear elsewhere in the export. See the [board reconciliation](Miro-board-audit.md) for page numbers and conflicting card headings. [Live board](https://miro.com/app/board/uXjVENmjLbo=/?share_link_id=741969390834).
+The original review has 29 records matched to the 74-page board export. The 22 gallery cards account for 24 records. Five additional records appear elsewhere in the export. See the [board reconciliation](Miro-board-audit.md) for page numbers and conflicting card headings. [Live board](https://miro.com/app/board/uXjVENmjLbo=/?share_link_id=741969390834).
 
 ## Material graph
 
@@ -10,39 +10,67 @@ Open Obsidian's native Graph view. The saved `path:Materials -path:Materials/Res
 
 The graph represents links between notes rather than folder nesting. Node size follows connections; the native graph does not support project labels on edges or fixed per-node sizes. Hold the preview modifier while hovering a node to preview its recipe note (Ctrl on Windows/Linux, Command on macOS, with Page preview enabled).
 
-## Literature
+## Original review · P01–P29
 
 | Study or project | Evidence |
 | --- | --- |
-| [[01-Vernacular-timberearth-systems\|Vernacular timber–earth systems]] | Regional precedent group |
-| [[02-Timber-Earth-Slab\|Timber Earth Slab]] | Research demonstrator |
-| [[03-TerraTimber\|TerraTimber]] | Research demonstrator |
-| [[04-HORTUS\|HORTUS]] | Built building |
-| [[05-ReGrow-Willow\|ReGrow Willow]] | Research demonstrator |
-| [[06-ReSidence\|ReSidence]] | Research demonstrator |
-| [[07-TOVA\|TOVA]] | Built prototype |
-| [[08-TECLA\|TECLA]] | Built prototype |
-| [[09-Impact-Printing\|Impact Printing]] | Robotic research demonstrator |
-| [[10-CobBauge\|CobBauge]] | Research and building programme |
-| [[11-SEAM\|SEAM]] | Robotic research programme |
-| [[12-Embraced-Wood\|Embraced Wood]] | Thesis demonstrator |
-| [[13-HygroShell\|HygroShell]] | Full-scale research pavilion |
-| [[14-Wangen-Tower\|Wangen Tower]] | Built building |
-| [[15-ReSidual\|ReSidual]] | Digital fabrication research |
-| [[16-Timber-x-Earth-Capsule-Floor\|Timber × Earth Capsule Floor]] | Floor prototype |
-| [[17-Hydric-performance-of-timberearth-walls\|Hydric performance of timber–earth walls]] | Journal study |
-| [[18-Bond-behaviour-of-wood-reinforcement-in-a-clay-matrix\|Bond behaviour of wood reinforcement in a clay matrix]] | Conference experiment |
-| [[19-Controlled-shaping-through-clay-shrinkage\|Controlled shaping through clay shrinkage]] | Conference research |
-| [[20-Natural-cavity-filling-in-timber\|Natural cavity filling in timber]] | Journal study and repair cases |
-| [[21-Development-of-clay-composite-plasters\|Development of clay-composite plasters]] | Journal study |
-| [[22-Shaping-by-Internal-Material-Frustration\|Shaping by Internal Material Frustration]] | Journal study |
-| [[23-Shape-Changing-Clay-Dough\|Shape-Changing Clay-Dough]] | ACM study and demonstrators |
-| [[24-Programming-material-compliance-and-actuation\|Programming material compliance and actuation]] | Journal experiment |
-| [HiLo Floor](Studies/25-HiLo-Floor.md) | Built floor and structural research |
-| [Timber–Earth Structural Behaviour](Studies/26-Timber-Earth-Structural-Behaviour.md) | Experimental connector and component study |
-| [Gradientenlehm](Studies/27-Gradientenlehm.md) | Funded fabrication research |
-| [InterReas](Studies/28-InterReas.md) | Semantic construction research project |
-| [Semantic Timber Construction and Robotic Fabrication Knowledge Graph Dataset](Studies/29-Semantic-Timber-Construction-Dataset.md) | Research dataset |
+| [[Studies/P01 Vernacular timber and earth systems\|P01 Vernacular timber–earth systems]] | Regional precedent group |
+| [[Studies/P02 Timber Earth Slab\|P02 Timber Earth Slab]] | Research demonstrator |
+| [[Studies/P03 TerraTimber\|P03 TerraTimber]] | Research demonstrator |
+| [[Studies/P04 HORTUS\|P04 HORTUS]] | Built building |
+| [[Studies/P05 ReGrow Willow\|P05 ReGrow Willow]] | Research demonstrator |
+| [[Studies/P06 ReSidence\|P06 ReSidence]] | Research demonstrator |
+| [[Studies/P07 TOVA\|P07 TOVA]] | Built prototype |
+| [[Studies/P08 TECLA\|P08 TECLA]] | Built prototype |
+| [[Studies/P09 Impact Printing\|P09 Impact Printing]] | Robotic research demonstrator |
+| [[Studies/P10 CobBauge\|P10 CobBauge]] | Research and building programme |
+| [[Studies/P11 SEAM\|P11 SEAM]] | Robotic research programme |
+| [[Studies/P12 Embraced Wood\|P12 Embraced Wood]] | Thesis demonstrator |
+| [[Studies/P13 HygroShell\|P13 HygroShell]] | Full-scale research pavilion |
+| [[Studies/P14 Wangen Tower\|P14 Wangen Tower]] | Built building |
+| [[Studies/P15 ReSidual\|P15 ReSidual]] | Digital fabrication research |
+| [[Studies/P16 Timber × Earth Capsule Floor\|P16 Timber × Earth Capsule Floor]] | Floor prototype |
+| [[Studies/P17 Hydric performance of timber–earth walls\|P17 Hydric performance of timber–earth walls]] | Journal study |
+| [[Studies/P18 Bond behaviour of wood reinforcement in a clay matrix\|P18 Bond behaviour of wood reinforcement in a clay matrix]] | Conference experiment |
+| [[Studies/P19 Controlled shaping through clay shrinkage\|P19 Controlled shaping through clay shrinkage]] | Conference research |
+| [[Studies/P20 Natural cavity filling in timber\|P20 Natural cavity filling in timber]] | Journal study and repair cases |
+| [[Studies/P21 Development of clay-composite plasters\|P21 Development of clay-composite plasters]] | Journal study |
+| [[Studies/P22 Shaping by Internal Material Frustration\|P22 Shaping by Internal Material Frustration]] | Journal study |
+| [[Studies/P23 Shape-Changing Clay-Dough\|P23 Shape-Changing Clay-Dough]] | ACM study and demonstrators |
+| [[Studies/P24 Programming material compliance and actuation\|P24 Programming material compliance and actuation]] | Journal experiment |
+| [P25 HiLo Floor](Studies/P25%20HiLo%20Floor.md) | Built floor and structural research |
+| [P26 Timber–Earth Structural Behaviour](Studies/P26%20Structural%20behaviour%20of%20timber%20and%20earth.md) | Experimental connector and component study |
+| [P27 Gradientenlehm](Studies/P27%20Gradientenlehm.md) | Funded fabrication research |
+| [P28 InterReas](Studies/P28%20InterReas.md) | Semantic construction research project |
+| [P29 Semantic Timber Construction and Robotic Fabrication Knowledge Graph Dataset](Studies/P29%20Semantic%20timber%20construction%20dataset.md) | Research dataset |
+
+## Material Interaction & Temporal Behaviour
+
+[[Interactions/Material Interaction & Temporal Behaviour|Browse the interaction research layer]] for publication-level extraction, comparison and synthesis. [[Interactions/Obsidian Graph Views|Open the combined or interaction-focused graph views]]. P01–P29 retain the original review order. R01–R19 index the added research publications. Matching extractions are available inside the existing P records.
+
+### Added research · R01–R19
+
+| Study ID | Publication | Evidence scope |
+| --- | --- | --- |
+| [[Studies/R01 Decay of earth infill in Spain\|R01]] | [[Studies/R01 Decay of earth infill in Spain\|Preliminary Analysis of Material Degradation Processes in Half-Timbered Walls with Earth Infill in Spain]] | Contextual evidence |
+| [[Studies/R02 Decay in Spanish half-timbered walls\|R02]] | [[Studies/R02 Decay in Spanish half-timbered walls\|Reflections on the Decay Mechanisms of Half-Timbered Walls in Traditional Spanish Architecture: Statistical Analysis of Material and Structural Damage]] | Contextual evidence |
+| [[Studies/R03 Traditional half-timbered walls in Spain\|R03]] | [[Studies/R03 Traditional half-timbered walls in Spain\|Traditional Constructive Techniques and Their Relation to Geographical Conditioning Factors. The Case of Half-Timbered Walls in Spain]] | Contextual evidence |
+| [[Studies/R04 Wattle and daub review\|R04]] | [[Studies/R04 Wattle and daub review\|Wattle and daub: A critical review on composition, construction techniques and deterioration mechanisms]] | Contextual evidence |
+| [[Studies/R05 Long-term monitoring of timber frame infill\|R05]] | [[Studies/R05 Long-term monitoring of timber frame infill\|Hygrothermal Monitoring of Timber-Frame Replacement Infill Panels: Material Testing and Extended Monitoring]] | Direct evidence |
+| [[Studies/R06 Borate adsorption at the wood and clay interface\|R06]] | [[Studies/R06 Borate adsorption at the wood and clay interface\|Adsorption Dynamics of Disodium Octaborate Tetrahydrate on Clay Minerals: Implications for Construction Wood Protection]] | Direct evidence |
+| [[Studies/R07 Initial monitoring of timber frame infill\|R07]] | [[Studies/R07 Initial monitoring of timber frame infill\|Hygrothermal monitoring of replacement infill panels for historic timber-frame buildings: initial findings]] | Direct evidence |
+| [[Studies/R08 Moisture in timber frame retrofits\|R08]] | [[Studies/R08 Moisture in timber frame retrofits\|Retrofitting historic timber-framed buildings in the UK: Monitoring the risk of increased moisture content]] | Direct evidence |
+| [[Studies/R09 Hygrothermal performance of wood fibre and clay\|R09]] | [[Studies/R09 Hygrothermal performance of wood fibre and clay\|Hygrothermal performance of natural building materials: Simulations and field monitoring of a case study home made of wood fiber insulation and clay]] | Analogous evidence |
+| [[Studies/R10 Organic admixtures in earth plasters\|R10]] | [[Studies/R10 Organic admixtures in earth plasters\|Effects of organic admixtures on the fresh and mechanical properties of earth-based plasters]] | Analogous evidence |
+| [[Studies/R11 Horizontal Earth\|R11]] | [[Studies/R11 Horizontal Earth\|Horizontal Earth: A Novel Perspective on the Shear-Bond between Timber and Earth in Bending-Stressed Components]] | Direct evidence |
+| [[Studies/R12 Connections in timber and earth construction\|R12]] | [[Studies/R12 Connections in timber and earth construction\|Preliminary Studies on Connection Strategies in Timber and Earth Hybrid Construction Systems]] | Direct evidence |
+| [[Studies/R13 Cyclic loading of rammed earth and timber joints\|R13]] | [[Studies/R13 Cyclic loading of rammed earth and timber joints\|Energy dissipation of rammed earth-timber joints under cyclic loading]] | Direct evidence |
+| [[Studies/R14 Monotonic loading of timber framed earth panels\|R14]] | [[Studies/R14 Monotonic loading of timber framed earth panels\|Experimental investigation of in-plane loaded timber-framed rammed earth panels. Part I: Monotonic shear-compression tests]] | Direct evidence |
+| [[Studies/R15 Cyclic loading of timber framed earth panels\|R15]] | [[Studies/R15 Cyclic loading of timber framed earth panels\|Experimental investigation of in-plane loaded timber-framed rammed earth panels. Part II: Cyclic shear-compression tests]] | Direct evidence |
+| [[Studies/R16 Timber inclusions in earth masonry\|R16]] | [[Studies/R16 Timber inclusions in earth masonry\|Experimental analysis of timber inclusions effect on paraseismic behavior of earth masonry walls]] | Direct evidence |
+| [[Studies/R17 Parametric model of the HORTUS floor\|R17]] | [[Studies/R17 Parametric model of the HORTUS floor\|Parametric modelling of a hybrid timber-earth floor slab for structural and fire safety requirements]] | Contextual evidence |
+| [[Studies/R18 Fachwerk neu gedacht\|R18]] | [[Studies/R18 Fachwerk neu gedacht\|Fachwerk neu gedacht – Entwurf eines Wandelements aus Holz und Lehm für die industrielle Vorfertigung]] | Direct evidence |
+| [[Studies/R19 Moisture buffering of heavy timber\|R19]] | [[Studies/R19 Moisture buffering of heavy timber\|Moisture buffering capacity of heavy timber structures directly exposed to an indoor climate: a numerical study]] | Contextual evidence |
 
 ## Cross-study notes
 

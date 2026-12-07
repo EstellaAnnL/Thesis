@@ -5,7 +5,7 @@ tags: [research-source]
 
 # TECLA
 
-[[Studies/08-TECLA|Full study / evidence note]] · [Primary source](https://www.3dwasp.com/en/3d-printed-house-tecla/)
+[[Studies/P08 TECLA|Full study / evidence note]] · [Primary source](https://www.3dwasp.com/en/3d-printed-house-tecla/)
 
 ## Documented materials and recipes
 

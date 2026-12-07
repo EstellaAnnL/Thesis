@@ -5,7 +5,7 @@ tags: [research-source]
 
 # Embraced Wood
 
-[[Studies/12-Embraced-Wood|Full study / evidence note]] · [Primary source](https://www.itech.uni-stuttgart.de/itech-thesis-projects/2022-embraced-wood/)
+[[Studies/P12 Embraced Wood|Full study / evidence note]] · [Primary source](https://www.itech.uni-stuttgart.de/itech-thesis-projects/2022-embraced-wood/)
 
 ## Documented materials and recipes
 

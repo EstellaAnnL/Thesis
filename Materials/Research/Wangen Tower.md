@@ -5,7 +5,7 @@ tags: [research-source]
 
 # Wangen Tower
 
-[[Studies/14-Wangen-Tower|Full study / evidence note]] · [Primary source](https://www.icd.uni-stuttgart.de/projects/wangen-tower/)
+[[Studies/P14 Wangen Tower|Full study / evidence note]] · [Primary source](https://www.icd.uni-stuttgart.de/projects/wangen-tower/)
 
 ## Documented materials and recipes
 

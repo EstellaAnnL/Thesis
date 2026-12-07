@@ -5,7 +5,7 @@ tags: [research-source]
 
 # ReSidual
 
-[[Studies/15-ReSidual|Full study / evidence note]] · [Primary source](https://www.ddf-kit.de/funded-research-projects/residual)
+[[Studies/P15 ReSidual|Full study / evidence note]] · [Primary source](https://www.ddf-kit.de/funded-research-projects/residual)
 
 ## Documented materials and recipes
 

@@ -5,7 +5,7 @@ tags: [research-source]
 
 # Timber–Earth Structural Behaviour
 
-[[Studies/26-Timber-Earth-Structural-Behaviour|Full study / evidence note]] · [Primary source](https://doi.org/10.1002/cepa.3290)
+[[Studies/P26 Structural behaviour of timber and earth|Full study / evidence note]] · [Primary source](https://doi.org/10.1002/cepa.3290)
 
 ## Documented materials and recipes
 

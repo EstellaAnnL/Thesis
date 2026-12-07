@@ -5,7 +5,7 @@ tags: [research-source]
 
 # Impact Printing
 
-[[Studies/09-Impact-Printing|Full study / evidence note]] · [Primary source](https://masdfab.arch.ethz.ch/projects/2022-23/impact-printing.html)
+[[Studies/P09 Impact Printing|Full study / evidence note]] · [Primary source](https://masdfab.arch.ethz.ch/projects/2022-23/impact-printing.html)
 
 ## Documented materials and recipes
 

@@ -5,7 +5,7 @@ tags: [research-source]
 
 # Timber × Earth Capsule Floor
 
-[[Studies/16-Timber-x-Earth-Capsule-Floor|Full study / evidence note]] · [Primary source](https://www.bauhauserde.org/subpages/products-capsule-floor-plate)
+[[Studies/P16 Timber × Earth Capsule Floor|Full study / evidence note]] · [Primary source](https://www.bauhauserde.org/subpages/products-capsule-floor-plate)
 
 ## Documented materials and recipes
 

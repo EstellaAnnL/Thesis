@@ -14,8 +14,8 @@ Reconciled against the 74-page [Thesis Space.pdf export](https://chatgpt.com/lib
 
 ## Added records
 
-- [HiLo Floor](Studies/25-HiLo-Floor.md), export pp. 4, 19
-- [Timber–Earth Structural Behaviour](Studies/26-Timber-Earth-Structural-Behaviour.md), export pp. 6, 19
-- [Gradientenlehm](Studies/27-Gradientenlehm.md), export pp. 6
-- [InterReas](Studies/28-InterReas.md), export pp. 7, 19
-- [Semantic Timber Construction and Robotic Fabrication Knowledge Graph Dataset](Studies/29-Semantic-Timber-Construction-Dataset.md), export pp. 7, 19
+- [HiLo Floor](Studies/P25%20HiLo%20Floor.md), export pp. 4, 19
+- [Timber–Earth Structural Behaviour](Studies/P26%20Structural%20behaviour%20of%20timber%20and%20earth.md), export pp. 6, 19
+- [Gradientenlehm](Studies/P27%20Gradientenlehm.md), export pp. 6
+- [InterReas](Studies/P28%20InterReas.md), export pp. 7, 19
+- [Semantic Timber Construction and Robotic Fabrication Knowledge Graph Dataset](Studies/P29%20Semantic%20timber%20construction%20dataset.md), export pp. 7, 19

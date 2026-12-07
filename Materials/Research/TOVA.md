@@ -5,7 +5,7 @@ tags: [research-source]
 
 # TOVA
 
-[[Studies/07-TOVA|Full study / evidence note]] · [Primary source](https://iaac.net/projects/tova/)
+[[Studies/P07 TOVA|Full study / evidence note]] · [Primary source](https://iaac.net/projects/tova/)
 
 ## Documented materials and recipes
 

@@ -5,7 +5,7 @@ tags: [research-source]
 
 # Controlled shaping through clay shrinkage
 
-[[Studies/19-Controlled-shaping-through-clay-shrinkage|Full study / evidence note]] · [Primary source](https://tugraz.elsevierpure.com/en/activities/a-controlled-shaping-method-through-the-shrinkage-of-clay/)
+[[Studies/P19 Controlled shaping through clay shrinkage|Full study / evidence note]] · [Primary source](https://tugraz.elsevierpure.com/en/activities/a-controlled-shaping-method-through-the-shrinkage-of-clay/)
 
 ## Documented materials and recipes
 

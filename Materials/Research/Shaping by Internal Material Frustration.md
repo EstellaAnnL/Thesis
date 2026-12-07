@@ -5,7 +5,7 @@ tags: [research-source]
 
 # Shaping by Internal Material Frustration
 
-[[Studies/22-Shaping-by-Internal-Material-Frustration|Full study / evidence note]] · [Primary source](https://doi.org/10.1002/advs.202102171)
+[[Studies/P22 Shaping by Internal Material Frustration|Full study / evidence note]] · [Primary source](https://doi.org/10.1002/advs.202102171)
 
 ## Documented materials and recipes
 

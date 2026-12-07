@@ -5,7 +5,7 @@ tags: [research-source]
 
 # TerraTimber
 
-[[Studies/03-TerraTimber|Full study / evidence note]] · [Primary source](https://www.ddf-kit.de/construction-demonstrator)
+[[Studies/P03 TerraTimber|Full study / evidence note]] · [Primary source](https://www.ddf-kit.de/construction-demonstrator)
 
 ## Documented materials and recipes
 

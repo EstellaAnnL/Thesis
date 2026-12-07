@@ -1,44 +1,65 @@
 {
   "collapse-filter": false,
-  "search": "path:Materials -path:Materials/Research",
+  "search": "((path:\"Interactions/Categories/\" OR file:\"Material Interaction & Temporal Behaviour\") OR path:/^Studies\\/[PR][0-9][0-9] / OR (path:\"Materials/Timber.md\" OR path:\"Materials/Clay and Earth.md\" OR path:\"Materials/Fiber.md\")) -file:/\\.[jJ][pP]([eE])?[gG]$/",
   "showTags": false,
   "showAttachments": false,
-  "hideUnresolved": false,
+  "hideUnresolved": true,
   "showOrphans": false,
-  "collapse-color-groups": false,
+  "collapse-color-groups": true,
   "colorGroups": [
     {
       "query": "path:\"Materials/Timber\" OR path:\"Materials/Species\"",
       "color": {
         "a": 1,
-        "rgb": 11959360
+        "rgb": 526944
       }
     },
     {
       "query": "path:\"Materials/Clay and Earth\" OR path:\"Materials/Recipes\"",
       "color": {
         "a": 1,
-        "rgb": 14373503
+        "rgb": 21759
       }
     },
     {
       "query": "path:\"Materials/Fiber\" OR path:\"Materials/Resources\"",
       "color": {
         "a": 1,
-        "rgb": 5344114
+        "rgb": 42239
+      }
+    },
+    {
+      "query": "path:\"Interactions/Categories/\" OR file:\"Material Interaction & Temporal Behaviour\"",
+      "color": {
+        "a": 1,
+        "rgb": 16711850
+      }
+    },
+    {
+      "query": "path:/^Studies\\/P[0-9][0-9] /",
+      "color": {
+        "a": 1,
+        "rgb": 16777215
+      }
+    },
+    {
+      "query": "path:/^Studies\\/R[0-9][0-9] /",
+      "color": {
+        "a": 1,
+        "rgb": 5823838
       }
     }
   ],
-  "collapse-display": false,
+  "collapse-display": true,
   "showArrow": false,
   "textFadeMultiplier": 0,
   "nodeSizeMultiplier": 1,
-  "lineSizeMultiplier": 1,
-  "collapse-forces": false,
-  "centerStrength": 0.530775245755139,
-  "repelStrength": 10,
+  "lineSizeMultiplier": 0.65,
+  "collapse-forces": true,
+  "centerStrength": 0.36,
+  "repelStrength": 13,
   "linkStrength": 1,
-  "linkDistance": 250,
-  "scale": 1.5737217049622705,
+  "linkDistance": 165,
+  "scale": 0.7495399469481525,
   "close": true
 }

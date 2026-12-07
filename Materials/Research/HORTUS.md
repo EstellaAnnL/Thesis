@@ -5,7 +5,7 @@ tags: [research-source]
 
 # HORTUS
 
-[[Studies/04-HORTUS|Full study / evidence note]] · [Primary source](https://www.herzogdemeuron.com/projects/543-hortus/)
+[[Studies/P04 HORTUS|Full study / evidence note]] · [Primary source](https://www.herzogdemeuron.com/projects/543-hortus/)
 
 ## Documented materials and recipes
 

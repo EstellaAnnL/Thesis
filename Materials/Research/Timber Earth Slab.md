@@ -5,7 +5,7 @@ tags: [research-source]
 
 # Timber Earth Slab
 
-[[Studies/02-Timber-Earth-Slab|Full study / evidence note]] · [Primary source](https://www.cee.ed.tum.de/hbb/forschung/laufende-forschungsprojekte/timber-earth-slab/)
+[[Studies/P02 Timber Earth Slab|Full study / evidence note]] · [Primary source](https://www.cee.ed.tum.de/hbb/forschung/laufende-forschungsprojekte/timber-earth-slab/)
 
 ## Documented materials and recipes
 

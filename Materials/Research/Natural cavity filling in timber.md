@@ -5,7 +5,7 @@ tags: [research-source]
 
 # Natural cavity filling in timber
 
-[[Studies/20-Natural-cavity-filling-in-timber|Full study / evidence note]] · [Primary source](https://www.mdpi.com/2075-5309/13/2/550)
+[[Studies/P20 Natural cavity filling in timber|Full study / evidence note]] · [Primary source](https://www.mdpi.com/2075-5309/13/2/550)
 
 ## Documented materials and recipes
 

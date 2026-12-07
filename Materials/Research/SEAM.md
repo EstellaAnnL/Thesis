@@ -5,7 +5,7 @@ tags: [research-source]
 
 # SEAM
 
-[[Studies/11-SEAM|Full study / evidence note]] · [Primary source](https://www.tu-braunschweig.de/ite/research/2024-sprayed-earth-additive-manufacturing-trr277-amc-a10-fp2/)
+[[Studies/P11 SEAM|Full study / evidence note]] · [Primary source](https://www.tu-braunschweig.de/ite/research/2024-sprayed-earth-additive-manufacturing-trr277-amc-a10-fp2/)
 
 ## Documented materials and recipes
 

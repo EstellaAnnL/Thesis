@@ -5,7 +5,7 @@ tags: [research-source]
 
 # Gradientenlehm
 
-[[Studies/27-Gradientenlehm|Full study / evidence note]] · [Primary source](https://www.ddf-kit.de/gradienten-lehm)
+[[Studies/P27 Gradientenlehm|Full study / evidence note]] · [Primary source](https://www.ddf-kit.de/gradienten-lehm)
 
 ## Documented materials and recipes
 

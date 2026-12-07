@@ -1,0 +1,65 @@
+{
+  "collapse-filter": false,
+  "search": "(path:Materials -path:Materials/Research) OR (path:\"Interactions/Categories/\" OR file:\"Material Interaction & Temporal Behaviour\") OR path:/^Studies\\/[PR][0-9][0-9] /",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": true,
+  "showOrphans": false,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "path:\"Materials/Timber\" OR path:\"Materials/Species\"",
+      "color": {
+        "a": 1,
+        "rgb": 11959360
+      }
+    },
+    {
+      "query": "path:\"Materials/Clay and Earth\" OR path:\"Materials/Recipes\"",
+      "color": {
+        "a": 1,
+        "rgb": 14373503
+      }
+    },
+    {
+      "query": "path:\"Materials/Fiber\" OR path:\"Materials/Resources\"",
+      "color": {
+        "a": 1,
+        "rgb": 5344114
+      }
+    },
+    {
+      "query": "path:\"Interactions/Categories/\" OR file:\"Material Interaction & Temporal Behaviour\"",
+      "color": {
+        "a": 1,
+        "rgb": 15316308
+      }
+    },
+    {
+      "query": "path:/^Studies\\/P[0-9][0-9] /",
+      "color": {
+        "a": 1,
+        "rgb": 14737632
+      }
+    },
+    {
+      "query": "path:/^Studies\\/R[0-9][0-9] /",
+      "color": {
+        "a": 1,
+        "rgb": 5404128
+      }
+    }
+  ],
+  "collapse-display": false,
+  "showArrow": false,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1,
+  "lineSizeMultiplier": 1,
+  "collapse-forces": false,
+  "centerStrength": 0.518713248970312,
+  "repelStrength": 10,
+  "linkStrength": 1,
+  "linkDistance": 250,
+  "scale": 0.7199999999999993,
+  "close": true
+}

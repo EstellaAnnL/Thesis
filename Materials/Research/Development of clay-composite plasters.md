@@ -5,7 +5,7 @@ tags: [research-source]
 
 # Development of clay-composite plasters
 
-[[Studies/21-Development-of-clay-composite-plasters|Full study / evidence note]] · [Primary source](https://www.mdpi.com/1996-1944/16/14/4903)
+[[Studies/P21 Development of clay-composite plasters|Full study / evidence note]] · [Primary source](https://www.mdpi.com/1996-1944/16/14/4903)
 
 ## Documented materials and recipes
 

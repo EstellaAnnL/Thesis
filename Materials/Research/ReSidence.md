@@ -5,7 +5,7 @@ tags: [research-source]
 
 # ReSidence
 
-[[Studies/06-ReSidence|Full study / evidence note]] · [Primary source](https://www.ddf-kit.de/residence)
+[[Studies/P06 ReSidence|Full study / evidence note]] · [Primary source](https://www.ddf-kit.de/residence)
 
 ## Documented materials and recipes
 
