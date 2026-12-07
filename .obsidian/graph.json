@@ -1,6 +1,6 @@
 {
   "collapse-filter": false,
-  "search": "path:Studies OR path:\"Research Graph\" OR path:\"Interactions/Categories\" OR path:\"Interactions/Extractions\" OR path:\"Interactions/Material Interaction & Temporal Behaviour.md\" OR path:\"Materials/Timber.md\" OR path:\"Materials/Clay and Earth.md\" OR file:\"State of the art\" OR file:\"Evidence synthesis\"",
+  "search": "(path:Studies OR path:\"Research Graph\" OR path:\"Interactions/Categories\" OR path:\"Interactions/Extractions\" OR path:\"Interactions/Material Interaction & Temporal Behaviour.md\" OR path:\"Materials/Timber.md\" OR path:\"Materials/Clay and Earth.md\" OR file:\"State of the art\" OR file:\"Evidence synthesis\") -path:/ 2\\.md$/",
   "showTags": false,
   "showAttachments": false,
   "hideUnresolved": true,
@@ -22,10 +22,24 @@
       }
     },
     {
-      "query": "path:\"Research Graph/Material Behaviors\" OR path:Interactions",
+      "query": "path:\"Research Graph/Material Behaviors/Timber Behavior.md\"",
       "color": {
         "a": 1,
-        "rgb": 5289385
+        "rgb": 5621421
+      }
+    },
+    {
+      "query": "path:\"Research Graph/Material Behaviors/Clay and Earth Behavior.md\"",
+      "color": {
+        "a": 1,
+        "rgb": 7589285
+      }
+    },
+    {
+      "query": "path:Interactions",
+      "color": {
+        "a": 1,
+        "rgb": 3313548
       }
     },
     {
@@ -85,17 +99,10 @@
       }
     },
     {
-      "query": "path:Studies -path:\"Studies/Radial Literature\"",
+      "query": "path:Studies",
       "color": {
         "a": 1,
-        "rgb": 12371406
-      }
-    },
-    {
-      "query": "path:\"Studies/Radial Literature\"",
-      "color": {
-        "a": 1,
-        "rgb": 6648964
+        "rgb": 12239822
       }
     }
   ],

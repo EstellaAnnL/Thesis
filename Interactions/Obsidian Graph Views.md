@@ -2,21 +2,24 @@
 
 ## Combined research graph
 
-Open **Graph view** from the ribbon. If the filter still shows `path:Materials`, paste the current saved query into **Filters → Search files**.
+Open **Graph view** from the ribbon and expand **Groups**. If it still lists only Timber, Clay and Earth, and Fiber, finish any active note edits and run **Reload app without saving** from the command palette with `⌘P`. This reloads the saved group definitions. Changing the graph filter alone changes which nodes appear.
+
+The saved filter is:
 
 ```text
-path:Studies OR path:"Research Graph" OR path:"Interactions/Categories" OR path:"Interactions/Extractions" OR path:"Interactions/Material Interaction & Temporal Behaviour.md" OR path:"Materials/Timber.md" OR path:"Materials/Clay and Earth.md" OR file:"State of the art" OR file:"Evidence synthesis"
+(path:Studies OR path:"Research Graph" OR path:"Interactions/Categories" OR path:"Interactions/Extractions" OR path:"Interactions/Material Interaction & Temporal Behaviour.md" OR path:"Materials/Timber.md" OR path:"Materials/Clay and Earth.md" OR file:"State of the art" OR file:"Evidence synthesis") -path:/ 2\.md$/
 ```
 
-Open [[Research Graph/Research Graph|Research Graph]] for category definitions. Hover over a hub to highlight its links. Append ` -path:"Studies/Radial Literature"` to show the curated overview without the expanded bibliography.
+Open [[Research Graph/Research Graph|Research Graph]] for category definitions. Hover over a hub to highlight its links. Append ` -path:"Studies/Radial Literature"` to show the curated overview.
 
-| Node | Color |
+| Groups | Colors |
 | --- | --- |
+| Project evidence · Research evidence | Blue-grey · Light grey |
 | Timber · Clay and Earth | Ochre · Rose |
-| Material behaviors and interactions | Teal |
+| Timber Behavior · Clay and Earth Behavior · Interactions | Turquoise · Mint · Teal |
 | Craft · Half-Half · Full Automation | Green · Sky blue · Magenta |
 | Material Behavior Programming · Prediction and Inverse Design · Adaptive Fabrication Framework | Orange · Violet · Yellow |
-| Project precedents · Curated research · Radial records | Blue-grey · Light grey · Slate |
+
 
 ## Focus on one behaviour
 
