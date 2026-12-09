@@ -6,16 +6,16 @@ Degradation, multi-season monitoring, cyclic exposure, creep and service stabili
 
 ## Classified projects and research
 
-| Record | Evidence | What it contributes |
-| --- | --- | --- |
-| [[Studies/P01 Vernacular timber and earth systems\|P01 Vernacular timber and earth systems]] | Historic cases | Service history gives context for protective detailing, repair and maintenance. Exposure histories vary across cases. |
-| [[Studies/P20 Natural cavity filling in timber\|P20 Natural cavity filling in timber]] | Historic repair cases | The case evidence concerns existing decay and repair. The 100-day mortar conditioning period is a preparation stage. |
-| [[Studies/R01 Decay of earth infill in Spain\|R01 Decay of earth infill in Spain]] | Contextual | Observed timber decay in earth-infilled historic walls. Exposure duration is not controlled. |
-| [[Studies/R02 Decay in Spanish half-timbered walls\|R02 Decay in Spanish half-timbered walls]] | Contextual | Visible frame–infill separation in a mixed-infill survey. |
-| [[Studies/R04 Wattle and daub review\|R04 Wattle and daub review]] | Contextual | Review of deterioration and restoration mechanisms in wattle and daub. |
-| [[Studies/R05 Long-term monitoring of timber frame infill\|R05 Long-term monitoring of timber frame infill]] | Direct | Six years of monitoring across replacement infills and finishes. Shares the Historic England programme with Studies R07 and R08. |
-| [[Studies/R06 Borate adsorption at the wood and clay interface\|R06 Borate adsorption at the wood and clay interface]] | Direct | Borate migration in sealed wood–clay contact. The multi-month results concern chemical retention. |
-| [[Studies/R08 Moisture in timber frame retrofits\|R08 Moisture in timber frame retrofits]] | Direct | Later observations of possible condensation in the same programme as Studies R05 and R07. |
+| Record                                                                                                                 | Evidence              | What it contributes                                                                                                              |
+| ---------------------------------------------------------------------------------------------------------------------- | --------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| [[Studies/P01 Vernacular timber and earth systems\|P01 Vernacular timber and earth systems]]                           | Historic cases        | Service history gives context for protective detailing, repair and maintenance. Exposure histories vary across cases.            |
+| [[Studies/P20 Natural cavity filling in timber\|P20 Natural cavity filling in timber]]                                 | Historic repair cases | The case evidence concerns existing decay and repair. The 100-day mortar conditioning period is a preparation stage.             |
+| [[Studies/R01 Decay of earth infill in Spain\|R01 Decay of earth infill in Spain]]                                     | Contextual            | Observed timber decay in earth-infilled historic walls. Exposure duration is not controlled.                                     |
+| [[Studies/R02 Decay in Spanish half-timbered walls\|R02 Decay in Spanish half-timbered walls]]                         | Contextual            | Visible frame–infill separation in a mixed-infill survey.                                                                        |
+| [[Studies/R04 Wattle and daub review\|R04 Wattle and daub review]]                                                     | Contextual            | Review of deterioration and restoration mechanisms in wattle and daub.                                                           |
+| [[Studies/R05 Long-term monitoring of timber frame infill\|R05 Long-term monitoring of timber frame infill]]           | Direct                | Six years of monitoring across replacement infills and finishes. Shares the Historic England programme with Studies R07 and R08. |
+| [[Studies/R06 Borate adsorption at the wood and clay interface\|R06 Borate adsorption at the wood and clay interface]] | Direct                | Borate migration in sealed wood–clay contact. The multi-month results concern chemical retention.                                |
+| [[Studies/R08 Moisture in timber frame retrofits\|R08 Moisture in timber frame retrofits]]                             | Direct                | Later observations of possible condensation in the same programme as Studies R05 and R07.                                        |
 
 ## What changes after repeated exposure?
 

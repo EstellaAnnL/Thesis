@@ -4,8 +4,8 @@
   "showTags": false,
   "showAttachments": false,
   "hideUnresolved": true,
-  "showOrphans": false,
-  "collapse-color-groups": true,
+  "showOrphans": true,
+  "collapse-color-groups": false,
   "colorGroups": [
     {
       "query": "path:\"Materials/Timber\" OR path:\"Materials/Species\"",
@@ -50,7 +50,7 @@
       }
     }
   ],
-  "collapse-display": true,
+  "collapse-display": false,
   "showArrow": false,
   "textFadeMultiplier": 0,
   "nodeSizeMultiplier": 1,
@@ -60,6 +60,6 @@
   "repelStrength": 13,
   "linkStrength": 1,
   "linkDistance": 165,
-  "scale": 0.7495399469481525,
+  "scale": 0.27199857953418327,
   "close": true
 }
