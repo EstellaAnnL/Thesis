@@ -1,0 +1,10 @@
+# Assembly energy
+
+Open preview.html and click to reveal the graphs. For Keynote, stack layers/01.png through 04.png at identical size and position. Leave 01 visible and set 02–04 to Dissolve on click. Use panels/ for independent positioning.
+
+1. [GlobalABC 2022, p. 2](https://unfccc.int/sites/default/files/resource/GST_Mitigation%20RT_GlobalABC_pgd.pdf#page=2) reports 34% for 2021.
+2. [MaterialCities, Table 5](https://www.nature.com/articles/s41597-026-08719-6_reference.pdf#page=8). Estimated floor area of existing buildings. Concrete 33.3%, steel 2.5% and masonry 39.3% are grouped as conventional here. Timber is 20.7%. The residual is about 4.2%. These shares describe floor area, not energy.
+3. [Zhang et al., 2026](https://research.fs.usda.gov/download/treesearch/80853.pdf#page=1). Modeled reductions in whole-site A5 energy for mass timber versus steel (13%) and reinforced concrete (30%) in a US Midwest comparison. Masonry was not studied. These are separate comparisons, not passive shaping savings.
+4. [Wood bilayer self-shaping](https://pmc.ncbi.nlm.nih.gov/articles/PMC6744262/). Differential shrinkage during drying can bend a wood bilayer. The 32–34% range describes global energy demand attributed to buildings and construction across the GlobalABC report above and [UNEP 2025](https://wedocs.unep.org/items/6261cf6d-6a55-4857-ae7e-75cec6a754a9). It does not measure passive shaping savings.
+
+[Urbach Tower](https://www.icd.uni-stuttgart.de/projects/remstal-gartenschau-2019-urbach-turm/), [HygroShell](https://app.iass2024.org/files/IASS_2024_Paper_440.pdf) and [Wangen Tower](https://www.proceedings.com/content/080/080513-0108open.pdf) document applications. None establishes a transferable percentage for net energy saved. A fair comparison would measure the energy used for an equivalent curved component at the same final moisture, geometry and structural performance. Include pressing, conditioning, drying, machining and any changed handling within a common boundary. Compare energy per finished component using 100 × (conventional − passive) / conventional. Report changes in on-site lifting separately.
