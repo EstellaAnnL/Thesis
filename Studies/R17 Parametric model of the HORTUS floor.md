@@ -3,6 +3,7 @@ title: "Parametric modelling of a hybrid timber-earth floor slab for structural 
 evidence_type: "Numerical structural and fire model"
 source: "https://doi.org/10.1007/s44150-026-00198-y"
 miro_item: ""
+radial_evidence_basis: "Existing study note"
 ---
 
 # Parametric modelling of a hybrid timber-earth floor slab for structural and fire safety requirements
@@ -22,6 +23,16 @@ flowchart TD
   B --> D["Interaction question"]
   C --> D
 ```
+
+<!-- original study figures -->
+![Figure 5](../Figures/Study%20images/R17-source-1.jpg)
+
+*Figure 5, PDF page 6.* [Original publication](<https://link.springer.com/content/pdf/10.1007/s44150-026-00198-y.pdf?error=cookies_not_supported&code=224ccc77-e068-479b-81e6-11e04ea650dc#page=6>)
+
+![Figure 4](../Figures/Study%20images/R17-source-2.jpg)
+
+*Figure 4, PDF page 3.* [Original publication](<https://link.springer.com/content/pdf/10.1007/s44150-026-00198-y.pdf?error=cookies_not_supported&code=224ccc77-e068-479b-81e6-11e04ea650dc#page=3>)
+<!-- end original study figures -->
 
 ## Experimental and material methods
 
@@ -106,3 +117,7 @@ Radial records already represented here by DOI · `hurek_2026_parametric_slab`
 Provisional mapping from radial capability and workflow metadata. Check the source method before using the assignment as a research finding.
 
 #graph/timber-earth #graph/half-half
+
+## Material interaction categories
+
+[[Interactions/Categories/Coupled Material Behaviour|Coupled Material Behaviour]]

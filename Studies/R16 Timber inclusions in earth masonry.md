@@ -3,6 +3,7 @@ title: "Experimental analysis of timber inclusions effect on paraseismic behavio
 evidence_type: "Cyclic wall experiment"
 source: "https://doi.org/10.1016/j.engstruct.2020.110429"
 miro_item: ""
+radial_evidence_basis: "Existing study note"
 ---
 
 # Experimental analysis of timber inclusions effect on paraseismic behavior of earth masonry walls
@@ -104,3 +105,7 @@ Radial records already represented here by DOI · `oa_w3011957578_135`
 Provisional mapping from radial capability and workflow metadata. Check the source method before using the assignment as a research finding.
 
 #graph/timber-earth #graph/low-digitalization
+
+## Material interaction categories
+
+[[Interactions/Categories/Material Interface and Bonding|Material Interface & Bonding]] · [[Interactions/Categories/Coupled Material Behaviour|Coupled Material Behaviour]]

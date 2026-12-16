@@ -10,7 +10,7 @@ The saved filter is:
 (path:Studies OR path:"Research Graph" OR path:"Interactions/Categories" OR path:"Interactions/Extractions" OR path:"Interactions/Material Interaction & Temporal Behaviour.md" OR path:"Materials/Timber.md" OR path:"Materials/Clay and Earth.md" OR file:"State of the art" OR file:"Evidence synthesis") -path:/ 2\.md$/
 ```
 
-Open [[Research Graph/Research Graph|Research Graph]] for category definitions. Hover over a hub to highlight its links. Append ` -path:"Studies/Radial Literature"` to show the curated overview.
+Open [[Research Graph/Research Graph|Research Graph]] for category definitions. Hover over a hub to highlight its links. Append ` -tag:#graph/radial-import` to show the curated overview.
 
 | Groups | Colors |
 | --- | --- |
@@ -71,7 +71,7 @@ To focus on one topic, copy the corresponding query into **Graph view → Filter
 ((path:"Interactions/Categories/" OR file:"Material Interaction & Temporal Behaviour") OR path:/^Studies\/[PR][0-9][0-9] / OR (path:"Materials/Timber.md" OR path:"Materials/Clay and Earth.md" OR path:"Materials/Fiber.md")) -file:/\.[jJ][pP]([eE])?[gG]$/
 ```
 
-P01–P29 retain the original review order. R01–R19 index the added research. Each numbered node opens the corresponding project or publication and its extraction where one is available.
+P01–P29 retain the original review order. P30–P408 are numbered in the order of the radial source deck. R01–R19 index the added research. Each numbered node opens the corresponding project or publication and its extraction where one is available.
 
 ## Original material graph
 

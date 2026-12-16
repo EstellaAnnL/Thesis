@@ -90,3 +90,15 @@ Demonstrated as a willow–earth hybrid. Quantify how rod variability and drying
 [[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]] · [[Research Graph/Fabrication Levels/Half-Half]]
 
 #graph/timber-earth #graph/half-half
+
+## Animated deck case match
+
+CS2 · Karlsruhe Institute of Technology · DDF / dos
+
+[[Interactions/Categories/Differential Deformation|Differential Deformation]] · [[Interactions/Categories/Ageing and Long-term Behaviour|Ageing & Long-term Behaviour]]
+
+**Research question from the deck** · How could fabrication adapt to uncertain bio-based materials while drawing on the craft knowledge that guides their fabrication?
+
+[Project documentation](<https://dos.ieb.kit.edu/english/361.php>) · [Case image](<https://dos.ieb.kit.edu/img/Projekte/ReGrow%20Willow/A_ReGrow_01_%28c%29_DDF_dos_KIT_rdax_1230x922p.jpg>)
+
+**Mapped publication** · [[Studies/P64 ReGrow Willow Earth-Lattice Hybrid (KIT)|Zanetti et al. (2024)]]

@@ -3,6 +3,7 @@ title: "Horizontal Earth: A Novel Perspective on the Shear-Bond between Timber a
 evidence_type: "Structural research"
 source: "https://doi.org/10.1088/1755-1315/1554/1/012089"
 miro_item: ""
+radial_evidence_basis: "Existing study note"
 ---
 
 # Horizontal Earth: A Novel Perspective on the Shear-Bond between Timber and Earth in Bending-Stressed Components
@@ -21,6 +22,16 @@ flowchart TD
   B --> D["Interaction question"]
   C --> D
 ```
+
+<!-- original study figures -->
+![Figure 3](../Figures/Study%20images/R11-source-1.jpg)
+
+*Figure 3, PDF page 5.* [Original publication](<https://iopscience.iop.org/article/10.1088/1755-1315/1554/1/012089/pdf#page=5>)
+
+![Figure 4](../Figures/Study%20images/R11-source-2.jpg)
+
+*Figure 4, PDF page 6.* [Original publication](<https://iopscience.iop.org/article/10.1088/1755-1315/1554/1/012089/pdf#page=6>)
+<!-- end original study figures -->
 
 ## Experimental and material methods
 
@@ -105,3 +116,7 @@ Radial records already represented here by DOI · `hausser_2025_horizontal_earth
 Provisional mapping from radial capability and workflow metadata. Check the source method before using the assignment as a research finding.
 
 #graph/timber-earth #graph/half-half
+
+## Material interaction categories
+
+[[Interactions/Categories/Material Interface and Bonding|Material Interface & Bonding]] · [[Interactions/Categories/Coupled Material Behaviour|Coupled Material Behaviour]]

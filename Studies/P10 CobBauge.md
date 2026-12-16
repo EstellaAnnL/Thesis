@@ -2,6 +2,7 @@
 title: "CobBauge"
 evidence_type: "Research and building programme"
 source: "https://www.cobbauge.eu/wp-content/uploads/2022/09/CobBauge-Guide-for-Designers_EN.pdf"
+radial_evidence_basis: "Existing study note"
 ---
 
 # CobBauge
@@ -99,3 +100,7 @@ Radial records already represented here by DOI · `goodhew_2021_cobbauge`
 Provisional mapping from radial capability and workflow metadata. Check the source method before using the assignment as a research finding.
 
 #graph/earth-only #graph/half-half
+
+## Material interaction categories
+
+[[Interactions/Categories/Hygrothermal Interaction|Hygrothermal Interaction]] · [[Interactions/Categories/Coupled Material Behaviour|Coupled Material Behaviour]]

@@ -2,6 +2,7 @@
 title: "Programming material compliance and actuation"
 evidence_type: "Journal experiment"
 source: "https://doi.org/10.1088/1748-3190/ac10af"
+radial_evidence_basis: "Existing study note"
 ---
 
 # Programming material compliance and actuation
@@ -16,6 +17,16 @@ flowchart LR
 ```
 
 Scale self-shaping from material samples to larger structures by designing where the structure bends and where it resists bending.
+
+<!-- original study figures -->
+![Figure 1](../Figures/Study%20images/P24-source-1.jpg)
+
+*Figure 1, PDF page 4.* [Original publication](<https://iopscience.iop.org/article/10.1088/1748-3190/ac10af/pdf#page=4>)
+
+![Figure 9](../Figures/Study%20images/P24-source-2.jpg)
+
+*Figure 9, PDF page 11.* [Original publication](<https://iopscience.iop.org/article/10.1088/1748-3190/ac10af/pdf#page=11>)
+<!-- end original study figures -->
 
 ## Experimental and material methods
 
@@ -101,3 +112,7 @@ Radial records already represented here by DOI · `oa_w3176902221_27`
 Provisional mapping from radial capability and workflow metadata. Check the source method before using the assignment as a research finding.
 
 #graph/timber-only #graph/high-digitalization
+
+## Material interaction categories
+
+[[Interactions/Categories/Differential Deformation|Differential Deformation]] · [[Interactions/Categories/Hygrothermal Interaction|Hygrothermal Interaction]] · [[Interactions/Categories/Coupled Material Behaviour|Coupled Material Behaviour]]

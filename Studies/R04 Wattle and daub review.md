@@ -3,6 +3,7 @@ title: "Wattle and daub: A critical review on composition, construction techniqu
 evidence_type: "Literature review"
 source: "https://doi.org/10.1016/j.istruc.2026.112226"
 miro_item: ""
+radial_evidence_basis: "Existing study note"
 ---
 
 # Wattle and daub: A critical review on composition, construction techniques and deterioration mechanisms
@@ -105,3 +106,7 @@ Radial records already represented here by DOI · `umurigirwa_2026_wattle_daub`
 Provisional mapping from radial capability and workflow metadata. Check the source method before using the assignment as a research finding.
 
 #graph/timber-earth #graph/low-digitalization
+
+## Material interaction categories
+
+[[Interactions/Categories/Material Interface and Bonding|Material Interface & Bonding]] · [[Interactions/Categories/Hygrothermal Interaction|Hygrothermal Interaction]] · [[Interactions/Categories/Ageing and Long-term Behaviour|Ageing & Long-term Behaviour]]

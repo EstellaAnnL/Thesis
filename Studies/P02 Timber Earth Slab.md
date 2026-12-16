@@ -2,6 +2,7 @@
 title: "Timber Earth Slab"
 evidence_type: "Research demonstrator"
 source: "https://www.cee.ed.tum.de/hbb/forschung/laufende-forschungsprojekte/timber-earth-slab/"
+radial_evidence_basis: "Existing study note"
 ---
 
 # Timber Earth Slab
@@ -20,6 +21,16 @@ Develop a low-impact floor system by combining timber and earth with structural 
 ![Terra Habita, TUM’s timber–earth floor demonstrator](https://www.arc.ed.tum.de/fileadmin/_processed_/0/4/csm_TerraHabita01_ba5b36465f.webp)
 
 *Terra Habita, TUM’s timber–earth floor demonstrator.* [Original source](https://www.arc.ed.tum.de/en/df/prototypes/terra-habita/)
+
+<!-- original study figures -->
+![Figure 20](../Figures/Study%20images/P02-source-1.jpg)
+
+*Figure 20, PDF page 9.* [Original publication](<https://iopscience.iop.org/article/10.1088/1755-1315/1078/1/012062/pdf#page=9>)
+
+![Figure 19](../Figures/Study%20images/P02-source-2.jpg)
+
+*Figure 19, PDF page 9.* [Original publication](<https://iopscience.iop.org/article/10.1088/1755-1315/1078/1/012062/pdf#page=9>)
+<!-- end original study figures -->
 
 ## Experimental and material methods
 
@@ -99,3 +110,7 @@ Radial records already represented here by DOI · `trummer_2022_tes_slab`
 Provisional mapping from radial capability and workflow metadata. Check the source method before using the assignment as a research finding.
 
 #graph/timber-earth #graph/half-half
+
+## Material interaction categories
+
+[[Interactions/Categories/Material Interface and Bonding|Material Interface & Bonding]] · [[Interactions/Categories/Coupled Material Behaviour|Coupled Material Behaviour]]

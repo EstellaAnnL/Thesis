@@ -54,3 +54,14 @@ Start each trial with a recorded initial wood MC spread and paste water content.
 ## Research graph preview
 
 ![[Research Graph/Research Evidence.base#Research clusters]]
+
+## Animated deck synthesis
+
+The reviewed cases leave open how material feedback can guide fabrication of timber–earth hybrids as they change shape.
+
+**Research question** · How can adaptive fabrication use timber–earth interactions to form and retain a target shape?
+
+1. **Shape formation and retention.** Test how clay placement and moisture exchange affect shape through humidity cycles.
+2. **Adaptive fabrication.** Use a semantic model to turn material feedback into fabrication decisions.
+
+[[Research Graph/Radial Research Index|Browse the research and project records]]

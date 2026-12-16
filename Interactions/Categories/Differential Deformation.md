@@ -74,3 +74,61 @@ formulas:
   hybridLow: 'file.hasTag("graph/timber-earth") && file.hasTag("graph/low-digitalization")'
   hybridHigh: 'file.hasTag("graph/timber-earth") && file.hasTag("graph/high-digitalization")'
 ```
+
+## Questions from the animated deck
+
+The animated deck pairs these cases with questions for the thesis.
+
+- [[Studies/P05 ReGrow Willow#Animated deck case match|ReGrow Willow]]. How could fabrication adapt to uncertain bio-based materials while drawing on the craft knowledge that guides their fabrication?
+- [[Studies/R21 Toolpath calibration for robotic clay printing#Animated deck case match|Toolpath calibration for robotic clay printing]]. How could adaptive deposition respond to a substrate that changes shape during fabrication?
+
+## Radial literature and project records
+
+These links are topic matches based on the deck’s titles and annotations, including methodological and single-material comparators. See the study for the material system and evidence scope. The four highlighted cases are listed in the preceding section. A record can appear in several categories.
+
+### Hygromorphic curvature and bilayer actuation
+
+- [[Studies/P116 4D Printing of Hygroscopic Wood Based Actuators for Climate Responsive Skin|4D Printing of Hygroscopic Wood Based Actuators for Climate Responsive Skin]]
+- [[Studies/P37 4D Printing Wood Fibre Biocomposites|4D Printing Wood Fibre Biocomposites]]
+- [[Studies/P110 Bending responses of self-shaping wood bilayers comparison between adsorption and desorption processes|Bending responses of self-shaping wood bilayers: comparison between adsorption and desorption processes]]
+- [[Studies/P113 Biological, physical and morphological factors for the programming of a novel microbial hygromorphic material|Biological, physical and morphological factors for the programming of a novel microbial hygromorphic material]]
+- [[Studies/P109 Controllable Deformation A 4D-Printing Simulation Framework for Porosity-Driven Hygromorphic Bilayer Structure|Controllable Deformation: A 4D-Printing Simulation Framework for Porosity-Driven Hygromorphic Bilayer Structure]]
+- [[Studies/P118 Fast and Reversible Bistable Hygroscopic Actuators for Architectural Applications Based on Plant Movement Strategies|Fast and Reversible Bistable Hygroscopic Actuators for Architectural Applications Based on Plant Movement Strategies]]
+- [[Studies/P120 Four-Dimensional Multistep Vertical Printing for Hygroresponsive Shape Change with Nonplanar Rest-State Geometries|Four-Dimensional Multistep Vertical Printing for Hygroresponsive Shape Change with Nonplanar Rest-State Geometries]]
+- [[Studies/P32 Handcrafted Compliant Wood Models|Handcrafted Compliant Wood Models]]
+- [[Studies/P108 Hygromorphic Response Dynamics of 3D-Printed Wood-PLA Composite Bilayer Actuators|Hygromorphic Response Dynamics of 3D-Printed Wood-PLA Composite Bilayer Actuators]]
+- [[Studies/P122 Hygroscopy and adaptive architectural façades an overview|Hygroscopy and adaptive architectural façades: an overview]]
+- [[Studies/P43 HygroShape Flat-Pack Self-Shaping|HygroShape Flat-Pack Self-Shaping]]
+- [[Studies/P13 HygroShell|HygroShell In-Situ Self-Shaping]]
+- [[Studies/P14 Wangen Tower|Large-Scale Self-Shaping Wood (Grönquist)]]
+- [[Studies/P115 Mechanics of a Biomimetic Moisture Sensitive Actuator Based on Compression Wood|Mechanics of a Biomimetic Moisture Sensitive Actuator Based on Compression Wood]]
+- [[Studies/P49 ML Self-Shaping Wood Bilayer Prediction|ML Self-Shaping Wood Bilayer Prediction]]
+- [[Studies/P117 Modeling and design of thin bending wooden bilayers|Modeling and design of thin bending wooden bilayers]]
+- [[Studies/P24 Programming material compliance and actuation|Programming material compliance and actuation: hybrid additive fabrication of biocomposite structures for large-scale self-shaping]]
+- [[Studies/P40 Self-Shaping Wood Gridshell Analysis|Self-Shaping Wood Gridshell Analysis]]
+- [[Studies/P128 The Design of 4D‐Printed Hygromorphs State‐of‐the‐Art and Future Challenges|The Design of 4D‐Printed Hygromorphs: State‐of‐the‐Art and Future Challenges]]
+- [[Studies/P39 Upscaled Hygromorphic Wood Actuators|Upscaled Hygromorphic Wood Actuators]]
+- [[Studies/P112 Upscaling of wood bilayers design principles for controlling shape change and increasing moisture change rate|Upscaling of wood bilayers: design principles for controlling shape change and increasing moisture change rate]]
+- [[Studies/P121 Use of wood-plastic composites in 4D printing technology|Use of wood-plastic composites in 4D printing technology]]
+- [[Studies/P119 Wood Warping Composite by 3D Printing|Wood Warping Composite by 3D Printing]]
+- [[Studies/P124 Wood Embedded Responsiveness|Wood: Embedded Responsiveness]]
+
+### Incompatible strains, moisture-induced stresses and joint fit
+
+- [[Studies/P151 A three-dimensional numerical analysis of moisture flow in wood and of the wood’s hygro-mechanical and visco-elastic behaviour|A three-dimensional numerical analysis of moisture flow in wood and of the wood’s hygro-mechanical and visco-elastic behaviour]]
+- [[Studies/P33 Constitutive Rheological Model for Wood|Constitutive Rheological Model for Wood]]
+- [[Studies/P134 Finite-element-based prediction of moisture-induced crack patterns for cross sections of solid wood and glued laminated timber exposed to a realistic climate condition|Finite-element-based prediction of moisture-induced crack patterns for cross sections of solid wood and glued laminated timber exposed to a realistic climate condition]]
+- [[Studies/P44 Hygroscopic Swelling Timber Joinery|Hygroscopic Swelling Timber Joinery]]
+- [[Studies/P140 Moisture Induced Deformations in Glulam Members - Experiments and 3-D Finite Element Model|Moisture Induced Deformations in Glulam Members - Experiments and 3-D Finite Element Model]]
+- [[Studies/P38 Moisture-Dependent CZM Fracture in Wood|Moisture-Dependent CZM Fracture in Wood]]
+- [[Studies/P138 Moisture-Induced Strains and Stresses in Wood|Moisture-Induced Strains and Stresses in Wood]]
+- [[Studies/P146 Numerical analysis of moisture-induced strains and stresses in glued-laminated timber|Numerical analysis of moisture-induced strains and stresses in glued-laminated timber]]
+- [[Studies/P144 Numerical tools for moisture-stress and fracture analysis of timber structures|Numerical tools for moisture-stress and fracture analysis of timber structures]]
+
+### Restraint, imposed movement and instability
+
+- [[Studies/P253 Bhutanese Ornamental Windows and Its Contribution to Inter-story Drift In Rammed Earth Structure- A Case Study|Bhutanese Ornamental Windows and Its Contribution to Inter-story Drift In Rammed Earth Structure- A Case Study]]
+- [[Studies/P57 Historic Andean Quincha Hybrid Walls|Historic Andean Quincha Hybrid Walls]]
+- [[Studies/P192 Integrating R-funicularity, local stability and inter-panel constraint assessment for discrete timber shell construction design|Integrating R-funicularity, local stability and inter-panel constraint assessment for discrete timber shell construction design]]
+- [[Studies/P71 Rheological Requirements for 3D Printing|Rheological Requirements for 3D Printing]]
+- [[Studies/P70 Thixotropic Buildability Limit Criterion|Thixotropic Buildability Limit Criterion]]

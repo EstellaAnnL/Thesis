@@ -2,6 +2,7 @@
 title: "HygroShell"
 evidence_type: "Full-scale research pavilion"
 source: "https://www.icd.uni-stuttgart.de/projects/hygroshell/"
+radial_evidence_basis: "Existing study note"
 ---
 
 # HygroShell
@@ -20,6 +21,16 @@ Create load-bearing curved timber components through flat fabrication and on-sit
 ![Wood et al., Fig. 1. Interior view of the assembled timber shell](../Figures/hygroshell-interior.jpg)
 
 *Wood et al., Fig. 1. Interior view of the assembled timber shell.* [Original source and credit](https://doi.org/10.1515/9783111162683-004)
+
+<!-- original study figures -->
+![Project photograph 1](../Figures/Study%20images/P13-source-1.jpg)
+
+*Photograph by ITECH/ICD/ITKE, University of Stuttgart.* [Original project gallery](<https://www.icd.uni-stuttgart.de/projects/hygroshell/>)
+
+![Project photograph 2](../Figures/Study%20images/P13-source-2.jpg)
+
+*Photograph by ITECH/ICD/ITKE, University of Stuttgart.* [Original project gallery](<https://www.icd.uni-stuttgart.de/projects/hygroshell/>)
+<!-- end original study figures -->
 
 ## Experimental and material methods
 
@@ -107,3 +118,7 @@ Radial records already represented here by DOI · `wood_2023_hygroshell`
 Provisional mapping from radial capability and workflow metadata. Check the source method before using the assignment as a research finding.
 
 #graph/timber-only #graph/high-digitalization
+
+## Material interaction categories
+
+[[Interactions/Categories/Differential Deformation|Differential Deformation]] · [[Interactions/Categories/Hygrothermal Interaction|Hygrothermal Interaction]] · [[Interactions/Categories/Coupled Material Behaviour|Coupled Material Behaviour]]

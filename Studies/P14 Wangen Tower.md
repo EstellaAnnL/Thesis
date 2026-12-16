@@ -2,6 +2,7 @@
 title: "Wangen Tower"
 evidence_type: "Built building"
 source: "https://www.icd.uni-stuttgart.de/projects/wangen-tower/"
+radial_evidence_basis: "Existing study note"
 ---
 
 # Wangen Tower
@@ -20,6 +21,16 @@ Translate computationally targeted self-shaped timber into industrial CLT compon
 ![Wangen Tower, photo credited in the board export to ICD, ITKE and IntCDC](../Figures/wangen-tower.jpg)
 
 *Wangen Tower, photo credited in the board export to ICD, ITKE and IntCDC.* [Original source and credit](https://www.icd.uni-stuttgart.de/projects/wangen-tower/)
+
+<!-- original study figures -->
+![Figure 1](../Figures/Study%20images/P14-source-1.jpg)
+
+*Figure 1, PDF page 2.* [Original publication](<https://www.dora.lib4ri.ch/empa/dload/empa:20500/PDF/view#page=2>)
+
+![Figure 3](../Figures/Study%20images/P14-source-2.jpg)
+
+*Figure 3, PDF page 4.* [Original publication](<https://www.dora.lib4ri.ch/empa/dload/empa:20500/PDF/view#page=4>)
+<!-- end original study figures -->
 
 ## Experimental and material methods
 
@@ -94,3 +105,7 @@ Radial records already represented here by DOI · `gronquist_2019_self_shaping`
 Provisional mapping from radial capability and workflow metadata. Check the source method before using the assignment as a research finding.
 
 #graph/timber-only #graph/half-half
+
+## Material interaction categories
+
+[[Interactions/Categories/Differential Deformation|Differential Deformation]] · [[Interactions/Categories/Hygrothermal Interaction|Hygrothermal Interaction]] · [[Interactions/Categories/Coupled Material Behaviour|Coupled Material Behaviour]]

@@ -3,6 +3,7 @@ title: "Hygrothermal performance of natural building materials: Simulations and 
 evidence_type: "Field monitoring and simulation"
 source: "https://doi.org/10.1177/17442591231195639"
 miro_item: ""
+radial_evidence_basis: "Existing study note"
 ---
 
 # Hygrothermal performance of natural building materials: Simulations and field monitoring of a case study home made of wood fiber insulation and clay
@@ -106,3 +107,7 @@ Radial records already represented here by DOI · `oa_w4388534996_175`
 Provisional mapping from radial capability and workflow metadata. Check the source method before using the assignment as a research finding.
 
 #graph/timber-earth #graph/low-digitalization
+
+## Material interaction categories
+
+[[Interactions/Categories/Hygrothermal Interaction|Hygrothermal Interaction]]

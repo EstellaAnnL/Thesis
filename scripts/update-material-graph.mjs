@@ -58,8 +58,16 @@ for (const node of data.nodes) {
 }
 for (const family of families) outputs.set(`${hubPath(family.id)}.md`, `# ${family.label}\n\n${family.subtitle}\n\n${data.nodes.filter(n => n.family === family.id).map(n => '- ' + wiki(n)).join('\n')}\n`);
 let stale = false;
-for (const [path, content] of outputs) {
+for (const [path, generated] of outputs) {
   let previous; try { previous = await read(path); } catch (e) { if (e.code !== 'ENOENT') throw e; }
+  // The graph preview is maintained with the research views, outside the generated material list.
+  const previewHeading = '\n## Evidence graph preview\n';
+  const previewStart = path === 'Materials/Timber.md' || path === 'Materials/Clay and Earth.md'
+    ? previous?.indexOf(previewHeading) ?? -1
+    : -1;
+  const content = previewStart >= 0
+    ? generated.trimEnd() + '\n' + previous.slice(previewStart)
+    : generated;
   if (previous === content) continue;
   if (process.argv.includes('--check')) { console.error('Stale: ' + path); stale = true; continue; }
   const url = new URL(path, root);

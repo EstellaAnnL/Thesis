@@ -1,0 +1,1 @@
+PYTHONPATH=/tmp/methodfonttools ~/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3 outline.py && NODE_PATH=$HOME/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules node render.cjs

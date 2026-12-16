@@ -3,18 +3,24 @@ filters:
     - or:
         - file.inFolder("Studies")
         - file.inFolder("Research Graph/Research Areas")
+        - file.inFolder("Interactions/Categories")
     - '!file.name.endsWith(" 2")'
 formulas:
   uniformSize: "1"
   researchAreas: '[if(file.hasLink("Research Graph/Research Areas/Material Behavior Programming.md") || file.path == "Research Graph/Research Areas/Material Behavior Programming.md", "Material behavior programming", ""), if(file.hasLink("Research Graph/Research Areas/Prediction and Inverse Design.md") || file.path == "Research Graph/Research Areas/Prediction and Inverse Design.md", "Prediction and inverse design", ""), if(file.hasLink("Research Graph/Research Areas/Adaptive Fabrication Framework.md") || file.path == "Research Graph/Research Areas/Adaptive Fabrication Framework.md", "Adaptive fabrication framework", "")].filter(value != "")'
   contourGroups: if([if(file.hasLink("Research Graph/Research Areas/Material Behavior Programming.md") || file.path == "Research Graph/Research Areas/Material Behavior Programming.md", "Material behavior programming", ""), if(file.hasLink("Research Graph/Research Areas/Prediction and Inverse Design.md") || file.path == "Research Graph/Research Areas/Prediction and Inverse Design.md", "Prediction and inverse design", ""), if(file.hasLink("Research Graph/Research Areas/Adaptive Fabrication Framework.md") || file.path == "Research Graph/Research Areas/Adaptive Fabrication Framework.md", "Adaptive fabrication framework", ""), if(formula.comparison != "Unclassified", formula.comparison, "")].filter(value != "").length == 0, ["Unclassified"], [if(file.hasLink("Research Graph/Research Areas/Material Behavior Programming.md") || file.path == "Research Graph/Research Areas/Material Behavior Programming.md", "Material behavior programming", ""), if(file.hasLink("Research Graph/Research Areas/Prediction and Inverse Design.md") || file.path == "Research Graph/Research Areas/Prediction and Inverse Design.md", "Prediction and inverse design", ""), if(file.hasLink("Research Graph/Research Areas/Adaptive Fabrication Framework.md") || file.path == "Research Graph/Research Areas/Adaptive Fabrication Framework.md", "Adaptive fabrication framework", ""), if(formula.comparison != "Unclassified", formula.comparison, "")].filter(value != ""))
   comparison: if(file.hasTag("graph/timber-only") && file.hasTag("graph/high-digitalization"), "Timber only · High digitalization", if(file.hasTag("graph/earth-only") && file.hasTag("graph/high-digitalization"), "Clay and earth only · High digitalization", if(file.hasTag("graph/timber-earth") && file.hasTag("graph/low-digitalization"), "Timber and earth · Low digitalization", if(file.hasTag("graph/timber-earth") && file.hasTag("graph/high-digitalization"), "Timber and earth · High digitalization", "Unclassified"))))
+  interactionCategories: '[if(file.hasLink("Interactions/Categories/Material Interface and Bonding.md") || file.path == "Interactions/Categories/Material Interface and Bonding.md", "Material Interface & Bonding", ""), if(file.hasLink("Interactions/Categories/Differential Deformation.md") || file.path == "Interactions/Categories/Differential Deformation.md", "Differential Deformation", ""), if(file.hasLink("Interactions/Categories/Hygrothermal Interaction.md") || file.path == "Interactions/Categories/Hygrothermal Interaction.md", "Hygrothermal Interaction", ""), if(file.hasLink("Interactions/Categories/Ageing and Long-term Behaviour.md") || file.path == "Interactions/Categories/Ageing and Long-term Behaviour.md", "Ageing & Long-term Behaviour", ""), if(file.hasLink("Interactions/Categories/Coupled Material Behaviour.md") || file.path == "Interactions/Categories/Coupled Material Behaviour.md", "Coupled Material Behaviour", "")].filter(value != "")'
 views:
   - type: base-graph
     name: Research clusters
+    filters:
+      and:
+        - '!file.inFolder("Interactions/Categories")'
     groupBy:
       property: formula.contourGroups
       direction: ASC
+    maxNodes: 2000
     clusterByGroup: true
     clusterOutlines: true
     depth: 1
@@ -51,5 +57,40 @@ views:
     separateClusters: false
     includeAttachments: false
     showUnresolved: false
+  - type: base-graph
+    name: Material interaction evidence
+    filters:
+      and:
+        - formula.interactionCategories.length > 0
+    groupBy:
+      property: formula.interactionCategories
+      direction: ASC
+    clusterByGroup: true
+    clusterOutlines: true
+    groupColors:
+      formula.interactionCategories:
+        Material Interface & Bonding: "#62c2ab"
+        Differential Deformation: "#9e8bf5"
+        Hygrothermal Interaction: "#51add8"
+        Ageing & Long-term Behaviour: "#f18b57"
+        Coupled Material Behaviour: "#ead35d"
+    sizeProperty: formula.uniformSize
+    direction: both
+    layout: layered
+    depth: 0
+    includeAttachments: false
+    showUnresolved: false
+    showOrphans: true
+    maxNodes: 2000
   - type: table
     name: Evidence list
+    filters:
+      and:
+        - '!file.inFolder("Interactions/Categories")'
+    order:
+      - file.name
+      - evidence_type
+      - radial_evidence_basis
+      - formula.researchAreas
+      - formula.interactionCategories
+      - source

@@ -100,3 +100,15 @@ Direct evidence. See the [[Interactions/Extractions/Timber–earth interlocking 
 [[Materials/Timber]] · [[Materials/Clay and Earth]] · [[Research Graph/Research Areas/Material Behavior Programming]] · [[Research Graph/Research Areas/Prediction and Inverse Design]] · [[Research Graph/Fabrication Levels/Half-Half]]
 
 #graph/timber-earth #graph/half-half
+
+## Animated deck case match
+
+CS1 · Karlsruhe Institute of Technology · DDF / dos
+
+[[Interactions/Categories/Material Interface and Bonding|Material Interface & Bonding]] · [[Interactions/Categories/Hygrothermal Interaction|Hygrothermal Interaction]]
+
+**Research question from the deck** · How could temporary or sustained moisture exchange between materials expand the design space for adaptive fabrication?
+
+[Project documentation](<https://dos.ieb.kit.edu/english/567.php>) · [Case image](<https://dos.ieb.kit.edu/img/Projekte/Terra%20Timber/TerraTimber_01_%28c%29_DDF_dos_KIT.jpg>)
+
+**Mapped publication** · [[Studies/P63 TerraTimber Circular Hybrid System (KIT)|Fischer et al. (2025)]]

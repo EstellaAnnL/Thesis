@@ -14,6 +14,16 @@ How do timber, earth, clay and fibre change each other’s behaviour during fabr
 
 A project or extraction can appear under more than one category. The category notes identify direct experiments, analogues, built examples and models. Related outputs using the same measurements are marked.
 
+The category notes include 230 of the 393 radial records. These topical matches include comparators and can overlap. The original P and R counts above refer to the extraction review. [[Research Graph/Radial Research Index|Browse all radial records and their interaction categories]].
+
+| Category | Radial records |
+| --- | ---: |
+| [[Interactions/Categories/Material Interface and Bonding\|Material Interface and Bonding]] | 71 |
+| [[Interactions/Categories/Differential Deformation\|Differential Deformation]] | 40 |
+| [[Interactions/Categories/Hygrothermal Interaction\|Hygrothermal Interaction]] | 109 |
+| [[Interactions/Categories/Ageing and Long-term Behaviour\|Ageing and Long-term Behaviour]] | 24 |
+| [[Interactions/Categories/Coupled Material Behaviour\|Coupled Material Behaviour]] | 103 |
+
 ## Research methods
 
 - [[Studies/P28 InterReas|P28 InterReas]] supports recording constraints and decisions.
@@ -38,6 +48,8 @@ A project or extraction can appear under more than one category. The category no
 [[Research Graph/Material Behaviors/Timber Behavior]] · [[Research Graph/Material Behaviors/Clay and Earth Behavior]]
 
 ## Evidence graph preview
+
+![[Research Graph/Research Evidence.base#Material interaction evidence]]
 
 ```base
 filters:

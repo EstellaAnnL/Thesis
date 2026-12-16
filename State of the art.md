@@ -2,6 +2,8 @@
 
 The [radial citation map](sota_radial_interactive.html) situates the thesis across material programming, material-informed computation and closed-loop adaptive fabrication. Use it to find precedents and trace related publications. The [[Evidence synthesis]] and [[Interactions/Thesis Synthesis|interaction synthesis]] carry the evidence into the timber–clay–continuous fibre experiments.
 
+[[Research Graph/Radial Research Index|Browse all 393 records by the vault’s categories]] · [Animated case-match deck](Figures/sota_radial_animated_deck_case_matches_v3.html) · [[Interactions/Thesis Synthesis#Animated deck synthesis|Research question and objectives]]
+
 ## Coverage of the mapped literature
 
 | Material zone | Manual or tacit | Digital open-loop | Closed-loop adaptive | Total |
@@ -38,3 +40,5 @@ Use the same layup, clay formulation, coverage, fibre and environmental conditio
 ## Research graph preview
 
 ![[Research Graph/Research Evidence.base#Research clusters]]
+
+![[Research Graph/Research Evidence.base#Material interaction evidence]]

@@ -44,6 +44,10 @@ Open Obsidian’s **Graph view** to see evidence connected to **Timber** and **C
 | [P28 InterReas](Studies/P28%20InterReas.md) | Semantic construction research project |
 | [P29 Semantic Timber Construction and Robotic Fabrication Knowledge Graph Dataset](Studies/P29%20Semantic%20timber%20construction%20dataset.md) | Research dataset |
 
+## Extended studies · P30–P408
+
+The imported research and projects continue the P-series directly in `Studies`. IDs follow the source deck’s record order. The [[Research Graph/Radial Research Index|Radial Research Index]] locates the numbered notes by material, fabrication level and interaction category. It also links to the original P and R notes that cover matching publications.
+
 ## Material Interaction & Temporal Behaviour
 
 [[Interactions/Material Interaction & Temporal Behaviour|Browse the interaction research layer]] for publication-level extraction, comparison and synthesis. [[Interactions/Obsidian Graph Views|Open the combined or interaction-focused graph views]]. P01–P29 retain the original review order. R01–R19 index the added research publications. Matching extractions are available inside the existing P records.

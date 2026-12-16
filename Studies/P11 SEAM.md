@@ -2,6 +2,7 @@
 title: "SEAM"
 evidence_type: "Robotic research programme"
 source: "https://www.tu-braunschweig.de/ite/research/2024-sprayed-earth-additive-manufacturing-trr277-amc-a10-fp2/"
+radial_evidence_basis: "Existing study note"
 ---
 
 # SEAM

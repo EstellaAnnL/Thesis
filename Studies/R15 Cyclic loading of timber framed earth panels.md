@@ -3,6 +3,7 @@ title: "Experimental investigation of in-plane loaded timber-framed rammed earth
 evidence_type: "Cyclic panel experiment"
 source: "https://doi.org/10.1016/j.istruc.2023.06.002"
 miro_item: ""
+radial_evidence_basis: "Existing study note"
 ---
 
 # Experimental investigation of in-plane loaded timber-framed rammed earth panels. Part II: Cyclic shear-compression tests
@@ -105,3 +106,7 @@ Radial records already represented here by DOI · `baleca_2023_cyclic_timber_re`
 Provisional mapping from radial capability and workflow metadata. Check the source method before using the assignment as a research finding.
 
 #graph/timber-earth #graph/half-half
+
+## Material interaction categories
+
+[[Interactions/Categories/Material Interface and Bonding|Material Interface & Bonding]] · [[Interactions/Categories/Coupled Material Behaviour|Coupled Material Behaviour]]
